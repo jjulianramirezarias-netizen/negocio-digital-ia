@@ -19,7 +19,7 @@ IVA: 19% sobre servicios digitales. Se calcula como incluido en el precio (lo pa
 | 11.900 | Google/Apple | 1.900 | 1.500 | **8.500** |
 | 9.900 | Web, tarjeta Wompi | 1.581 | 1.145 | **7.174** |
 | 9.900 | Web, QR/Nequi (~1%) | 1.581 | ~118 | **~8.200** |
-| 79.900/año | Web, tarjeta Wompi | 12.757 | 3.354 | **63.789 (5.316/mes)** |
+| 79.900/año | Web, tarjeta Wompi | 12.757 | 3.352 | **63.791 (5.316/mes)** |
 Nota: con tickets pequeños, los 700 COP fijos de Wompi pesan; por eso el plan anual o QR/Nequi rinde más en la web.
 
 ## 3. Propuesta de precios (para cubrir comisiones y vender volumen)
