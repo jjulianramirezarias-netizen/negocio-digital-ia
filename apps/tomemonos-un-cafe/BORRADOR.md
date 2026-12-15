@@ -96,3 +96,7 @@ Métricas del piloto: % de tarjetas con match, % de matches que se encuentran, p
 1. ¿Arranco el prototipo clicable HTML (paso 1)?
 2. ¿Ciudad piloto Pereira y horas pico "Hora del tinto"?
 3. ¿Tarjetas sin texto libre en v1 (más seguro, menos uso indebido)?
+
+## Mapa (decisión 15-dic, v6)
+- El mapa muestra **cafés y cafeterías reales de cualquier ciudad**. Fuente: OpenStreetMap (lugares "cafe", gratis) y, si hace falta más detalle, Google Places (de pago por uso).
+- Cada persona es un **muñequito personalizable** (color y accesorio: gorra, gafas, bufanda) con su taza en la mano, parado junto al café donde la sirvió. Al servir una taza, tu muñequito camina hasta ese café.

@@ -6,4 +6,4 @@
 - Regla: Julián dicta; Claude detecta y escribe el código.
 
 ## Siguiente
-- App "Tomémonos un café" (apps/tomemonos-un-cafe/): BORRADOR v5, SEGURIDAD-Y-SUSCRIPCION, TARIFAS, MECANICA-UNICA (decisión tomada: taza + Chin-chin, foto visible, v1 con Mesa compartida). Prototipo HTML hecho: apps/tomemonos-un-cafe/prototipo/index.html (artifact https://claude.ai/artifact/GVwKcJCNzTGyATxEawtPqB). Siguiente: comentarios de Julián, luego Flutter + Supabase.
+- App "Tomémonos un café" (apps/tomemonos-un-cafe/): BORRADOR v5, SEGURIDAD-Y-SUSCRIPCION, TARIFAS, MECANICA-UNICA (decisión tomada: taza + Chin-chin, foto visible, v1 con Mesa compartida). Prototipo HTML hecho: apps/tomemonos-un-cafe/prototipo/index.html (artifact https://claude.ai/artifact/GVwKcJCNzTGyATxEawtPqB). Prototipo v2: cafés reales y muñequitos. Siguiente: comentarios de Julián, luego Flutter + Supabase.
