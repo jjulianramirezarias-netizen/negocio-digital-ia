@@ -36,7 +36,7 @@ Proveedor recomendado: **Truora** (colombiana, cédula CO + selfie, WhatsApp). A
 - Técnico: Supabase con RLS en todas las tablas, cifrado en tránsito y en reposo, claves solo en el servidor, mínimo de datos, borrado automático de chats y ubicaciones.
 
 ## 5. Suscripción
-- **Plan único: 9.900 COP/mes**, primera semana gratis. Abre el chat de cualquier match (si uno paga, el chat se abre para ambos) + cafés ilimitados, ver quién dijo "Voy", más radio, programar.
+- **Precios y comisiones: ver TARIFAS.md.** Plan base 9.900 COP/mes web, 11.900 en tiendas, primera semana gratis. Abre el chat de cualquier match (si uno paga, el chat se abre para ambos) + cafés ilimitados, ver quién dijo "Voy", más radio, programar.
 - **Cobro**: dentro de la app es obligatorio usar Google Play y App Store (comisión ~15% en suscripciones). En la web: **Wompi** o **Mercado Pago** (Nequi, PSE, tarjeta, Daviplata), comisión menor.
 - Herramienta para manejar suscripciones de las dos tiendas: **RevenueCat** (gratis hasta cierto volumen).
 - Reglas al cliente (Ley 1480 del consumidor): precio con IVA visible, aviso antes de renovar, cancelar en 2 toques, sin cobros ocultos.
