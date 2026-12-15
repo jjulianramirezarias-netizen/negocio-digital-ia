@@ -7,4 +7,4 @@
 - Pendiente de Julián: pegar INSTRUCCIONES-CLAUDE-AI.md en Claude normal y Duet.
 
 ## Siguiente
-- Pasar aquí los agentes que ya existen (un archivo por agente en `agentes/`).
+- Equipo cargado en agentes/EQUIPO.md. Julián dice cuándo retomar y con qué agente.

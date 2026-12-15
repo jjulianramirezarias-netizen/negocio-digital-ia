@@ -16,6 +16,6 @@
 ## Continuidad entre sesiones (Code, Claude normal, Duet/Cowork)
 - Todo trabajo se guarda en este repo (commit + push). Nada importante queda solo en el chat.
 - Al terminar cada tarea, actualizar `PROGRESO.md` (máx. 5 líneas por tarea): qué se hizo, dónde está, qué sigue.
-- Agentes: ver `agentes/`. Cada agente = un archivo corto con su rol y reglas.
+- Agentes: `agentes/EQUIPO.md` (una fila por agente). Leerlo solo si la tarea es de un agente.
 
 @PROGRESO.md
