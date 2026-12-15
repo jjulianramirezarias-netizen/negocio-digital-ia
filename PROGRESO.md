@@ -6,4 +6,4 @@
 - Regla: Julián dicta; Claude detecta y escribe el código.
 
 ## Siguiente
-- Nada pendiente (15-dic). Hotmart, Workana, Fiverr y demás: terminados.
+- Luca: borrador app "Tomémonos un café" en apps/tomemonos-un-cafe/BORRADOR.md. Espera aprobación de Julián (3 decisiones al final).
