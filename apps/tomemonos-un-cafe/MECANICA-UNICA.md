@@ -30,7 +30,8 @@ Principio: no se pasan caras como en un catálogo. Se **sirven tazas** y se **br
 Gratis: servir 1 taza al día, Chin-chin ilimitado, match.
 Membresía: abrir el chat, servir tazas ilimitadas, ver quién te dio Chin-chin, Café a ciegas y Mesa compartida.
 
-## Decisiones de Julián
-1. ¿Te gusta "Sirve tu taza → Chin-chin → Café" como mecánica principal?
-2. ¿Foto borrosa hasta el Chin-chin o foto visible desde el inicio?
-3. ¿Agregamos Mesa compartida y Café a ciegas desde la primera versión o después?
+## Decisión tomada (Luca, mejor opción según el mercado)
+1. **Mecánica principal: Sirve tu taza → Chin-chin → Café.** Combina lo que mejor funciona: preguntas antes que fotos (Hinge creció con eso), plan en persona con hora fija (Timeleft) y urgencia de tiempo (las historias que duran 24 h).
+2. **Foto visible, pero en segundo plano.** Primero se ven la taza, los gustos y la pregunta del día, y la foto está a 1 toque. No va borrosa: al verse en persona, ver la cara da confianza y seguridad, y las apps de fotos ocultas no han crecido. La foto borrosa queda solo para Café a ciegas.
+3. **Primera versión (v1):** taza, Chin-chin, borra del café, "¿Pedimos otro?" y **Mesa compartida** solo en la "Hora del tinto" de los cafés aliados (junta gente desde el día 1 y resuelve el arranque sin usuarios).
+   **v2 (con más usuarios):** Café a ciegas, Café pendiente, Libreta y sellos.
