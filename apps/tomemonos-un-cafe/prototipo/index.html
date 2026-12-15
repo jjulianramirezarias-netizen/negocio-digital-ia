@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tomémonos un café</title>
+<meta name="claude:search" content="Prototipo clicable de una app móvil para conocer gente cerca a través de un café. Se elige un tipo de café como perfil, se sirven tazas en un mapa que se van enfriando, se brinda con Chin-chin para hacer match y se verifica la cita en el café. Estilo de app real en tonos espresso y crema, parecido a una app social o de citas sin swipe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#2a1810,#140b07);--app:light-dark(#fbf3e7,#1f130d);--card:light-dark(#ffffff,#2b1b13);--ink:light-dark(#2a1810,#f6e7d2);--mute:light-dark(#7a6253,#c2a893);--line:light-dark(#ead9c3,#3f2a1e);--esp:#2a1810;--crema:#f3dcb8;--acc:#ff5a3c;--ok:#2f9e6a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;display:grid;place-items:center;overflow-x:clip}
+.ph{width:min(400px,100%);height:min(840px,100dvh);background:var(--app);position:relative;overflow:hidden;display:flex;flex-direction:column;border-radius:28px;box-shadow:0 30px 80px #0008}
+@media(max-width:440px){.ph{border-radius:0;height:100dvh}}
+.top{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.top b{flex:1;font-weight:900;font-size:18px}
+.ib{width:44px;height:44px;border-radius:50%;border:0;background:var(--card);color:var(--ink);font:inherit;font-size:20px;cursor:pointer}
+main{flex:1;overflow-y:auto;padding:16px}
+h1{font-size:34px;line-height:1.05;margin:0 0 10px;font-weight:900}
+h2{font-size:24px;line-height:1.1;margin:0 0 12px;font-weight:900}
+p{margin:0 0 12px}.mu{color:var(--mute);font-size:15px}
+.bt{display:block;width:100%;min-height:52px;border:0;border-radius:16px;background:var(--acc);color:#fff;font:inherit;font-weight:800;font-size:17px;cursor:pointer;margin-top:10px}
+.bt.s{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.bt.d{background:var(--esp);color:var(--crema)}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opt{border:2px solid var(--line);background:var(--card);border-radius:16px;padding:12px;text-align:start;font:inherit;color:var(--ink);cursor:pointer;min-height:44px}
+.opt strong{display:block;font-size:16px}.opt span{font-size:13px;color:var(--mute)}
+.opt.on{border-color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:8px 14px;font:inherit;font-size:14px;color:var(--ink);cursor:pointer;min-height:40px}
+.chip.on{background:var(--esp);color:var(--crema);border-color:var(--esp)}
+input{width:100%;font:inherit;font-size:16px;padding:14px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.hero{background:var(--esp);color:var(--crema);margin:-16px -16px 16px;padding:28px 20px 24px}
+.hero blockquote{margin:14px 0 0;font-size:16px;opacity:.9}
+.map{position:relative;height:380px;border-radius:20px;overflow:hidden;background:#e9dcc7;background-image:linear-gradient(90deg,#fff6 0 3px,transparent 3px),linear-gradient(#fff6 0 3px,transparent 3px),linear-gradient(35deg,transparent 48%,#fff9 48% 52%,transparent 52%);background-size:70px 70px,70px 70px,100% 100%}
+:root[data-theme=dark] .map{filter:brightness(.75)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .map{filter:brightness(.75)}}
+.park{position:absolute;left:58%;top:8%;width:30%;height:22%;background:#bcd3a5;border-radius:18px}
+.cup{position:absolute;transform:translate(-50%,-50%);border:0;background:none;cursor:pointer;display:grid;justify-items:center;gap:2px;padding:4px}
+.cup .c{width:46px;height:38px;background:#fff;border:3px solid var(--esp);border-radius:0 0 16px 16px;position:relative;display:grid;place-items:center;font-weight:900;font-size:13px;color:var(--esp)}
+.cup .c::after{content:"";position:absolute;right:-12px;top:6px;width:10px;height:14px;border:3px solid var(--esp);border-left:0;border-radius:0 10px 10px 0}
+.cup .st{height:16px;display:flex;gap:5px}
+.cup .st i{width:4px;height:14px;border-radius:4px;background:#fff;opacity:.9;animation:up 1.8s infinite}
+.cup .st i:nth-child(2){animation-delay:.5s}.cup .st i:nth-child(3){animation-delay:1s}
+@keyframes up{0%{transform:translateY(6px);opacity:0}50%{opacity:.9}100%{transform:translateY(-8px);opacity:0}}
+.cup .tm{font-size:12px;font-weight:800;background:var(--esp);color:#fff;border-radius:99px;padding:1px 8px}
+.cup.cold .st{visibility:hidden}.cup.cold .tm{background:#6b8aa8}
+.cup.mine .c{background:var(--acc);color:#fff}
+.mesa{position:absolute;transform:translate(-50%,-50%);border:0;background:var(--esp);color:var(--crema);border-radius:14px;padding:6px 10px;font:inherit;font-size:13px;font-weight:800;cursor:pointer}
+.nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:10px 12px 14px;border-top:1px solid var(--line)}
+.nav button{min-height:52px;border-radius:14px;border:0;background:var(--card);color:var(--ink);font:inherit;font-size:14px;font-weight:800;cursor:pointer}
+.nav button.m{background:var(--acc);color:#fff}
+.av{width:88px;height:88px;border-radius:50%;display:grid;place-items:center;font-size:32px;font-weight:900;color:#fff;margin:0 auto 10px}
+.blur{filter:blur(10px)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:12px}
+.tag{display:inline-block;background:var(--crema);color:var(--esp);border-radius:99px;padding:3px 12px;font-weight:800;font-size:14px}
+.big{font-size:64px;text-align:center;line-height:1}
+.clink{animation:cl .9s ease}
+@keyframes cl{0%{transform:scale(.4) rotate(-20deg)}60%{transform:scale(1.2) rotate(8deg)}100%{transform:none}}
+.plan{display:flex;justify-content:space-between;align-items:center}
+.plan b{font-size:20px}
+.msg{max-width:80%;padding:10px 14px;border-radius:16px;margin:6px 0;background:var(--card);border:1px solid var(--line)}
+.msg.me{margin-left:auto;background:var(--esp);color:var(--crema);border:0}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;margin:6px 0 14px}.bar i{display:block;height:100%;background:var(--acc)}
+.seats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+.seat{border:2px dashed var(--line);border-radius:16px;padding:14px;text-align:center;font-weight:800}
+.seat.f{border-style:solid;border-color:var(--esp);background:var(--crema);color:var(--esp)}
+.sos{background:#c62828}
+.toast{position:absolute;left:16px;right:16px;bottom:90px;background:var(--esp);color:var(--crema);padding:12px 16px;border-radius:14px;font-weight:700;opacity:0;transition:opacity .3s;pointer-events:none}
+.toast.on{opacity:1}
+.note{font-size:13px;color:var(--mute);text-align:center;margin-top:10px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="ph">
+<div class="top"><button class="ib" id="back" aria-label="Atrás">‹</button><b id="tt">Tomémonos un café</b><button class="ib" id="safe" aria-label="Seguridad">🛡</button></div>
+<main id="v"></main>
+<div class="nav" id="nav" hidden><button data-go="mapa">Mapa</button><button class="m" data-go="servir">Servir taza</button><button data-go="mesa">Mesa</button></div>
+<div class="toast" id="toast"></div>
+</div>
+<script>
+{
+const TIPOS=[['Tinto','Sencillo y directo'],['Espresso','Intenso, al grano'],['Capuchino','Buen conversador'],['Latte','Tranquilo'],['Frappé','Plan divertido'],['Aromática','No tomo café, pero me apunto']];
+const CARTAS=[['¿Nos tomamos un café?','Cada uno paga lo suyo'],['Te invito un café','Pago yo'],['Invítame un café','Busco quien invite'],['Tengo una silla libre','Ya estoy en el café'],['Café y charla de…','Con tema'],['Café pendiente','Dejo uno pagado (v2)']];
+const GUSTOS=['Emprender','Viajes','Fútbol','Música','Libros','Idiomas','Cine','Mascotas','Bici','Cocina'];
+const GENTE=[
+{n:'Laura',e:27,t:'Capuchino',c:'#c0703a',x:24,y:30,min:42,carta:'¿Nos tomamos un café?',cafe:'Café Lucerna',g:['Libros','Viajes','Cine'],r:'Iría a un pueblo que no conozca, sin plan.',int:'Amistad'},
+{n:'Andrés',e:31,t:'Espresso',c:'#6d4c41',x:70,y:46,min:18,carta:'Café y charla de emprender',cafe:'Tostado Café',g:['Emprender','Bici','Música'],r:'Montaría en bici hasta un mirador y desayuno allá.',int:'Networking'},
+{n:'Valentina',e:25,t:'Frappé',c:'#d8435f',x:38,y:68,min:55,carta:'Tengo una silla libre',cafe:'Juan Valdez Circunvalar',g:['Música','Mascotas','Cocina'],r:'Concierto en la noche y arepa a la salida.',int:'Lo que salga'},
+{n:'Camilo',e:34,t:'Tinto',c:'#3d6b8f',x:80,y:80,min:4,carta:'Te invito un café',cafe:'Café del Parque',g:['Fútbol','Cine','Viajes'],r:'Partido con amigos y luego asado.',int:'Cita'}];
+const BORRA=['Cuéntale tu peor cita o reunión (en 1 minuto).','Adivinen qué pidió la mesa de al lado.','Cada uno dice 2 verdades y 1 mentira.','¿Cuál fue el mejor café de tu vida y dónde?'];
+const S={tipo:null,gustos:new Set(),resp:'',p:null,miembro:false,mia:null,mesa:2,hist:[]};
+const v=document.getElementById('v'),tt=document.getElementById('tt'),nav=document.getElementById('nav');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),2200)};
+const ini=p=>esc(p.n[0]);
+const V={
+inicio:()=>['Tomémonos un café',`<div class="hero"><div class="big">☕</div><h1>Tomémonos un café</h1><p>La excusa perfecta para conocer a alguien.</p><blockquote>Las mejores historias empezaron con un "¿nos tomamos un café?". Un café no compromete: dura lo que dura la taza. Si hay química, se pide otro.</blockquote></div>
+<p><b>Así funciona:</b> sirves tu taza en el mapa, alguien brinda contigo con un Chin-chin y se ven en un café en menos de una hora.</p>
+<button class="bt" data-go="verif">Empezar</button><p class="note">Prototipo con datos de ejemplo.</p>`],
+verif:()=>['Verificación',`<h2>Primero, seguridad</h2><p class="mu">Paso 1 de 2 · solo mayores de 18 años</p>
+<label class="mu" for="cel">Tu celular</label><input id="cel" inputmode="tel" value="300 123 4567">
+<label class="mu" for="nac" style="display:block;margin-top:10px">Fecha de nacimiento</label><input id="nac" type="date" value="1996-05-10">
+<button class="bt" data-go="selfie">Enviar código por WhatsApp</button>`],
+selfie:()=>['Verificación',`<h2>Selfie en vivo</h2><p class="mu">Paso 2 de 2 · gira la cabeza y parpadea. Se compara con tus fotos y la imagen no se guarda.</p>
+<div class="card" style="text-align:center"><div class="av" style="background:#8d6e63">🙂</div><p id="sv">Listo para verificar</p></div>
+<button class="bt" data-act="selfie">Verificar mi rostro</button>`],
+taza:()=>['Tu taza',`<h2>¿Qué café eres?</h2><p class="mu">Tu taza es tu perfil: dice cómo eres antes que tu foto.</p>
+<div class="grid">${TIPOS.map(([a,b])=>`<button class="opt${S.tipo===a?' on':''}" data-tipo="${a}"><strong>${a}</strong><span>${b}</span></button>`).join('')}</div>
+<h2 style="margin-top:18px;font-size:19px">3 gustos</h2><div class="chips">${GUSTOS.map(g=>`<button class="chip${S.gustos.has(g)?' on':''}" data-gusto="${g}">${g}</button>`).join('')}</div>
+<h2 style="font-size:19px">Pregunta del día</h2><p class="mu">¿Qué harías con un día libre?</p><input id="resp" value="${esc(S.resp)}" placeholder="Tu respuesta">
+<button class="bt" data-act="guardar">Guardar mi taza</button>`],
+mapa:()=>['Cerca de ti',`<p class="mu">Tazas servidas a 2 km · se enfrían con el tiempo</p><div class="map"><div class="park"></div>
+${GENTE.map((p,i)=>`<button class="cup${p.min<10?' cold':''}" style="left:${p.x}%;top:${p.y}%" data-p="${i}" aria-label="Taza de ${esc(p.n)}"><span class="st"><i></i><i></i><i></i></span><span class="c">${ini(p)}</span><span class="tm">${p.min} min</span></button>`).join('')}
+${S.mia?`<button class="cup mine" style="left:50%;top:50%" data-go="mia" aria-label="Mi taza"><span class="st"><i></i><i></i><i></i></span><span class="c">Yo</span><span class="tm">${S.mia.d} min</span></button>`:''}
+<button class="mesa" style="left:22%;top:86%" data-go="mesa">🪑 Mesa ${S.mesa}/4</button></div>
+<p class="mu" style="margin-top:12px">Toca una taza para ver quién la sirvió. Las tazas grises casi se enfrían.</p>`],
+perfil:()=>{const p=GENTE[S.p];return[p.n,`<div class="card" style="text-align:center"><div class="av blur" id="foto" style="background:${p.c}">${ini(p)}</div>
+<button class="chip" data-act="foto">Ver foto</button><h2 style="margin-top:10px">${esc(p.n)}, ${p.e} · ✔</h2><span class="tag">☕ ${esc(p.t)}</span> <span class="tag">${esc(p.int)}</span></div>
+<div class="card"><b>${esc(p.carta)}</b><p class="mu">${esc(p.cafe)} · la taza se enfría en ${p.min} min</p><div class="bar"><i style="width:${Math.round(p.min/60*100)}%"></i></div>
+<div class="chips">${p.g.map(g=>`<span class="chip">${esc(g)}</span>`).join('')}</div><p class="mu">¿Qué harías con un día libre?</p><p>"${esc(p.r)}"</p></div>
+<button class="bt" data-act="chin">🥂 Chin-chin</button>`]},
+match:()=>{const p=GENTE[S.p];return['¡Chin-chin!',`<div class="big clink">☕🥂☕</div><h1 style="text-align:center;margin-top:14px">¡Brindaron!</h1>
+<p style="text-align:center">Tú y ${esc(p.n)} se toman un café en <b>${esc(p.cafe)}</b>.</p>
+<div class="card"><b>☕ La borra del café dice:</b><p style="margin-top:6px">${esc(BORRA[S.p%BORRA.length])}</p><p class="mu">Es el reto para romper el hielo en persona.</p></div>
+<button class="bt" data-act="chat">Abrir chat para cuadrar</button><button class="bt s" data-go="mapa">Volver al mapa</button><p class="note">El match es gratis. El chat se abre si uno de los dos tiene membresía.</p>`]},
+pago:()=>['Membresía',`<h2>Abre el chat y cuadra el café</h2><p class="mu">Si uno de los dos paga, el chat se abre para ambos. Primera semana gratis.</p>
+${[['Mensual','11.900','al mes'],['Trimestral','29.900','cada 3 meses'],['Anual','99.900','al año, 2 meses gratis']].map(([a,b,c],i)=>`<button class="opt${i===0?' on':''}" style="width:100%;margin-bottom:10px" data-plan><div class="plan"><span><strong>${a}</strong><span>${c}</span></span><b>$${b}</b></div></button>`).join('')}
+<p class="mu">Incluye: chat de todos tus matches, tazas ilimitadas, ver quién te dio Chin-chin y Mesa compartida. Cancelas en 2 toques. IVA incluido.</p>
+<button class="bt" data-act="pagar">Probar 7 días gratis</button>`],
+chat:()=>{const p=GENTE[S.p];return['Chat con '+p.n,`<p class="mu">Este chat dura hasta el café (máx. 2 h). Sin fotos ni números.</p><div class="bar"><i style="width:85%"></i></div>
+<div class="msg">¡Hola! Estoy en ${esc(p.cafe)}, mesa del fondo 🙂</div><div id="ms">${S.hist.map(m=>`<div class="msg me">${esc(m)}</div>`).join('')}</div>
+<div class="chips" style="margin-top:12px">${['Voy en 10','Llego en 5','Pido otro','No alcanzo'].map(r=>`<button class="chip" data-r="${r}">${r}</button>`).join('')}</div>
+<button class="bt" data-go="cafe">Llegué al café</button>`]},
+cafe:()=>{const p=GENTE[S.p];return['En el café',`<div class="card"><b>✔ Check-in en ${esc(p.cafe)}</b><p class="mu">GPS + código QR de la mesa. Tu contacto de confianza ya sabe con quién y dónde estás.</p></div>
+<div class="card"><b>☕ Reto de la borra</b><p>${esc(BORRA[S.p%BORRA.length])}</p></div>
+<button class="bt s" data-act="bien">A los 30 min: "¿Todo bien?" → Sí</button><button class="bt sos" data-act="sos">Botón de ayuda</button><button class="bt d" data-go="otro">Terminar el café</button>`]},
+otro:()=>{const p=GENTE[S.p];return['¿Pedimos otro?',`<div class="big">☕☕</div><h2 style="text-align:center;margin-top:12px">¿Pedimos otro con ${esc(p.n)}?</h2>
+<p class="mu" style="text-align:center">Si los dos dicen que sí, quedan como Amigos de café.</p>
+<button class="bt" data-act="otro">Sí, pidamos otro</button><button class="bt s" data-act="nootro">Fue solo un café</button>
+<div class="card" style="margin-top:14px"><b>¿Llegó y fue respetuoso?</b><div class="chips" style="margin-top:8px"><button class="chip" data-act="calif">Sí, todo bien</button><button class="chip" data-act="rep">Reportar</button></div></div>`]},
+servir:()=>['Servir mi taza',`<h2>¿Qué café sirves?</h2><div class="grid">${CARTAS.map(([a,b],i)=>`<button class="opt${i===0?' on':''}" data-carta="${a}"${i===5?' disabled style="opacity:.5"':''}><strong>${a}</strong><span>${b}</span></button>`).join('')}</div>
+<h2 style="margin-top:16px;font-size:19px">¿Dónde?</h2><div class="chips">${['Café Lucerna','Tostado Café','Café del Parque'].map((c,i)=>`<button class="chip${i===0?' on':''}" data-donde>${c}</button>`).join('')}</div>
+<h2 style="font-size:19px">¿Cuánto dura tu taza caliente?</h2><div class="chips">${[30,45,60].map((d,i)=>`<button class="chip${i===2?' on':''}" data-dur="${d}">${d} min</button>`).join('')}</div>
+<button class="bt" data-act="servir">Servir taza ☕</button><p class="note">Gratis: 1 taza al día. Solo frases fijas, sin texto libre.</p>`],
+mia:()=>['Mi taza',`<div class="card"><b>${esc(S.mia.c)}</b><p class="mu">Se enfría en ${S.mia.d} min</p><div class="bar"><i style="width:100%"></i></div></div>
+<h2 style="font-size:19px">Te dieron Chin-chin</h2>${GENTE.slice(0,2).map((p,i)=>`<button class="opt" style="width:100%;margin-bottom:10px" data-p="${i}"><strong>${esc(p.n)} · ${esc(p.t)}</strong><span>${esc(p.g.join(', '))}</span></button>`).join('')}
+<p class="note">Con membresía ves quién brindó antes de elegir.</p>`],
+mesa:()=>['Mesa compartida',`<div class="card"><span class="tag">Hora del tinto · 5:00 p. m.</span><h2 style="margin-top:10px">Mesa de 4 en Café Lucerna</h2><p class="mu">Más fácil para tímidos y más seguro: se conocen en grupo.</p>
+<div class="seats">${[0,1,2,3].map(i=>`<div class="seat${i<S.mesa?' f':''}">${i<S.mesa?['Laura','Andrés','Tú','—'][i]:'Silla libre'}</div>`).join('')}</div></div>
+<button class="bt" data-act="sentar"${S.mesa>=4?' disabled':''}>${S.mesa>=3?'Ya estás en la mesa':'Sentarme'}</button>`],
+seg:()=>['Seguridad',`<div class="card"><b>✔ Rostro verificado</b><p class="mu">Selfie en vivo. Cédula opcional para la insignia dorada.</p></div>
+<div class="card"><b>Contacto de confianza</b><p class="mu">Recibe con quién, dónde y a qué hora es tu café.</p><input value="Mamá · 310 555 0000" aria-label="Contacto de confianza"></div>
+<div class="card"><b>Reglas</b><p class="mu">Solo cafés aliados o lugares públicos. Tu ubicación es aproximada (300 m). Reportar y bloquear en 1 toque. Emergencias: 123.</p></div>
+<button class="bt sos" data-act="sos">Botón de ayuda</button>`]
+};
+const BACK={verif:'inicio',selfie:'verif',taza:'selfie',perfil:'mapa',match:'perfil',pago:'match',chat:'match',cafe:'chat',otro:'cafe',servir:'mapa',mia:'mapa',mesa:'mapa',seg:'mapa'};
+let cur='inicio';
+function go(n){cur=n;const[t,h]=V[n]();tt.textContent=t;v.innerHTML=h;v.scrollTop=0;nav.hidden=!['mapa','servir','mesa','mia'].includes(n)}
+document.getElementById('back').onclick=()=>go(BACK[cur]||'mapa');
+document.getElementById('safe').onclick=()=>go('seg');
+document.addEventListener('click',e=>{
+const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+if(d.go)return go(d.go);
+if(d.p!==undefined){S.p=+d.p;return go('perfil')}
+if(d.tipo){S.tipo=d.tipo;S.resp=document.getElementById('resp').value;return go('taza')}
+if(d.gusto){S.resp=document.getElementById('resp').value;S.gustos.has(d.gusto)?S.gustos.delete(d.gusto):S.gustos.size<3&&S.gustos.add(d.gusto);return go('taza')}
+if(d.r!==undefined){S.hist.push(d.r);document.getElementById('ms').insertAdjacentHTML('beforeend',`<div class="msg me">${esc(d.r)}</div>`);return}
+if('carta' in d||'donde' in d||'dur' in d||'plan' in d){b.parentElement.querySelectorAll('.on').forEach(x=>x.classList.remove('on'));b.classList.add('on');return}
+const A={
+selfie:()=>{document.getElementById('sv').textContent='Verificando…';setTimeout(()=>{toast('✔ Rostro verificado');go('taza')},900)},
+guardar:()=>{S.resp=document.getElementById('resp').value;if(!S.tipo)return toast('Elige tu café');toast('Taza lista: '+S.tipo);go('mapa')},
+foto:()=>document.getElementById('foto').classList.toggle('blur'),
+chin:()=>{toast('🥂 Chin-chin enviado…');setTimeout(()=>go('match'),800)},
+chat:()=>go(S.miembro?'chat':'pago'),
+pagar:()=>{S.miembro=true;toast('Membresía activa · 7 días gratis');go('chat')},
+servir:()=>{const c=v.querySelector('[data-carta].on').dataset.carta,dd=+v.querySelector('[data-dur].on').dataset.dur;S.mia={c,d:dd};toast('☕ Taza servida');go('mapa')},
+sentar:()=>{if(S.mesa<3){S.mesa=3;toast('Te sentaste · faltan '+(4-S.mesa));}go('mesa')},
+bien:()=>toast('Perfecto, disfruta tu café'),
+sos:()=>toast('Aviso enviado a tu contacto con tu ubicación · línea 123'),
+otro:()=>{toast('☕☕ Ahora son Amigos de café');go('mapa')},
+nootro:()=>{toast('Fue solo un café. ¡Gracias!');go('mapa')},
+calif:()=>toast('Gracias por calificar'),
+rep:()=>toast('Reporte enviado · cuenta en revisión')};
+if(d.act&&A[d.act])A[d.act]();
+});
+go('inicio');
+}
+</script>
+</body>
+</html>
