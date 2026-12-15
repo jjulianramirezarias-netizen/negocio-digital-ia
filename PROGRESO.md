@@ -6,4 +6,4 @@
 - Regla: Julián dicta; Claude detecta y escribe el código.
 
 ## Siguiente
-- Luca: BORRADOR.md de "Tomémonos un café" en v3 (mercado, riesgos, datos Supabase, 12 pantallas, plan); listo para prototipo HTML, espera el sí de Julián.
+- Luca: BORRADOR.md de "Tomémonos un café" en v3 (mercado, riesgos, datos Supabase, 12 pantallas, plan); listo para prototipo HTML, espera el sí de Julián. Seguridad y suscripción en apps/tomemonos-un-cafe/SEGURIDAD-Y-SUSCRIPCION.md.
