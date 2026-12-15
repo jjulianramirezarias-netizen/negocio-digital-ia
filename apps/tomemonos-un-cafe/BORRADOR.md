@@ -1,9 +1,15 @@
-# Tomémonos un café — estudio y borrador (Luca Brasi, 15-dic-2026, v4)
+# Tomémonos un café — estudio y borrador (Luca Brasi, 15-dic-2026, v5)
 Estado: LISTO PARA CONSTRUIR (prototipo). No se publica ni se cobra sin el sí de Julián.
 Cambios v3: mercado con datos y fuentes, riesgos y cómo se mitigan, modelo de datos, pantallas del MVP y plan de construcción por pasos.
 
 ## 1. Idea
-App para conocer gente cerca y verse en persona a tomar un café **ya**. Abierta a todos: amistad, networking o cita. Gancho: "menos chat, más café".
+Conocer gente a través de un café. Todo gira alrededor de la taza: invitar, aceptar, compartir mesa. Abierta a todos: amistad, networking o cita.
+
+**La historia (marca)**
+> Las mejores historias empezaron con un "¿nos tomamos un café?". Así se cerraron negocios, nacieron amistades y empezaron amores. Un café no compromete: dura lo que dura la taza. Si hay química, se pide otro. Si no, fue solo un café.
+> **Tomémonos un café: la excusa perfecta para conocer a alguien.**
+
+Frases para redes y la app: "Un café no se le niega a nadie" · "Menos chat, más café" · "Todo empieza con un tinto" · "¿Y si el café de hoy cambia tu vida?" · "Dura lo que dura la taza".
 
 ## 2. Mercado (datos actuales)
 | App | Qué hace | Dato y fuente |
@@ -19,12 +25,17 @@ Lectura: la amistad sola cuesta monetizarla (BFF no factura) y "verse ya" es una
 1. Registro: celular (OTP) + selfie de verificación, solo +18.
 2. Perfil: fotos, 3 gustos, intención (Amistad / Networking / Cita / Lo que salga).
 3. **Lanzar un café** (dura 30-60 min) en un café aliado o cerca de uno:
-   - "¿Quién se toma un café conmigo?" · "Invito un café" · "¿Quién me acompaña por un café?"
+   - ☕ **¿Nos tomamos un café?** (abierto, cada uno paga lo suyo)
+   - 🎁 **Te invito un café** (yo pago)
+   - 🙋 **Invítame un café** (busco quien invite)
+   - 🪑 **Tengo una silla libre** (ya estoy en el café, siéntate conmigo)
+   - 💬 **Café y charla de...** (tema: emprender, viajes, fútbol, idiomas)
+   - ⏳ **Café pendiente** (dejo un café pagado en el café aliado para la próxima persona que haga match: el "caffè sospeso" italiano)
 4. Quien esté a 1-2 km ve la tarjeta en el mapa y toca **"Voy"**.
-5. Quien lanzó elige a una persona = **match gratis** (funciona en las dos vías: invitar o pedir compañía). Para **abrir el chat** y cuadrar, al menos uno de los dos debe tener membresía; si uno paga, el chat se abre para ambos. Chat temporal (máx. 2 h) con tiempo de llegada.
+5. Quien lanzó elige a una persona = **match gratis** (funciona en todas las tarjetas: quien invita o quien acepta). Para **abrir el chat** y cuadrar, al menos uno de los dos debe tener membresía; si uno paga, el chat se abre para ambos. Chat temporal (máx. 2 h) con tiempo de llegada.
 6. Check-in en el café (GPS + código del café), se comparte con un contacto de confianza, y luego calificación rápida.
 7. Opción de programar un café para más tarde.
-Extras: mapa en vivo, reacciones rápidas ("Voy en 10"), insignias y racha de cafés.
+Extras: mapa en vivo con tazas humeando donde hay cafés abiertos, reacciones rápidas ("Voy en 10", "Pido otro"), insignias por tipo de café (Tinto, Capuchino, Espresso doble) y "taza llena" al sumar 10 cafés.
 
 ## 4. Riesgos y cómo se mitigan
 | Riesgo | Mitigación |
@@ -38,7 +49,7 @@ Extras: mapa en vivo, reacciones rápidas ("Voy en 10"), insignias y racha de ca
 ## 5. Modelo de datos mínimo (Supabase + PostGIS, RLS en todo)
 - `profiles`: id (= auth), nombre, fecha_nac, fotos[], gustos[], intencion, verificado, puntaje_cumplimiento, es_premium.
 - `cafes_aliados`: id, nombre, ubicacion (geography), direccion, promo, activo.
-- `tarjetas`: id, autor_id, tipo (conmigo/invito/acompana), cafe_id, ubicacion_aprox, expira_en, estado (abierta/match/cerrada).
+- `tarjetas`: id, autor_id, tipo (nos_tomamos/te_invito/invitame/silla_libre/charla/pendiente), tema, cafe_id, ubicacion_aprox, expira_en, estado (abierta/match/cerrada).
 - `voy`: id, tarjeta_id, usuario_id, eta_min, creado_en.
 - `matches`: id, tarjeta_id, usuario_a, usuario_b, estado (en_camino/encontrados/cancelado/plantado), checkin_a, checkin_b.
 - `mensajes`: id, match_id, autor_id, texto, creado_en (se borran 24 h después del café).
