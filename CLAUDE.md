@@ -6,6 +6,7 @@
 - Listas cortas mejor que párrafos. Nada de opciones que no se van a usar: recomendar una.
 
 ## Tareas
+- Julián habla o dicta, no escribe código. Detectar solo cuándo hace falta código, comandos o archivos y hacerlo sin pedírselo; nunca pedirle que escriba o pegue código.
 - Una tarea y un agente a la vez. No lanzar subagentes salvo que se pida.
 - No re-analizar: leer `PROGRESO.md` primero y seguir desde ahí.
 - Leer solo los archivos necesarios (partes, no archivos enteros). Reutilizar lo ya hecho.
