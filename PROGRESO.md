@@ -6,4 +6,4 @@
 - Regla: Julián dicta; Claude detecta y escribe el código.
 
 ## Siguiente
-- Luca: borrador app "Tomémonos un café" en apps/tomemonos-un-cafe/BORRADOR.md (v2: café en tiempo real, match gratis, membresía). Espera aprobación de Julián (3 decisiones al final).
+- Luca: BORRADOR.md de "Tomémonos un café" en v3 (mercado, riesgos, datos Supabase, 12 pantallas, plan); listo para prototipo HTML, espera el sí de Julián.

@@ -1,55 +1,85 @@
-# Tomémonos un café — estudio y borrador (Luca Brasi, 15-dic-2026, v2)
-Estado: BORRADOR. No se construye nada hasta que Julián apruebe.
+# Tomémonos un café — estudio y borrador (Luca Brasi, 15-dic-2026, v3)
+Estado: LISTO PARA CONSTRUIR (prototipo). No se publica ni se cobra sin el sí de Julián.
+Cambios v3: mercado con datos y fuentes, riesgos y cómo se mitigan, modelo de datos, pantallas del MVP y plan de construcción por pasos.
 
 ## 1. Idea
-App para conocer gente cerca y verse en persona a tomar un café. Abierta a todos: amistad, networking o cita. Gancho: "menos chat, más café".
+App para conocer gente cerca y verse en persona a tomar un café **ya**. Abierta a todos: amistad, networking o cita. Gancho: "menos chat, más café".
 
-## 2. Mercado (referentes)
-| App | Qué hace bien | Qué le falta (nuestra oportunidad) |
+## 2. Mercado (datos actuales)
+| App | Qué hace | Dato y fuente |
 |---|---|---|
-| Tinder | Swipe rápido, mucha gente | Solo citas; mucho chat, pocos encuentros |
-| Bumble (BFF) | Modos citas/amistad/negocios | Igual se queda en el chat |
-| Hinge | Perfiles con preguntas, "hecha para borrarse" | Solo citas |
-| Timeleft | Junta desconocidos en cenas reales | Grupos, día fijo, de pago |
-| Meetup | Eventos presenciales | Grupal, no 1 a 1, nada espontáneo |
-Hueco: encuentro 1 a 1 rápido, en un lugar público, para cualquier intención. En Latinoamérica la cultura del "tintico" juega a favor.
+| Timeleft | Cenas entre desconocidos, día fijo, de pago | Dice 4M+ usuarios en 200+ ciudades (ficha App Store, marketing propio). Ingreso estimado 10-20 mil USD/mes e instalaciones en baja (AppGoblin, Adapty; estimaciones de terceros) |
+| Bumble BFF | Amistad; se relanzó en sep-2025 enfocada en grupos | Bumble reportó que BFF **no había generado ingresos** a 30-sep-2025 (informe Q3 2025, MarketScreener/TechCrunch) |
+| Happn | Citas por cruces en la calle | Probó en 2016 "See You There": decir que estás libre en las próximas horas (Global Dating Insights). No encontré dato de si funcionó o de si lo quitaron |
+| Tinder | Citas, swipe | Colombia: Plus ~14.500, Gold ~22.500, Platinum ~40.500 COP/mes (La República; sin fecha exacta, y Tinder ajusta el precio según la cuenta) |
+| Meetup | Eventos en grupo | Grupal, nada espontáneo (sin dato nuevo) |
+Lectura: la amistad sola cuesta monetizarla (BFF no factura) y "verse ya" es una función que ya se ha probado sin que nadie la domine. Hueco: 1 a 1, ya mismo, en un café aliado. Precio: 15.000 COP/mes queda al nivel de Tinder Plus, así que está bien. No encontré cifras de mercado "meet now" en Colombia.
 
-## 3. Cómo funciona (MVP v2: café ya, en tiempo real)
-1. Registro: celular + selfie de verificación, solo +18 (una sola vez, en minutos).
-2. Perfil: fotos, 3 gustos y la intención (Amistad / Networking / Cita / Lo que salga).
-3. **Lanzar un café ahora**: estoy en o cerca de un café y publico una tarjeta que dura 30-60 min:
-   - "¿Quién se toma un café conmigo?"
-   - "Invito un café" (yo pago)
-   - "¿Quién me acompaña por un café?" (vamos juntos a uno cerca)
-4. La gente a 1-2 km ve la tarjeta en el mapa y toca **"Voy"**.
-5. Quien lanzó elige a una persona = **match (gratis)**. Se abre un chat que dura hasta el encuentro (máx. 2 h) y se ve el tiempo de llegada.
-6. Check-in en el café, se comparte la cita con un contacto de confianza, y después una calificación rápida.
-7. También se puede programar un café para más tarde u otro día.
-Interacción extra: mapa en vivo con los cafés "encendidos", reacciones rápidas ("Voy en 10", "Invito el pan"), insignias (madrugador, buen conversador) y racha de cafés.
+## 3. Cómo funciona (café ya, en tiempo real)
+1. Registro: celular (OTP) + selfie de verificación, solo +18.
+2. Perfil: fotos, 3 gustos, intención (Amistad / Networking / Cita / Lo que salga).
+3. **Lanzar un café** (dura 30-60 min) en un café aliado o cerca de uno:
+   - "¿Quién se toma un café conmigo?" · "Invito un café" · "¿Quién me acompaña por un café?"
+4. Quien esté a 1-2 km ve la tarjeta en el mapa y toca **"Voy"**.
+5. Quien lanzó elige a una persona = **match gratis**. Chat temporal (máx. 2 h) con tiempo de llegada.
+6. Check-in en el café (GPS + código del café), se comparte con un contacto de confianza, y luego calificación rápida.
+7. Opción de programar un café para más tarde.
+Extras: mapa en vivo, reacciones rápidas ("Voy en 10"), insignias y racha de cafés.
 
-## 4. Pantallas del borrador
-Mapa en vivo (tarjetas de café) · Lanzar café (3 botones) · Quiénes dijeron "Voy" · Match + chat temporal · Perfil · Cafés aliados · Seguridad.
+## 4. Riesgos y cómo se mitigan
+| Riesgo | Mitigación |
+|---|---|
+| Arranque sin usuarios (mapa vacío) | Una sola ciudad y horas pico ("Hora del tinto" 7-9 a.m. y 3-5 p.m.); cafés aliados lanzan tarjetas de la casa; eventos "Café a ciegas"; lista de espera por barrio. El mapa nunca se ve vacío: muestra los cafés aliados y los próximos cafés programados |
+| Seguridad | Selfie verificada, solo cafés aliados o lugares públicos, ubicación aproximada (~300 m) hasta el match, contacto de confianza, botón de pánico, reportar y bloquear en 1 toque, +18 |
+| Uso como app de citas sexuales / prostitución | Solo lugares públicos (no casas ni moteles), moderación de fotos y de texto (palabras clave), la tarjeta no admite texto libre en v1, se suspende al primer reporte confirmado; reglas claras en los términos (Google Play/App Store lo exigen) |
+| No-shows (no llega) | Tiempo de llegada visible, botón "Ya voy / No alcanzo" con cancelación sin castigo hasta 10 min antes, puntaje de cumplimiento visible, 2 plantones = 7 días sin poder decir "Voy" |
+| Datos personales | Ley 1581: consentimiento, política de privacidad, borrar la cuenta y la ubicación; no se guarda ubicación exacta histórica |
 
-## 5. Seguridad (lo más importante)
-Selfie verificada, solo lugares públicos aliados, ubicación aproximada, botón de pánico y contacto de confianza, reportar y bloquear en 1 toque, moderación de fotos. Ley 1581 de Colombia (datos personales): consentimiento y política de privacidad desde el día 1.
+## 5. Modelo de datos mínimo (Supabase + PostGIS, RLS en todo)
+- `profiles`: id (= auth), nombre, fecha_nac, fotos[], gustos[], intencion, verificado, puntaje_cumplimiento, es_premium.
+- `cafes_aliados`: id, nombre, ubicacion (geography), direccion, promo, activo.
+- `tarjetas`: id, autor_id, tipo (conmigo/invito/acompana), cafe_id, ubicacion_aprox, expira_en, estado (abierta/match/cerrada).
+- `voy`: id, tarjeta_id, usuario_id, eta_min, creado_en.
+- `matches`: id, tarjeta_id, usuario_a, usuario_b, estado (en_camino/encontrados/cancelado/plantado), checkin_a, checkin_b.
+- `mensajes`: id, match_id, autor_id, texto, creado_en (se borran 24 h después del café).
+- `calificaciones`: id, match_id, de_id, para_id, estrellas, llego (sí/no).
+- `reportes` y `bloqueos`: id, de_id, contra_id, motivo, estado.
+- `contactos_confianza`: id, usuario_id, nombre, telefono.
+Realtime en `tarjetas`, `voy` y `mensajes`; búsqueda por radio con `ST_DWithin`.
 
-## 6. Cómo gana plata (match gratis, lo demás con membresía)
-- **Gratis**: ver el mapa, decir "Voy", hacer match y chatear para ese café.
-- **Membresía (~15.000 COP/mes o ~4 USD)**: lanzar cafés ilimitados (gratis: 1 al día), ver quién dijo "Voy" antes de elegir, más radio de búsqueda, programar cafés, filtros por intención y destacar tu tarjeta.
-- **Cafés aliados**: pagan por aparecer con un ícono en el mapa y ofrecen promo a quien llega por la app.
+## 6. Pantallas del MVP
+1. Bienvenida y registro: celular, código y +18.
+2. Selfie de verificación: foto en vivo comparada con el perfil.
+3. Crear perfil: fotos, 3 gustos, intención.
+4. Mapa en vivo: tarjetas de café y cafés aliados cerca.
+5. Lanzar café: 3 botones, café aliado y duración.
+6. Detalle de tarjeta: perfil corto + botón "Voy".
+7. Quiénes dijeron "Voy": lista para elegir (la vista previa es Premium).
+8. Match y chat temporal: tiempo de llegada, reacciones rápidas, "No alcanzo".
+9. Check-in y seguridad: llegué, compartir con contacto, pánico.
+10. Calificación: estrellas + "¿llegó?".
+11. Perfil y ajustes: editar, bloquear, borrar cuenta, privacidad.
+12. Membresía: beneficios y pago (inactivo hasta que Julián lo apruebe).
 
-## 7. Arranque
-Una sola ciudad (Pereira) y 10 cafés aliados. Lanzamiento con eventos "Café a ciegas" para tener gente desde el día 1, porque sin gente cerca la app no sirve (el gran riesgo de estas apps).
+## 7. Cómo gana plata
+- **Gratis**: mapa, "Voy", match y chat de ese café, 1 café lanzado al día.
+- **Membresía ~15.000 COP/mes**: cafés ilimitados, ver quién dijo "Voy" antes, más radio, programar, filtros por intención, destacar tarjeta.
+- **Cafés aliados**: pagan por ícono destacado y dan promo a quien llega por la app (el ingreso más seguro al inicio).
 
-## 8. Tecnología (gratis para empezar)
-Flutter (Android + iPhone con un solo código), Supabase (cuentas, base de datos con ubicación, chat en tiempo real), Cloudflare (web y fotos). Costo inicial ≈ 0, más tiendas de apps: Google 25 USD una vez, Apple 99 USD/año.
+## 8. Tecnología
+Flutter (Riverpod, go_router), Supabase (Auth, Postgres + PostGIS, Realtime, Storage, RLS), Cloudflare para la web. Costo inicial ≈ 0; tiendas: Google 25 USD una vez, Apple 99 USD/año.
 
-## 9. Fases
-1. Prototipo clicable de las pantallas (1-2 semanas).
-2. MVP Android en Pereira (4-6 semanas).
-3. iPhone, Premium y cafés pagos.
+## 9. Plan de construcción por pasos
+1. **Prototipo clicable HTML** (1 archivo, datos falsos) de las 12 pantallas; se prueba con 5-10 personas en Pereira. (≈1 semana)
+2. **Supabase**: tablas, RLS, PostGIS, datos de prueba con 10 cafés de Pereira.
+3. **Flutter base**: registro OTP, perfil, mapa con tarjetas en tiempo real.
+4. **Núcleo**: lanzar café, "Voy", match, chat temporal, check-in.
+5. **Seguridad**: selfie, reportar/bloquear, contacto de confianza, pánico, moderación.
+6. **Piloto Android** cerrado en Pereira con cafés aliados (4-6 semanas en total desde el paso 2).
+7. Después: iPhone, membresía con pago y panel para cafés.
+Métricas del piloto: % de tarjetas con match, % de matches que se encuentran, plantones, regreso a 7 días.
 
 ## Decisiones de Julián
-1. ¿Apruebas la v2 (café en tiempo real, match gratis, membresía)?
-2. ¿Hago el prototipo clicable de las pantallas?
-3. ¿Ciudad piloto Pereira?
+1. ¿Arranco el prototipo clicable HTML (paso 1)?
+2. ¿Ciudad piloto Pereira y horas pico "Hora del tinto"?
+3. ¿Tarjetas sin texto libre en v1 (más seguro, menos uso indebido)?
