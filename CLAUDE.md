@@ -1,0 +1,20 @@
+# Reglas de trabajo (ahorro de tokens)
+
+## Respuestas
+- Español. Corto, claro, completo a la primera. Sin saludos, sin repetir la pregunta, sin resúmenes de lo que ya se dijo.
+- Primero el resultado; explicación solo si se pide.
+- Listas cortas mejor que párrafos. Nada de opciones que no se van a usar: recomendar una.
+
+## Tareas
+- Una tarea y un agente a la vez. No lanzar subagentes salvo que se pida.
+- No re-analizar: leer `PROGRESO.md` primero y seguir desde ahí.
+- Leer solo los archivos necesarios (partes, no archivos enteros). Reutilizar lo ya hecho.
+- Preguntar solo si de verdad hay bloqueo; si hay un default razonable, usarlo y decirlo en una línea.
+- No verificar dos veces lo que ya funcionó.
+
+## Continuidad entre sesiones (Code, Claude normal, Duet/Cowork)
+- Todo trabajo se guarda en este repo (commit + push). Nada importante queda solo en el chat.
+- Al terminar cada tarea, actualizar `PROGRESO.md` (máx. 5 líneas por tarea): qué se hizo, dónde está, qué sigue.
+- Agentes: ver `agentes/`. Cada agente = un archivo corto con su rol y reglas.
+
+@PROGRESO.md
