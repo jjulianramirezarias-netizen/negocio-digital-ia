@@ -1,4 +1,4 @@
-# Tomémonos un café — estudio y borrador (Luca Brasi, 15-dic-2026, v3)
+# Tomémonos un café — estudio y borrador (Luca Brasi, 15-dic-2026, v4)
 Estado: LISTO PARA CONSTRUIR (prototipo). No se publica ni se cobra sin el sí de Julián.
 Cambios v3: mercado con datos y fuentes, riesgos y cómo se mitigan, modelo de datos, pantallas del MVP y plan de construcción por pasos.
 
@@ -21,7 +21,7 @@ Lectura: la amistad sola cuesta monetizarla (BFF no factura) y "verse ya" es una
 3. **Lanzar un café** (dura 30-60 min) en un café aliado o cerca de uno:
    - "¿Quién se toma un café conmigo?" · "Invito un café" · "¿Quién me acompaña por un café?"
 4. Quien esté a 1-2 km ve la tarjeta en el mapa y toca **"Voy"**.
-5. Quien lanzó elige a una persona = **match gratis**. Chat temporal (máx. 2 h) con tiempo de llegada.
+5. Quien lanzó elige a una persona = **match gratis** (funciona en las dos vías: invitar o pedir compañía). Para **abrir el chat** y cuadrar, al menos uno de los dos debe tener membresía; si uno paga, el chat se abre para ambos. Chat temporal (máx. 2 h) con tiempo de llegada.
 6. Check-in en el café (GPS + código del café), se comparte con un contacto de confianza, y luego calificación rápida.
 7. Opción de programar un café para más tarde.
 Extras: mapa en vivo, reacciones rápidas ("Voy en 10"), insignias y racha de cafés.
@@ -61,10 +61,12 @@ Realtime en `tarjetas`, `voy` y `mensajes`; búsqueda por radio con `ST_DWithin`
 11. Perfil y ajustes: editar, bloquear, borrar cuenta, privacidad.
 12. Membresía: beneficios y pago (inactivo hasta que Julián lo apruebe).
 
-## 7. Cómo gana plata
-- **Gratis**: mapa, "Voy", match y chat de ese café, 1 café lanzado al día.
-- **Membresía ~15.000 COP/mes**: cafés ilimitados, ver quién dijo "Voy" antes, más radio, programar, filtros por intención, destacar tarjeta.
-- **Cafés aliados**: pagan por ícono destacado y dan promo a quien llega por la app (el ingreso más seguro al inicio).
+## 7. Cómo gana plata (precio de entrada para vender volumen)
+- **Gratis**: mapa, lanzar e invitar cafés, decir "Voy" y hacer match.
+- **Membresía única: 9.900 COP/mes** (~2,5 USD): abre el chat de cualquier match + todo lo demás (cafés ilimitados, ver quién dijo "Voy", más radio, programar). Primera semana gratis.
+- Por qué 9.900: más barato que Tinder Plus (~14.500 COP), precio de impulso ("menos que dos tintos"), y con que pague uno de los dos ya se abre el chat, así se vende más.
+- Opción si se quiere subir después: 14.900 COP/mes cuando haya usuarios.
+- **Cafés aliados**: pagan por aparecer en el mapa y ofrecen promo a quien llega por la app.
 
 ## 8. Tecnología
 Flutter (Riverpod, go_router), Supabase (Auth, Postgres + PostGIS, Realtime, Storage, RLS), Cloudflare para la web. Costo inicial ≈ 0; tiendas: Google 25 USD una vez, Apple 99 USD/año.
