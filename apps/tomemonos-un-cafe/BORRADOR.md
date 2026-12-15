@@ -99,4 +99,6 @@ Métricas del piloto: % de tarjetas con match, % de matches que se encuentran, p
 
 ## Mapa (decisión 15-dic, v6)
 - El mapa muestra **cafés y cafeterías reales de cualquier ciudad**. Fuente: OpenStreetMap (lugares "cafe", gratis) y, si hace falta más detalle, Google Places (de pago por uso).
-- Cada persona es un **muñequito personalizable** (color y accesorio: gorra, gafas, bufanda) con su taza en la mano, parado junto al café donde la sirvió. Al servir una taza, tu muñequito camina hasta ese café.
+- Cada persona aparece como un **retrato con aro** (oro, champaña, cobre o plata) junto al café donde sirvió su taza; el aro se vacía a medida que la taza se enfría.
+- **Álbum**: foto de perfil + mínimo 2 más (hasta 6), revisadas antes de publicarse.
+- **Estilo**: de lujo, en negro espresso, marfil y oro champaña (Playfair Display + Manrope). Nada infantil.
