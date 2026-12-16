@@ -42,3 +42,10 @@ Tiendas: Google 25 USD una vez; Apple 99 USD/año.
 1. ¿Precios de la tabla 3 (11.900 en la app y 9.900 en la web)?
 2. ¿Pido cotización a Truora para saber el costo por verificación?
 3. ¿Abrimos cuenta Wompi (Nequi/QR) como medio principal en la web?
+
+## 5. Costo de lanzar (estimado 16-dic-2026, confirmar con cotizaciones)
+- Obligatorio: Google Play 25 USD una vez + Apple 99 USD/año ≈ 124 USD (~500 mil COP).
+- Recomendado: dominio ~15 USD/año; abogado para términos y privacidad (Ley 1581) ~1-3 M COP; SAS opcional al empezar (RUT gratis).
+- Mes a mes al inicio ≈ 0: Supabase, Cloudflare y OpenStreetMap gratis; Supabase Pro 25 USD/mes al crecer.
+- Por uso: verificación de rostro (Truora, cotizar; suele ser < 1 USD por persona); código por WhatsApp/SMS ~centavos por envío; Google Places solo si OSM no alcanza.
+- Desarrollo: lo hace Claude (sin costo extra). Para iPhone se compila en la nube (Codemagic, plan gratis) sin comprar Mac.
