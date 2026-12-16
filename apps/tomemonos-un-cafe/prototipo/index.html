@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tomémonos un café</title>
-<meta name="claude:search" content="Prototipo clicable de una app móvil premium para conocer gente cerca a través de un café. Mapa claro con cafés y cafeterías, personas como retratos con aro de color, álbum de fotos, brindis Chin-chin para hacer match, membresía y verificación de seguridad. Estética limpia en fondo blanco con bordes y botones color café, parecida a una app social o de citas exclusiva.">
+<meta name="claude:search" content="Prototipo clicable de una app móvil premium para conocer gente cerca a través de un café. Mapa claro con cafés y cafeterías, personas como retratos con aro de color, álbum de fotos, botón ¿Un café? para hacer match, membresía y verificación de seguridad. Estética limpia en fondo blanco con bordes y botones color café, parecida a una app social o de citas exclusiva.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -112,13 +112,13 @@ button.seat{cursor:pointer}
 <div class="ph">
 <div class="top"><button class="ib" id="back" aria-label="Atrás"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button><b id="tt"></b><button class="ib" id="safe" aria-label="Seguridad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></button></div>
 <main id="v"></main>
-<div class="nav" id="nav" hidden><button data-go="mapa">Mapa</button><button class="m" data-go="servir">Servir taza</button><button data-go="mesa">Mesa</button></div>
+<div class="nav" id="nav" hidden><button data-go="mapa">Mapa</button><button class="m" data-go="servir">Sentarme</button><button data-go="mesa">Mesa</button></div>
 <div class="toast" id="toast" role="status"></div>
 </div>
 <script>
 {
 const CUP='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 9h12v5a5 5 0 01-5 5H9a5 5 0 01-5-5z"/><path d="M16 10h2a2 2 0 010 4h-2"/><path d="M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3"/></svg>';
-const TIPOS=[['☕','Tinto','Sencillo y directo'],['⚡','Espresso','Intenso, al grano'],['💬','Capuchino','Buen conversador'],['🌿','Latte','Tranquilo'],['🎉','Frappé','Plan divertido'],['🍵','Aromática','No tomo café, pero me apunto']];
+const TIPOS=[['☕','Tinto','Sencillo y directo'],['🕰️','Americano','Ligero, para charla larga'],['⚡','Espresso','Intenso, al grano'],['💬','Capuchino','Buen conversador'],['🌿','Latte','Tranquilo'],['🎉','Frappé','Plan divertido'],['🍵','Aromática','No tomo café, pero me apunto']];
 const BUSCA=['Amistad','Negocios','Cita','Lo que salga'];
 const CARTAS=[['🤝','¿Nos tomamos un café?','Cada uno paga lo suyo'],['🎁','Te invito un café','Invito yo'],['🙋','Invítame un café','Busco quien invite'],['🪑','Tengo una silla libre','Ya estoy en el café'],['💼','Café de negocios','Hablar de trabajo o ideas'],['👋','Café de amigos','Solo amistad']];
 const GUSTOS=['Emprender','Viajes','Fútbol','Música','Libros','Idiomas','Cine','Mascotas','Bici','Cocina'];
@@ -141,7 +141,7 @@ const demo=(t,c)=>'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://w
 const MAPBG=`<svg class="bg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="50" y="2" width="36" height="16" rx="3" fill="#e3eddc"/>${[12,30,48,66,84].map(x=>`<path d="M${x} 0V100" stroke="#ece2d7" stroke-width="1.2"/>`).join('')}${[14,34,54,74,92].map(y=>`<path d="M0 ${y}H100" stroke="#ece2d7" stroke-width="1.2"/>`).join('')}<path d="M0 44 L100 12" stroke="#e2d3c3" stroke-width="5"/><path d="M0 84 L100 56" stroke="#e2d3c3" stroke-width="3"/></svg>`;
 const V={
 inicio:()=>['',`<div class="hero"><div class="mono">${CUP}</div><h1>Tomémonos<br><em class="g">un café</em></h1><p class="mu">La excusa perfecta para conocer a alguien.</p><blockquote>Las mejores historias empezaron con un "¿nos tomamos un café?". Un café no compromete: dura lo que dura la taza. Si hay química, se pide otro.</blockquote></div>
-<div class="card"><p style="margin:0"><b>Así funciona:</b> sirves tu taza en un café cercano, alguien brinda contigo con un Chin-chin y se ven en menos de una hora.</p></div>
+<div class="card"><p style="margin:0"><b>Así funciona:</b> te sientas en un café cercano y dejas una silla libre. Alguien que te guste te dice "¿Un café?", se sienta a compartirlo contigo y se ven en menos de una hora.</p></div>
 <button class="bt" data-go="verif">Comenzar</button><p class="note">Prototipo con personas y cafés de ejemplo.</p>`],
 verif:()=>['Crear cuenta',`${steps(1)}<h2>Tu número</h2><p class="mu">Paso 1 de 3 · solo mayores de 18 años</p>
 <label class="l" for="cel">Celular</label><input id="cel" inputmode="tel" value="300 123 4567">
@@ -151,7 +151,7 @@ taza:()=>['Tu perfil',`${steps(2)}<h2>Arma tu perfil</h2><p class="mu">Paso 2 de
 <h3>1. Tus fotos</h3><p class="hint">La primera es tu foto de perfil. Mínimo 3, máximo 6.</p>
 <div class="alb">${[0,1,2,3,4,5].map(i=>`<label class="slot${S.fotos[i]?' f':''}">${i===0?'<em>Perfil</em>':''}${S.fotos[i]?`<img src="${esc(S.fotos[i])}" alt="Foto ${i+1}">`:(i<3?'+ Subir<br>obligatoria':'+ Subir<br>opcional')}<input type="file" accept="image/*" data-foto="${i}" aria-label="Subir foto ${i+1}"></label>`).join('')}</div>
 <p class="hint">${S.fotos.filter(Boolean).length} de 3 mínimas · <button class="chip" style="min-height:30px;padding:2px 10px;font-size:12px" data-act="demo">Usar fotos de ejemplo</button></p>
-<h3>2. ¿Qué café eres?</h3><p class="hint">Es tu forma de ser. Elige uno.</p><div class="grid">${TIPOS.map(([ic,a,b])=>`<button class="opt${S.tipo===a?' on':''}" data-tipo="${a}"><span class="ic">${ic}</span><strong>${a}</strong><span>${b}</span></button>`).join('')}</div>
+<h3>2. ¿Qué café eres?</h3><p class="hint">Es tu forma de ser. Elige uno.</p><div class="grid">${TIPOS.map(([ic,a,b])=>`<button class="opt${S.tipo===a?' on':''}" data-tipo="${a}"${a==='Aromática'?' style="grid-column:1/-1"':''}><span class="ic">${ic}</span><strong>${a}</strong><span>${b}</span></button>`).join('')}</div>
 <h3>3. ¿Qué buscas?</h3><p class="hint">Elige uno. Lo puedes cambiar cuando quieras.</p><div class="chips">${BUSCA.map(b=>`<button class="chip${S.busca===b?' on':''}" data-busca="${b}">${b}</button>`).join('')}</div>
 <h3>4. Tus gustos</h3><p class="hint">Elige 3 · llevas ${S.gustos.size} de 3</p><div class="chips">${GUSTOS.map(g=>`<button class="chip${S.gustos.has(g)?' on':''}" data-gusto="${g}">${S.gustos.has(g)?'✓ ':''}${g}</button>`).join('')}</div>
 <h3>5. Pregunta del día</h3><p class="hint">¿Qué harías con un día libre?</p><input id="resp" value="${esc(S.resp)}" placeholder="Escribe tu respuesta">
@@ -160,27 +160,27 @@ taza:()=>['Tu perfil',`${steps(2)}<h2>Arma tu perfil</h2><p class="mu">Paso 2 de
 selfie:()=>['Verificación',`${steps(3)}<h2>¿Eres tú?</h2><p class="mu">Paso 3 de 3 · tómate una selfie en vivo (gira la cabeza y parpadea). La comparamos con tu foto de perfil y no se guarda.</p>
 <div class="card"><div class="cmp"><div><div class="duo" style="margin:0"><div class="a">${myImg()}</div></div>Foto de perfil</div><div style="font-size:22px;color:var(--cafe)">⇄</div><div><div class="duo" style="margin:0"><div class="a" id="cam">${S.ver?myImg():'📷'}</div></div>Selfie en vivo</div></div><p id="sv" class="mu ctr" style="margin:14px 0 0">${S.ver?'✓ Eres la misma persona':'Lista para comparar'}</p></div>
 <button class="bt" data-act="selfie">${S.ver?'Entrar al mapa':'Tomar selfie y verificar'}</button><button class="bt s" data-go="taza">Cambiar mi foto de perfil</button>`],
-mapa:()=>{const me=S.mia?CAFES[S.mia.k]:{x:72,y:50};return['Cafés cerca de ti',`<p class="mu">Toca a una persona para ver su taza, o un café para ver quién está ahí.</p><div class="map">${MAPBG}
+mapa:()=>{const me=S.mia?CAFES[S.mia.k]:{x:72,y:50};return['Cafés cerca de ti',`<p class="mu">Toca a una persona para ver su perfil, o un café para ver quién está sentado ahí.</p><div class="map">${MAPBG}
 ${CAFES.map((c,i)=>`<button class="cafe" style="left:${c.x}%;top:${c.y}%" data-local="${i}" aria-label="Ver ${esc(c.n)}"><i>${CUP}</i><small>${esc(c.n)}</small></button>`).join('')}
 ${GENTE.map((p,i)=>{const c=CAFES[p.k];return`<button class="pin${p.min<10?' cold':''}" style="left:${c.x+16}%;top:${c.y+22}%;--ring:${p.min<10?'#b5a89b':'#6f4428'};--pct:${Math.round(p.min/60*100)}%" data-p="${i}" aria-label="${esc(p.n)} en ${esc(c.n)}"><span class="ph2">${face(p)}</span><i></i><b>${esc(p.n)} · ${p.min} min</b></button>`}).join('')}
-<button class="pin me" style="left:${Math.max(me.x-12,15)}%;top:${me.y+2}%;--ring:${S.aro};--pct:${S.mia?100:0}%" data-go="${S.mia?'mia':'servir'}" aria-label="${S.mia?'Ver mi taza':'Servir mi taza'}"><span class="ph2"><span style="background:var(--crema);color:var(--cafe)">${myImg()}</span></span><i></i><b>${S.mia?'Tu taza · '+S.mia.d+' min':'Tú · servir taza'}</b></button>
+<button class="pin me" style="left:${Math.max(me.x-12,15)}%;top:${me.y+2}%;--ring:${S.aro};--pct:${S.mia?100:0}%" data-go="${S.mia?'mia':'servir'}" aria-label="${S.mia?'Ver mi mesa':'Sentarme a un café'}"><span class="ph2"><span style="background:var(--crema);color:var(--cafe)">${myImg()}</span></span><i></i><b>${S.mia?'Tu mesa · '+S.mia.d+' min':'Tú · sentarme'}</b></button>
 <button class="mesa" data-go="mesa">Mesa compartida · ${S.mesa}/4</button></div>`]},
 local:()=>{const c=CAFES[S.local],aqui=GENTE.map((p,i)=>[p,i]).filter(([p])=>p.k===S.local);return[c.n,`<div class="card"><span class="tag">Café aliado</span><h2 style="margin-top:10px">${esc(c.n)}</h2><p class="mu" style="margin:0">A ${300+S.local*250} m · abierto hasta las 8:00 p. m.</p></div>
-<h3>Tazas servidas aquí</h3>${aqui.length?aqui.map(([p,i])=>`<button class="opt" style="width:100%;margin-bottom:10px" data-p="${i}"><div class="row"><span class="ph2" style="width:44px;height:44px;border-radius:50%;display:grid;overflow:hidden;flex:none">${face(p)}</span><span><strong>${esc(p.n)}, ${p.e} · ${esc(p.t)}</strong><span>${esc(p.carta)} · ${p.min} min</span></span></div></button>`).join(''):'<p class="mu">Nadie todavía. Sé la primera taza.</p>'}
-<button class="bt" data-act="serviraqui">Servir mi taza aquí</button>`]},
+<h3>Personas sentadas aquí</h3>${aqui.length?aqui.map(([p,i])=>`<button class="opt" style="width:100%;margin-bottom:10px" data-p="${i}"><div class="row"><span class="ph2" style="width:44px;height:44px;border-radius:50%;display:grid;overflow:hidden;flex:none">${face(p)}</span><span><strong>${esc(p.n)}, ${p.e} · ${esc(p.t)}</strong><span>${esc(p.carta)} · ${p.min} min</span></span></div></button>`).join(''):'<p class="mu">Nadie todavía. Sé la primera persona en sentarse.</p>'}
+<button class="bt" data-act="serviraqui">Sentarme aquí</button>`]},
 perfil:()=>{const p=GENTE[S.p],c=CAFES[p.k];return[p.n,`<div class="car" id="car">${p.f.map((e,i)=>`<div style="background:linear-gradient(160deg,${p.c},#3a2418 85%)">${esc(p.n[0])}<small>${i===0?'Perfil · ':''}${esc(e)} · ${i+1}/${p.f.length}</small></div>`).join('')}</div>
 <div class="carb"><button data-car="-1" aria-label="Foto anterior">‹</button><button data-car="1" aria-label="Foto siguiente">›</button></div>
 <h2>${esc(p.n)}, ${p.e} <span class="ver">✓ Verificada</span></h2><span class="tag">${esc(p.t)}</span><span class="tag">Busca: ${esc(p.int)}</span>
-<div class="card" style="margin-top:12px"><p class="sf" style="margin:0">${esc(p.carta)}</p><p class="mu">${esc(c.n)} · su taza se enfría en ${p.min} min</p><div class="bar"><i style="width:${Math.round(p.min/60*100)}%"></i></div>
+<div class="card" style="margin-top:12px"><p class="sf" style="margin:0">${esc(p.carta)}</p><p class="mu">${esc(c.n)} · se levanta en ${p.min} min</p><div class="bar"><i style="width:${Math.round(p.min/60*100)}%"></i></div>
 <p class="hint" style="margin-bottom:6px">Le gusta</p><div>${p.g.map(g=>`<span class="pill">${esc(g)}</span>`).join('')}</div><p class="hint" style="margin:10px 0 2px">¿Qué haría con un día libre?</p><p style="margin:0"><em class="g">"${esc(p.r)}"</em></p></div>
-<button class="bt" data-act="chin">Chin-chin</button><button class="bt s" data-go="mapa">Seguir viendo</button>`]},
+<button class="bt" data-act="chin">¿Un café?</button><button class="bt s" data-go="mapa">Seguir viendo</button>`]},
 match:()=>{const p=GENTE[S.p];return['',`<div class="duo"><div class="a l">${myImg()}</div><div class="a r" style="background:linear-gradient(150deg,${p.c},#3a2418)">${esc(p.n[0])}</div></div>
-<h1 class="ctr">Chin-chin</h1><p class="ctr mu">Tú y ${esc(p.n)} se toman un café en <b style="color:var(--cafe)">${esc(CAFES[p.k].n)}</b>.</p>
+<h1 class="ctr">¡Hay café!</h1><p class="ctr mu">Tú y ${esc(p.n)} se toman un café en <b style="color:var(--cafe)">${esc(CAFES[p.k].n)}</b>.</p>
 <div class="card"><h3 style="margin-top:0">La borra del café dice</h3><p style="margin:0"><em class="g">${esc(BORRA[S.p%BORRA.length])}</em></p></div>
 <button class="bt" data-act="chat">Abrir chat para cuadrar</button><button class="bt s" data-go="mapa">Volver al mapa</button><p class="note">El match es gratis. El chat se abre si uno de los dos es miembro.</p>`]},
 pago:()=>['Membresía',`<h2>Miembro <em class="g">del café</em></h2><p class="mu">Si uno de los dos es miembro, el chat se abre para ambos. Primera semana gratis.</p>
 ${[['Mensual','11.900','al mes'],['Trimestral','29.900','cada 3 meses'],['Anual','99.900','al año · 2 meses gratis']].map(([a,b,c],i)=>`<button class="opt${i===0?' on':''}" style="width:100%;margin-bottom:10px" data-plan="${a}"><div class="plan"><span><strong>${a}</strong><span>${c}</span></span><b>$${b}</b></div></button>`).join('')}
-<p class="mu">Incluye chat con todos tus matches, tazas ilimitadas, ver quién brindó contigo y Mesa compartida. Cancelas en 2 toques. IVA incluido.</p>
+<p class="mu">Incluye chat con todos tus matches, sentarte las veces que quieras, ver quién quiere café contigo y Mesa compartida. Cancelas en 2 toques. IVA incluido.</p>
 <button class="bt" data-act="pagar">Probar 7 días gratis</button><button class="bt s" data-go="mapa">Ahora no</button>`],
 chat:()=>{const p=GENTE[S.p];return[p.n,`<p class="mu">Este chat dura hasta el café, máximo 2 horas. Sin fotos ni números.</p><div class="bar"><i style="width:85%"></i></div>
 <div class="msg">Hola, estoy en ${esc(CAFES[p.k].n)}, en la mesa del fondo.</div><div id="ms">${S.hist.map(m=>`<div class="msg${m[0]?' me':''}">${esc(m[1])}</div>`).join('')}</div>
@@ -192,13 +192,13 @@ cafe:()=>{const p=GENTE[S.p];return['En el café',`<div class="card"><h3 style="
 otro:()=>{const p=GENTE[S.p];return['',`<h1 class="ctr" style="margin-top:30px">¿Pedimos <em class="g">otro</em>?</h1><p class="mu ctr">Si ${esc(p.n)} y tú dicen que sí, quedan como Amigos de café.</p>
 <button class="bt" data-act="otro">Sí, pidamos otro</button><button class="bt s" data-act="nootro">Fue solo un café</button>
 <div class="card" style="margin-top:16px"><h3 style="margin-top:0">¿Llegó y fue respetuoso?</h3><div class="chips"><button class="chip" data-act="calif">Sí, todo bien</button><button class="chip" data-act="rep">Reportar</button></div></div>`]},
-servir:()=>['Servir mi taza',`<h3 style="margin-top:4px">1. ¿Qué plan propones?</h3><p class="hint">Es lo que verán en tu taza. Elige uno.</p><div class="grid">${CARTAS.map(([ic,a,b],i)=>`<button class="opt${i===0?' on':''}" data-carta="${a}"><span class="ic">${ic}</span><strong>${a}</strong><span>${b}</span></button>`).join('')}</div>
+servir:()=>['Sentarme a un café',`<h3 style="margin-top:4px">1. ¿Qué plan propones?</h3><p class="hint">Es lo que verán en tu mesa. Elige uno.</p><div class="grid">${CARTAS.map(([ic,a,b],i)=>`<button class="opt${i===0?' on':''}" data-carta="${a}"><span class="ic">${ic}</span><strong>${a}</strong><span>${b}</span></button>`).join('')}</div>
 <h3>2. ¿En qué café?</h3><div class="chips">${CAFES.map((c,i)=>`<button class="chip${i===S.donde?' on':''}" data-donde="${i}">${esc(c.n)}</button>`).join('')}</div>
-<h3>3. ¿Cuánto tiempo esperas?</h3><p class="hint">Después la taza se enfría y desaparece del mapa.</p><div class="chips">${[30,45,60].map((d,i)=>`<button class="chip${i===2?' on':''}" data-dur="${d}">${d} min</button>`).join('')}</div>
-<button class="bt" data-act="servir">Servir taza</button><p class="note">Gratis: 1 taza al día. Frases fijas, sin texto libre.</p>`],
-mia:()=>['Mi taza',`<div class="card"><p class="sf" style="margin:0">${esc(S.mia.c)}</p><p class="mu">${esc(CAFES[S.mia.k].n)} · se enfría en ${S.mia.d} min</p><div class="bar"><i style="width:100%"></i></div></div>
-<h3>Brindaron contigo</h3><p class="hint">Toca para ver su perfil y devolver el Chin-chin.</p>${GENTE.slice(0,2).map((p,i)=>`<button class="opt" style="width:100%;margin-bottom:10px" data-p="${i}"><strong>${esc(p.n)} · ${esc(p.t)}</strong><span>${esc(p.g.join(' · '))}</span></button>`).join('')}
-<button class="bt r" data-act="retirar">Retirar mi taza</button>`],
+<h3>3. ¿Cuánto tiempo esperas?</h3><p class="hint">Después te levantas y desapareces del mapa.</p><div class="chips">${[30,45,60].map((d,i)=>`<button class="chip${i===2?' on':''}" data-dur="${d}">${d} min</button>`).join('')}</div>
+<button class="bt" data-act="servir">Sentarme y esperar</button><p class="note">Gratis: 1 café al día. Frases fijas, sin texto libre.</p>`],
+mia:()=>['Mi mesa',`<div class="card"><p class="sf" style="margin:0">${esc(S.mia.c)}</p><p class="mu">${esc(CAFES[S.mia.k].n)} · esperas ${S.mia.d} min</p><div class="bar"><i style="width:100%"></i></div></div>
+<h3>Quieren un café contigo</h3><p class="hint">Toca para ver su perfil y responder "¿Un café?".</p>${GENTE.slice(0,2).map((p,i)=>`<button class="opt" style="width:100%;margin-bottom:10px" data-p="${i}"><strong>${esc(p.n)} · ${esc(p.t)}</strong><span>${esc(p.g.join(' · '))}</span></button>`).join('')}
+<button class="bt r" data-act="retirar">Levantarme de la mesa</button>`],
 mesa:()=>{const nombres=['Laura','Andrés','Tú','Sofía'];return['Mesa compartida',`<div class="card"><span class="tag">Hora del tinto · 5:00 p. m.</span><h2 style="margin-top:12px">Mesa de cuatro en Café Lucerna</h2><p class="mu">Más cómodo para quien es tímido y más seguro: se conocen en grupo.</p>
 <div class="seats">${[0,1,2,3].map(i=>i<S.mesa?`<div class="seat f">${nombres[i]}</div>`:`<button class="seat" data-act="sentar">+ Silla libre</button>`).join('')}</div></div>
 ${S.mesa>=3?`<button class="bt s" data-act="levantar">Dejar mi silla</button><p class="note">Cuando se llene la mesa, les avisamos a los cuatro.</p>`:`<button class="bt" data-act="sentar">Tomar una silla</button>`}`]},
@@ -232,12 +232,12 @@ codigo:()=>{toast('Código enviado y confirmado ✓');setTimeout(()=>go('taza'),
 demo:()=>{keep();S.fotos=[demo('Perfil','#8d5b3a'),demo('Foto 2','#a0674a'),demo('Foto 3','#5b6b80')];redraw()},
 guardar:()=>{keep();if(S.fotos.filter(Boolean).length<3||!S.fotos[0])return toast('Sube tu foto de perfil y 2 más');if(!S.tipo)return toast('Elige qué café eres');if(!S.busca)return toast('Elige qué buscas');if(S.gustos.size<3)return toast('Elige 3 gustos');go('selfie')},
 selfie:()=>{if(S.ver)return go('mapa');if(!S.fotos[0])return toast('Primero sube tu foto de perfil'),go('taza');document.getElementById('sv').textContent='Comparando con tu foto de perfil…';document.getElementById('cam').innerHTML='⏳';setTimeout(()=>{S.ver=true;toast('✓ Verificado: eres la misma persona');go('selfie')},1200)},
-chin:()=>{toast('Chin-chin enviado…');setTimeout(()=>go('match'),800)},
+chin:()=>{toast('Le preguntaste: ¿Un café?');setTimeout(()=>go('match'),800)},
 chat:()=>go(S.miembro?'chat':'pago'),
 pagar:()=>{S.miembro=true;toast('Membresía activa · 7 días gratis');go('chat')},
 serviraqui:()=>{S.donde=S.local;go('servir')},
-servir:()=>{S.mia={c:v.querySelector('[data-carta].on').dataset.carta,d:+v.querySelector('[data-dur].on').dataset.dur,k:+v.querySelector('[data-donde].on').dataset.donde};toast('Taza servida en '+CAFES[S.mia.k].n);go('mapa')},
-retirar:()=>{S.mia=null;toast('Retiraste tu taza');go('mapa')},
+servir:()=>{S.mia={c:v.querySelector('[data-carta].on').dataset.carta,d:+v.querySelector('[data-dur].on').dataset.dur,k:+v.querySelector('[data-donde].on').dataset.donde};toast('Te sentaste en '+CAFES[S.mia.k].n);go('mapa')},
+retirar:()=>{S.mia=null;toast('Te levantaste de la mesa');go('mapa')},
 sentar:()=>{S.mesa=3;toast('Tienes tu silla · falta una persona');go('mesa')},
 levantar:()=>{S.mesa=2;toast('Dejaste tu silla');go('mesa')},
 contacto:()=>{S.contacto=document.getElementById('cont').value;toast('Contacto guardado')},
