@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tomémonos un café</title>
-<meta name="claude:search" content="Prototipo clicable de una app móvil premium para conocer gente cerca a través de un café. Mapa claro que se arrastra y se acerca, con selector de ciudad, cafés y cafeterías, personas como retratos con aro de color, álbum de fotos, botón ¿Un café? para hacer match, membresía y verificación de seguridad. Estética limpia en fondo blanco con bordes y botones color café, parecida a una app social o de citas exclusiva.">
+<meta name="claude:search" content="Prototipo clicable de una app móvil premium para conocer gente cerca a través de un café. Mapa claro que se arrastra y se acerca, con buscador de país y ciudad, cafés y cafeterías, personas como retratos con aro de color, álbum de fotos, botón ¿Un café? para hacer match, membresía y verificación de seguridad. Estética limpia en fondo blanco con bordes y botones color café, parecida a una app social o de citas exclusiva.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -71,7 +71,8 @@ label.l{display:block;font-size:13px;color:var(--mute);margin:12px 0 6px}
 .sheet{position:absolute;left:10px;right:10px;bottom:10px;background:#fff;border:1.5px solid var(--cafe);border-radius:20px;padding:14px;box-shadow:0 10px 30px #6f442833}.sheet .x{position:absolute;right:8px;top:6px;border:0;background:none;font-size:22px;color:var(--mute);cursor:pointer;width:36px;height:36px}
 .sheet .av{width:48px;height:48px;border-radius:50%;overflow:hidden;display:grid;flex:none}.sheet .av span{display:grid;place-items:center;color:#fff;font:500 20px 'Playfair Display',serif}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.two .bt{margin-top:12px;min-height:46px}
-.city{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-bottom:6px}.city .chip{flex:none}
+.loc{display:flex;align-items:center;gap:10px;width:100%;border:1.5px solid var(--cafe);background:#fff;border-radius:16px;padding:10px 14px;font:inherit;color:var(--ink);cursor:pointer;text-align:start;margin-bottom:8px}.loc span{flex:1}.loc small{color:var(--mute);display:block;font-size:12px}.loc b{color:var(--cafe);font-size:14px}
+.li{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:52px;border:0;border-bottom:1px solid var(--line);background:none;font:inherit;color:var(--ink);text-align:start;cursor:pointer;padding:8px 4px}.li small{color:var(--mute)}.li:hover{background:var(--crema)}
 .mesa{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);border:0;background:var(--cafe);color:#fff;border-radius:99px;padding:9px 18px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
 .nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:10px 14px 16px;border-top:1px solid var(--line)}
 .nav button{min-height:52px;border-radius:99px;border:1.5px solid var(--cafe);background:#fff;color:var(--cafe);font:inherit;font-size:14px;font-weight:700;cursor:pointer}
@@ -131,7 +132,9 @@ const BUSCA=['Amistad','Negocios','Cita','Lo que salga'];
 const CARTAS=[['🤝','¿Nos tomamos un café?','Cada uno paga lo suyo'],['🎁','Te invito un café','Invito yo'],['🙋','Invítame un café','Busco quien invite'],['🪑','Tengo una silla libre','Ya estoy en el café'],['💼','Café de negocios','Hablar de trabajo o ideas'],['👋','Café de amigos','Solo amistad']];
 const GUSTOS=['Emprender','Viajes','Fútbol','Música','Libros','Idiomas','Cine','Mascotas','Bici','Cocina'];
 const AROS=[['Café','#6f4428'],['Caramelo','#c08a4f'],['Canela','#a0522d'],['Oro','#c9a46a']];
-const CIUDADES=[{n:'Bogotá',c:['Café Lucerna','Tostado Café','Cafetería La Esquina','Café del Parque']},{n:'Medellín',c:['Café La Loma','Grano y Barra','Café del Poblado','Tinto Bonito']},{n:'Ciudad de México',c:['Café Jacarandá','La Taza Roja','Café Colonia','Barra 17']},{n:'Madrid',c:['Café del Retiro','Grano Gato','Café Malasaña','La Cafetera']},{n:'Miami',c:['Café Brickell','Colada Corner','Wynwood Roast','Café Bayside']}];
+const PAISES=[['Colombia',['Bogotá','Medellín','Cali','Barranquilla','Cartagena','Bucaramanga','Pereira','Manizales','Santa Marta']],['México',['Ciudad de México','Guadalajara','Monterrey','Cancún','Puebla']],['España',['Madrid','Barcelona','Valencia','Sevilla','Málaga']],['Estados Unidos',['Miami','Nueva York','Los Ángeles','Houston','Orlando']],['Argentina',['Buenos Aires','Córdoba','Rosario','Mendoza']],['Chile',['Santiago','Valparaíso','Concepción']],['Perú',['Lima','Cusco','Arequipa']],['Ecuador',['Quito','Guayaquil','Cuenca']],['Panamá',['Ciudad de Panamá']],['Costa Rica',['San José']],['República Dominicana',['Santo Domingo','Punta Cana']],['Venezuela',['Caracas','Maracaibo']],['Brasil',['São Paulo','Río de Janeiro']],['Canadá',['Toronto','Montreal']]];
+const CUR={'Bogotá':['Café Lucerna','Tostado Café','Cafetería La Esquina','Café del Parque'],'Medellín':['Café La Loma','Grano y Barra','Café del Poblado','Tinto Bonito'],'Ciudad de México':['Café Jacarandá','La Taza Roja','Café Colonia','Barra 17'],'Madrid':['Café del Retiro','Grano Gato','Café Malasaña','La Cafetera'],'Miami':['Café Brickell','Colada Corner','Wynwood Roast','Café Bayside']};
+const norm=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const CAFES=[{n:'Café Lucerna',x:24,y:20},{n:'Tostado Café',x:72,y:28},{n:'Cafetería La Esquina',x:28,y:56},{n:'Café del Parque',x:70,y:64}];
 const GENTE=[
 {n:'Laura',e:27,t:'Capuchino',c:'#a0674a',k:0,min:42,carta:'¿Nos tomamos un café?',g:['Libros','Viajes','Cine'],r:'Iría a un pueblo que no conozca, sin plan.',int:'Amistad',f:['En la librería','Caminando el pueblo','Mi café favorito']},
@@ -139,16 +142,20 @@ const GENTE=[
 {n:'Valentina',e:25,t:'Frappé',c:'#a65468',k:2,min:55,carta:'Tengo una silla libre',g:['Música','Mascotas','Cocina'],r:'Concierto en la noche y arepa a la salida.',int:'Lo que salga',f:['Cantando','Con Lupe, mi perra','Cocinando']},
 {n:'Camilo',e:34,t:'Tinto',c:'#4f7a6a',k:3,min:6,carta:'Te invito un café',g:['Fútbol','Cine','Viajes'],r:'Partido con amigos y luego asado.',int:'Cita',f:['En el estadio','Festival de cine','De viaje']}];
 const BORRA=['Cuéntale tu peor cita o reunión, en un minuto.','Adivinen qué pidió la mesa de al lado.','Dos verdades y una mentira: cada uno.','El mejor café de tu vida: ¿cuál y dónde?'];
-const S={fotos:[],aro:'#6f4428',tipo:null,busca:null,gustos:new Set(),resp:'',p:null,miembro:false,mia:null,mesa:2,hist:[],ver:false,donde:0,city:0,sel:null,z:1,tx:0,ty:0,local:0,contacto:'Mamá · 310 555 0000'};
+const S={fotos:[],aro:'#6f4428',tipo:null,busca:null,gustos:new Set(),resp:'',p:null,miembro:false,mia:null,mesa:2,hist:[],ver:false,donde:0,lugar:{p:'Colombia',c:'Bogotá'},pais:null,sel:null,z:1,tx:0,ty:0,local:0,contacto:'Mamá · 310 555 0000'};
 const v=document.getElementById('v'),tt=document.getElementById('tt'),nav=document.getElementById('nav'),back=document.getElementById('back');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),2400)};
 const face=p=>`<span style="background:linear-gradient(150deg,${p.c},#3a2418)">${esc(p.n[0])}</span>`;
-const CN=i=>CIUDADES[S.city].c[i];
+const CN=i=>(CUR[S.lugar.c]||['Café Central','Tostado '+S.lugar.c,'Cafetería La Esquina','Café del Parque'])[i];
 const myImg=()=>S.fotos[0]?`<img src="${esc(S.fotos[0])}" alt="">`:'Tú';
 const steps=n=>`<div class="steps">${[1,2,3].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')}</div>`;
 const demo=(t,c)=>'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c}"/><stop offset="1" stop-color="#3a2418"/></linearGradient></defs><rect width="300" height="400" fill="url(#g)"/><circle cx="150" cy="150" r="60" fill="#fff4"/><rect x="70" y="230" width="160" height="140" rx="70" fill="#fff4"/><text x="150" y="385" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#fff">${t}</text></svg>`);
 const MAPBG=`<svg class="bg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="50" y="2" width="36" height="16" rx="3" fill="#e3eddc"/>${[12,30,48,66,84].map(x=>`<path d="M${x} 0V100" stroke="#ece2d7" stroke-width="1.2"/>`).join('')}${[14,34,54,74,92].map(y=>`<path d="M0 ${y}H100" stroke="#ece2d7" stroke-width="1.2"/>`).join('')}<path d="M0 44 L100 12" stroke="#e2d3c3" stroke-width="5"/><path d="M0 84 L100 56" stroke="#e2d3c3" stroke-width="3"/></svg>`;
+const lista=q=>{q=norm(q.trim());if(!q&&S.pais){const c=PAISES.find(x=>x[0]===S.pais);return`<button class="li" data-pais="">‹ Todos los países</button><h3>${esc(c[0])}</h3>`+c[1].map(n=>`<button class="li" data-ciudad="${esc(n)}" data-cp="${esc(c[0])}"><span>${esc(n)}</span><small>${n===S.lugar.c?'✓ Actual':'›'}</small></button>`).join('')}
+if(!q)return'<h3>Países</h3>'+PAISES.map(([pn,cs])=>`<button class="li" data-pais="${esc(pn)}"><span>${esc(pn)}</span><small>${cs.length} ${cs.length===1?"ciudad":"ciudades"} ›</small></button>`).join('');
+const ps=PAISES.filter(x=>norm(x[0]).includes(q)),cs=PAISES.flatMap(([pn,c])=>c.filter(n=>norm(n).includes(q)).map(n=>[n,pn]));
+return(ps.length?'<h3>Países</h3>'+ps.map(([pn,c])=>`<button class="li" data-pais="${esc(pn)}"><span>${esc(pn)}</span><small>${c.length} ${c.length===1?"ciudad":"ciudades"} ›</small></button>`).join(''):'')+(cs.length?'<h3>Ciudades</h3>'+cs.map(([n,pn])=>`<button class="li" data-ciudad="${esc(n)}" data-cp="${esc(pn)}"><span>${esc(n)}</span><small>${esc(pn)}</small></button>`).join(''):'')||'<p class="mu" style="margin-top:14px">No encontramos ese lugar en el prototipo. En la app real saldrá cualquier ciudad.</p>'};
 const V={
 inicio:()=>['',`<div class="hero"><div class="mono">${CUP}</div><h1>Tomémonos<br><em class="g">un café</em></h1><p class="mu">La excusa perfecta para conocer a alguien.</p><blockquote>Las mejores historias empezaron con un "¿nos tomamos un café?". Un café no compromete: dura lo que dura la taza. Si hay química, se pide otro.</blockquote></div>
 <div class="card"><p style="margin:0"><b>Así funciona:</b> te sientas en un café cercano y dejas una silla libre. Alguien que te guste te dice "¿Un café?", se sienta a compartirlo contigo y se ven en menos de una hora.</p></div>
@@ -170,13 +177,15 @@ taza:()=>['Tu perfil',`${steps(2)}<h2>Arma tu perfil</h2><p class="mu">Paso 2 de
 selfie:()=>['Verificación',`${steps(3)}<h2>¿Eres tú?</h2><p class="mu">Paso 3 de 3 · tómate una selfie en vivo (gira la cabeza y parpadea). La comparamos con tu foto de perfil y no se guarda.</p>
 <div class="card"><div class="cmp"><div><div class="duo" style="margin:0"><div class="a">${myImg()}</div></div>Foto de perfil</div><div style="font-size:22px;color:var(--cafe)">⇄</div><div><div class="duo" style="margin:0"><div class="a" id="cam">${S.ver?myImg():'📷'}</div></div>Selfie en vivo</div></div><p id="sv" class="mu ctr" style="margin:14px 0 0">${S.ver?'✓ Eres la misma persona':'Lista para comparar'}</p></div>
 <button class="bt" data-act="selfie">${S.ver?'Entrar al mapa':'Tomar selfie y verificar'}</button><button class="bt s" data-go="taza">Cambiar mi foto de perfil</button>`],
-mapa:()=>{const me=S.mia?CAFES[S.mia.k]:{x:72,y:50},cn=CIUDADES[S.city].c,q=S.sel!==null?GENTE[S.sel]:null;return['Cafés cerca de ti',`<div class="chips city" role="group" aria-label="Ciudad">${CIUDADES.map((c,i)=>`<button class="chip${i===S.city?' on':''}" data-city="${i}">${esc(c.n)}</button>`).join('')}</div>
+mapa:()=>{const me=S.mia?CAFES[S.mia.k]:{x:72,y:50},cn=[0,1,2,3].map(CN),q=S.sel!==null?GENTE[S.sel]:null;return['Cafés cerca de ti',`<button class="loc" data-go="lugar" aria-label="Cambiar país o ciudad">📍<span><small>Estás viendo</small>${esc(S.lugar.c)}, ${esc(S.lugar.p)}</span><b>Cambiar</b></button>
 <p class="hint">Los cafés marcan dónde se toman el café. Arrastra el mapa y usa + y − para acercar.</p><div class="map" id="map"><div class="lay" id="lay" style="--z:${S.z};transform:translate(${S.tx}px,${S.ty}px) scale(${S.z})">${MAPBG}
 ${CAFES.map((c,i)=>`<button class="cafe" style="left:${c.x}%;top:${c.y}%" data-local="${i}" aria-label="Ver ${esc(cn[i])}"><i>${CUP}</i><small>${esc(cn[i])}</small></button>`).join('')}
 ${GENTE.map((p,i)=>{const c=CAFES[p.k];return`<button class="pin${p.min<10?' cold':''}${S.sel===i?' sel':''}" style="left:${c.x+16}%;top:${c.y+22}%;--ring:${p.min<10?'#b5a89b':'#6f4428'};--pct:${Math.round(p.min/60*100)}%" data-sel="${i}" aria-label="${esc(p.n)} en ${esc(cn[p.k])}"><span class="ph2">${face(p)}</span><i></i><b>${esc(p.n)} · ${p.min} min</b></button>`}).join('')}
 <button class="pin me" style="left:${Math.max(me.x-12,15)}%;top:${me.y+2}%;--ring:${S.aro};--pct:${S.mia?100:0}%" data-go="${S.mia?'mia':'servir'}" aria-label="${S.mia?'Ver mi mesa':'Sentarme a un café'}"><span class="ph2"><span style="background:var(--crema);color:var(--cafe)">${myImg()}</span></span><i></i><b>${S.mia?'Tu mesa · '+S.mia.d+' min':'Tú · sentarme'}</b></button></div>
 <div class="mctl"><button data-zoom="1" aria-label="Acercar">+</button><button data-zoom="-1" aria-label="Alejar">−</button><button data-act="centrar" aria-label="Centrar en mí">◎</button></div>
 ${q?`<div class="sheet"><button class="x" data-act="cerrar" aria-label="Cerrar">×</button><div class="row"><span class="av">${face(q)}</span><span><strong>${esc(q.n)}, ${q.e} · ${esc(q.t)}</strong><br><span class="mu" style="font-size:13px">${esc(q.carta)} · ${esc(cn[q.k])} · ${q.min} min</span></span></div><div class="two"><button class="bt" data-pc="${S.sel}">¿Un café?</button><button class="bt s" data-p="${S.sel}">Ver perfil</button></div></div>`:`<button class="mesa" data-go="mesa">Mesa compartida · ${S.mesa}/4</button>`}</div>`]},
+lugar:()=>['País y ciudad',`<label class="l" for="bus">Busca un país o una ciudad</label><input id="bus" placeholder="Ej.: Colombia, Madrid, Lima" autocomplete="off">
+<div id="res">${lista('')}</div><p class="note">En la app real aparece cualquier ciudad del mundo.</p>`],
 local:()=>{const c=CAFES[S.local],cnm=CN(S.local),aqui=GENTE.map((p,i)=>[p,i]).filter(([p])=>p.k===S.local);return[cnm,`<div class="card"><span class="tag">Café aliado</span><h2 style="margin-top:10px">${esc(cnm)}</h2><p class="mu" style="margin:0">A ${300+S.local*250} m · abierto hasta las 8:00 p. m.</p></div>
 <h3>Personas sentadas aquí</h3>${aqui.length?aqui.map(([p,i])=>`<button class="opt" style="width:100%;margin-bottom:10px" data-p="${i}"><div class="row"><span class="ph2" style="width:44px;height:44px;border-radius:50%;display:grid;overflow:hidden;flex:none">${face(p)}</span><span><strong>${esc(p.n)}, ${p.e} · ${esc(p.t)}</strong><span>${esc(p.carta)} · ${p.min} min</span></span></div></button>`).join(''):'<p class="mu">Nadie todavía. Sé la primera persona en sentarse.</p>'}
 <button class="bt" data-act="serviraqui">Sentarme aquí</button>`]},
@@ -219,9 +228,9 @@ seg:()=>['Seguridad',`<div class="card"><h3 style="margin-top:0">${S.ver?'✓ Ro
 <div class="card"><h3 style="margin-top:0">Reglas</h3><p class="mu" style="margin:0">Solo cafés aliados o lugares públicos. Tu ubicación es aproximada (300 m). Reportar y bloquear en un toque. Emergencias: 123.</p></div>
 <button class="bt r" data-act="sos">Botón de ayuda</button>`]
 };
-const BACK={verif:'inicio',taza:'verif',selfie:'taza',perfil:'mapa',local:'mapa',match:'perfil',pago:'match',chat:'match',cafe:'chat',otro:'cafe',servir:'mapa',mia:'mapa',mesa:'mapa'};
+const BACK={lugar:'mapa',verif:'inicio',taza:'verif',selfie:'taza',perfil:'mapa',local:'mapa',match:'perfil',pago:'match',chat:'match',cafe:'chat',otro:'cafe',servir:'mapa',mia:'mapa',mesa:'mapa'};
 let cur='inicio',prev='mapa';
-function go(n){if(n==='seg'&&cur!=='seg')prev=cur;cur=n;const[t,h]=V[n]();tt.textContent=t;v.innerHTML=h;v.scrollTop=0;const cc=v.querySelector('.city .on');if(cc)cc.scrollIntoView({inline:'center',block:'nearest'});back.style.visibility=n==='inicio'?'hidden':'visible';nav.hidden=!['mapa','servir','mesa','mia','local'].includes(n);nav.querySelectorAll('button').forEach(b=>b.classList.toggle('cur',b.dataset.go===n))}
+function go(n){if(n==='seg'&&cur!=='seg')prev=cur;cur=n;const[t,h]=V[n]();tt.textContent=t;v.innerHTML=h;v.scrollTop=0;back.style.visibility=n==='inicio'?'hidden':'visible';nav.hidden=!['mapa','servir','mesa','mia','local'].includes(n);nav.querySelectorAll('button').forEach(b=>b.classList.toggle('cur',b.dataset.go===n))}
 const keep=()=>{const r=document.getElementById('resp');if(r)S.resp=r.value};
 const A0={chin:()=>{toast('Le preguntaste: ¿Un café?');setTimeout(()=>go('match'),800)}};
 const clampMap=()=>{const m=document.getElementById('map');if(!m)return;const lx=(S.z-1)*m.clientWidth/2,ly=(S.z-1)*m.clientHeight/2;S.tx=Math.max(-lx,Math.min(lx,S.tx));S.ty=Math.max(-ly,Math.min(ly,S.ty))};
@@ -238,7 +247,8 @@ document.addEventListener('click',e=>{
 const b=e.target.closest('button');if(!b||b.id==='back'||b.id==='safe')return;const d=b.dataset;
 if(d.go)return go(d.go);
 if(d.p!==undefined){S.p=+d.p;return go('perfil')}
-if(d.city!==undefined){S.city=+d.city;S.sel=null;return redraw()}
+if(d.pais!==undefined){S.pais=d.pais;return go('lugar')}
+if(d.ciudad!==undefined){S.lugar={p:d.cp,c:d.ciudad};S.pais=null;S.sel=null;S.z=1;S.tx=0;S.ty=0;toast('Mapa en '+d.ciudad+', '+d.cp);return go('mapa')}
 if(d.sel!==undefined){S.sel=+d.sel;return redraw()}
 if(d.pc!==undefined){S.p=+d.pc;S.sel=null;return A0.chin()}
 if(d.zoom){S.z=Math.min(3,Math.max(1,S.z+ +d.zoom*.5));clampMap();return redraw()}
@@ -275,6 +285,7 @@ calif:()=>toast('Gracias por calificar'),
 rep:()=>toast('Reporte enviado · cuenta en revisión')};
 if(d.act&&A[d.act])A[d.act]();
 });
+v.addEventListener('input',e=>{if(e.target.id==='bus')document.getElementById('res').innerHTML=lista(e.target.value)});
 document.addEventListener('change',e=>{const i=e.target.dataset.foto;if(i===undefined||!e.target.files[0])return;keep();const r=new FileReader();r.onload=()=>{S.fotos[+i]=r.result;if(+i===0)S.ver=false;redraw()};r.readAsDataURL(e.target.files[0])});
 document.addEventListener('keydown',e=>{const c=document.getElementById('car');if(!c||!['ArrowLeft','ArrowRight'].includes(e.key))return;c.scrollBy({left:c.clientWidth*(e.key==='ArrowRight'?1:-1),behavior:'smooth'})});
 go('inicio');
