@@ -175,7 +175,7 @@ perfil:()=>{const p=GENTE[S.p],c=CAFES[p.k];return[p.n,`<div class="car" id="car
 <p class="hint" style="margin-bottom:6px">Le gusta</p><div>${p.g.map(g=>`<span class="pill">${esc(g)}</span>`).join('')}</div><p class="hint" style="margin:10px 0 2px">¿Qué haría con un día libre?</p><p style="margin:0"><em class="g">"${esc(p.r)}"</em></p></div>
 <button class="bt" data-act="chin">¿Un café?</button><button class="bt s" data-go="mapa">Seguir viendo</button>`]},
 match:()=>{const p=GENTE[S.p];return['',`<div class="duo"><div class="a l">${myImg()}</div><div class="a r" style="background:linear-gradient(150deg,${p.c},#3a2418)">${esc(p.n[0])}</div></div>
-<h1 class="ctr">¡Hay café!</h1><p class="ctr mu">Tú y ${esc(p.n)} se toman un café en <b style="color:var(--cafe)">${esc(CAFES[p.k].n)}</b>.</p>
+<h1 class="ctr" style="font-size:34px">¡Vamos por ese café!</h1><p class="ctr mu">Tú y ${esc(p.n)} se toman un café en <b style="color:var(--cafe)">${esc(CAFES[p.k].n)}</b>.</p>
 <div class="card"><h3 style="margin-top:0">La borra del café dice</h3><p style="margin:0"><em class="g">${esc(BORRA[S.p%BORRA.length])}</em></p></div>
 <button class="bt" data-act="chat">Abrir chat para cuadrar</button><button class="bt s" data-go="mapa">Volver al mapa</button><p class="note">El match es gratis. El chat se abre si uno de los dos es miembro.</p>`]},
 pago:()=>['Membresía',`<h2>Miembro <em class="g">del café</em></h2><p class="mu">Si uno de los dos es miembro, el chat se abre para ambos. Primera semana gratis.</p>
