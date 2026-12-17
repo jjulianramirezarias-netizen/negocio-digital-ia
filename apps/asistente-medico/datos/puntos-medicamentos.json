@@ -8,6 +8,7 @@
   "Barranquilla",
   "Cartagena",
   "Bucaramanga",
+  "Cúcuta",
   "Pereira",
   "Manizales",
   "Ibagué",
@@ -15,7 +16,11 @@
   "Santa Marta",
   "Villavicencio",
   "Popayán",
-  "Cúcuta"
+  "Pasto",
+  "Montería",
+  "Valledupar",
+  "Armenia",
+  "Tunja"
  ],
  "lineas_por_ciudad": {
   "sura": {
@@ -46,6 +51,7 @@
    "https://www.nuevaeps.com.co/paso_a_paso_colsubsidio"
   ],
   "sura": [
+   "https://www.epssura.com/files/cartilla_pos_epssura.pdf (red completa por ciudad, ene-2026)",
    "https://www.epssura.com/informacion-medicamentos",
    "https://www.epssura.com/oficinas",
    "https://www.epssura.com/files/cartilla_pos_epssura.pdf",
@@ -64,7 +70,8 @@
    "fuente": "Cambio / Canal 1 / Agencia PI (oct-nov 2026)",
    "fecha_dato": "2026-11-01",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -77,7 +84,8 @@
    "fuente": "Cambio / Canal 1 / Agencia PI (oct-nov 2026)",
    "fecha_dato": "2026-11-01",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -90,7 +98,8 @@
    "fuente": "Cambio / Canal 1 / Agencia PI (oct-nov 2026)",
    "fecha_dato": "2026-11-01",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -103,7 +112,8 @@
    "fuente": "Cambio / Canal 1 / Agencia PI (oct-nov 2026)",
    "fecha_dato": "2026-11-01",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -116,7 +126,8 @@
    "fuente": "Cambio / Canal 1 / Agencia PI (oct-nov 2026)",
    "fecha_dato": "2026-11-01",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -129,7 +140,8 @@
    "fuente": "Cambio / Canal 1 / Agencia PI (oct-nov 2026)",
    "fecha_dato": "2026-11-01",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -142,7 +154,8 @@
    "fuente": "Consultorsalud / El Espectador",
    "fecha_dato": "2026-11-01",
    "confianza": "baja",
-   "nota": "Lista completa no publicada en fuentes abiertas consultadas; medida cautelar Supersalud nov-2026 por demoras"
+   "nota": "Lista completa no publicada en fuentes abiertas consultadas; medida cautelar Supersalud nov-2026 por demoras",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -155,7 +168,8 @@
    "fuente": "Consultorsalud / Alerta (sep-oct 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -168,7 +182,8 @@
    "fuente": "Consultorsalud / Alerta (sep-oct 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -181,7 +196,8 @@
    "fuente": "Consultorsalud / Alerta (sep-oct 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -194,7 +210,8 @@
    "fuente": "Consultorsalud / Alerta (sep-oct 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -207,7 +224,8 @@
    "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "media",
-   "nota": "Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago"
+   "nota": "Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -220,7 +238,8 @@
    "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "baja",
-   "nota": "Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago"
+   "nota": "Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -233,7 +252,8 @@
    "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "baja",
-   "nota": "Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago"
+   "nota": "Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -246,7 +266,8 @@
    "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "baja",
-   "nota": "Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago"
+   "nota": "Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -259,7 +280,8 @@
    "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "baja",
-   "nota": "Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago"
+   "nota": "Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -272,7 +294,8 @@
    "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "baja",
-   "nota": "Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago"
+   "nota": "Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -285,7 +308,8 @@
    "fuente": "Alerta / El Espectador (ago 2026)",
    "fecha_dato": "2026-08-20",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -298,7 +322,8 @@
    "fuente": "Alerta / El Espectador (ago 2026)",
    "fecha_dato": "2026-08-20",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -311,7 +336,8 @@
    "fuente": "Alerta / El Espectador (ago 2026)",
    "fecha_dato": "2026-08-20",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -324,7 +350,8 @@
    "fuente": "Alerta / El Espectador (ago 2026)",
    "fecha_dato": "2026-08-20",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -337,7 +364,8 @@
    "fuente": "Alerta / El Heraldo (ago-sep 2026)",
    "fecha_dato": "2026-08-01",
    "confianza": "media",
-   "nota": "6 puntos en Barranquilla, Soledad y Puerto Colombia"
+   "nota": "6 puntos en Barranquilla, Soledad y Puerto Colombia",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -350,7 +378,8 @@
    "fuente": "Alerta / El Heraldo (ago-sep 2026)",
    "fecha_dato": "2026-08-01",
    "confianza": "media",
-   "nota": "6 puntos en Barranquilla, Soledad y Puerto Colombia"
+   "nota": "6 puntos en Barranquilla, Soledad y Puerto Colombia",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -363,7 +392,8 @@
    "fuente": "Alerta / El Heraldo (ago-sep 2026)",
    "fecha_dato": "2026-08-01",
    "confianza": "media",
-   "nota": "6 puntos en Barranquilla, Soledad y Puerto Colombia"
+   "nota": "6 puntos en Barranquilla, Soledad y Puerto Colombia",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -376,7 +406,8 @@
    "fuente": "Seguimiento / Radio Magdalena (oct 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -389,7 +420,8 @@
    "fuente": "Seguimiento / Radio Magdalena (oct 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -402,7 +434,8 @@
    "fuente": "Consultorsalud (sep 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "media",
-   "nota": "También Floridablanca, Piedecuesta, Girón"
+   "nota": "También Floridablanca, Piedecuesta, Girón",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -415,7 +448,8 @@
    "fuente": "Consultorsalud (sep 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -428,7 +462,8 @@
    "fuente": "Consultorsalud (sep 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -441,7 +476,8 @@
    "fuente": "Consultorsalud (sep 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -454,7 +490,8 @@
    "fuente": "Consultorsalud (sep 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -467,7 +504,8 @@
    "fuente": "Comunicado EPS Sanitas sismo (19-ago-2026)",
    "fecha_dato": "2026-08-19",
    "confianza": "media",
-   "nota": "Otra fuente: Disfarma Centro Cra 4 # 16-30"
+   "nota": "Otra fuente: Disfarma Centro Cra 4 # 16-30",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -480,7 +518,8 @@
    "fuente": "Comunicado EPS Sanitas sismo (ago-2026)",
    "fecha_dato": "2026-08-19",
    "confianza": "baja",
-   "nota": "Otra fuente: Av. Santander # 55A-07"
+   "nota": "Otra fuente: Av. Santander # 55A-07",
+   "telefono": ""
   },
   {
    "eps": "sanitas",
@@ -493,7 +532,8 @@
    "fuente": "Red Farmacias PBS EPS Sanitas (PDF oficial, fecha anterior)",
    "fecha_dato": "2024-01-18",
    "confianza": "baja",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "nueva-eps",
@@ -506,7 +546,8 @@
    "fuente": "La FM / nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
    "fecha_dato": "2026-02-10",
    "confianza": "baja",
-   "nota": "Lista de febrero; desde mayo 2026 acuerdo con Cafam, Disfarma, Colsubsidio, Offimedicas"
+   "nota": "Lista de febrero; desde mayo 2026 acuerdo con Cafam, Disfarma, Colsubsidio, Offimedicas",
+   "telefono": ""
   },
   {
    "eps": "nueva-eps",
@@ -519,7 +560,8 @@
    "fuente": "La FM / nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
    "fecha_dato": "2026-02-10",
    "confianza": "baja",
-   "nota": "Lista de febrero; desde mayo 2026 acuerdo con Cafam, Disfarma, Colsubsidio, Offimedicas"
+   "nota": "Lista de febrero; desde mayo 2026 acuerdo con Cafam, Disfarma, Colsubsidio, Offimedicas",
+   "telefono": ""
   },
   {
    "eps": "nueva-eps",
@@ -532,7 +574,8 @@
    "fuente": "La FM / nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
    "fecha_dato": "2026-02-10",
    "confianza": "baja",
-   "nota": "Lista de febrero; desde mayo 2026 acuerdo con Cafam, Disfarma, Colsubsidio, Offimedicas"
+   "nota": "Lista de febrero; desde mayo 2026 acuerdo con Cafam, Disfarma, Colsubsidio, Offimedicas",
+   "telefono": ""
   },
   {
    "eps": "nueva-eps",
@@ -545,7 +588,8 @@
    "fuente": "La FM / nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
    "fecha_dato": "2026-02-10",
    "confianza": "baja",
-   "nota": "Lista de febrero; desde mayo 2026 acuerdo con Cafam, Disfarma, Colsubsidio, Offimedicas"
+   "nota": "Lista de febrero; desde mayo 2026 acuerdo con Cafam, Disfarma, Colsubsidio, Offimedicas",
+   "telefono": ""
   },
   {
    "eps": "nueva-eps",
@@ -558,7 +602,8 @@
    "fuente": "La FM / nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
    "fecha_dato": "2026-02-10",
    "confianza": "baja",
-   "nota": "Lista de febrero; desde mayo 2026 acuerdo con Cafam, Disfarma, Colsubsidio, Offimedicas"
+   "nota": "Lista de febrero; desde mayo 2026 acuerdo con Cafam, Disfarma, Colsubsidio, Offimedicas",
+   "telefono": ""
   },
   {
    "eps": "nueva-eps",
@@ -571,7 +616,8 @@
    "fuente": "La FM / nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
    "fecha_dato": "2026-02-10",
    "confianza": "baja",
-   "nota": "Lista de febrero; desde mayo 2026 acuerdo con Cafam, Disfarma, Colsubsidio, Offimedicas"
+   "nota": "Lista de febrero; desde mayo 2026 acuerdo con Cafam, Disfarma, Colsubsidio, Offimedicas",
+   "telefono": ""
   },
   {
    "eps": "nueva-eps",
@@ -584,7 +630,8 @@
    "fuente": "La FM / nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
    "fecha_dato": "2026-02-10",
    "confianza": "baja",
-   "nota": "Lista de febrero; desde mayo 2026 acuerdo con Cafam, Disfarma, Colsubsidio, Offimedicas"
+   "nota": "Lista de febrero; desde mayo 2026 acuerdo con Cafam, Disfarma, Colsubsidio, Offimedicas",
+   "telefono": ""
   },
   {
    "eps": "nueva-eps",
@@ -597,7 +644,8 @@
    "fuente": "La FM / nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
    "fecha_dato": "2026-02-10",
    "confianza": "baja",
-   "nota": "Lista de febrero; desde mayo 2026 acuerdo con Cafam, Disfarma, Colsubsidio, Offimedicas"
+   "nota": "Lista de febrero; desde mayo 2026 acuerdo con Cafam, Disfarma, Colsubsidio, Offimedicas",
+   "telefono": ""
   },
   {
    "eps": "nueva-eps",
@@ -610,7 +658,8 @@
    "fuente": "La FM / nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
    "fecha_dato": "2026-02-10",
    "confianza": "baja",
-   "nota": "Lista de febrero; desde mayo 2026 acuerdo con Cafam, Disfarma, Colsubsidio, Offimedicas"
+   "nota": "Lista de febrero; desde mayo 2026 acuerdo con Cafam, Disfarma, Colsubsidio, Offimedicas",
+   "telefono": ""
   },
   {
    "eps": "nueva-eps",
@@ -623,7 +672,8 @@
    "fuente": "nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
    "fecha_dato": "2026-02-10",
    "confianza": "baja",
-   "nota": "Asignación anterior: Tododrogas/Medic para 210.085 usuarios de Medellín"
+   "nota": "Asignación anterior: Tododrogas/Medic para 210.085 usuarios de Medellín",
+   "telefono": ""
   },
   {
    "eps": "nueva-eps",
@@ -636,7 +686,8 @@
    "fuente": "nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
    "fecha_dato": "2026-02-10",
    "confianza": "baja",
-   "nota": "Asignación anterior: Tododrogas/Medic para 210.085 usuarios de Medellín"
+   "nota": "Asignación anterior: Tododrogas/Medic para 210.085 usuarios de Medellín",
+   "telefono": ""
   },
   {
    "eps": "nueva-eps",
@@ -649,7 +700,8 @@
    "fuente": "nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
    "fecha_dato": "2026-02-10",
    "confianza": "baja",
-   "nota": "Asignación anterior: Tododrogas/Medic para 210.085 usuarios de Medellín"
+   "nota": "Asignación anterior: Tododrogas/Medic para 210.085 usuarios de Medellín",
+   "telefono": ""
   },
   {
    "eps": "nueva-eps",
@@ -662,7 +714,8 @@
    "fuente": "La FM / El País (feb 2026)",
    "fecha_dato": "2026-02-10",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "nueva-eps",
@@ -675,7 +728,8 @@
    "fuente": "La FM / El País (feb 2026)",
    "fecha_dato": "2026-02-10",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "nueva-eps",
@@ -688,7 +742,8 @@
    "fuente": "El Heraldo (8-may-2026)",
    "fecha_dato": "2026-05-08",
    "confianza": "media",
-   "nota": "120.000 afiliados del subsidiado en 5 municipios"
+   "nota": "120.000 afiliados del subsidiado en 5 municipios",
+   "telefono": ""
   },
   {
    "eps": "nueva-eps",
@@ -701,7 +756,8 @@
    "fuente": "El Espectador / Semana (may 2026)",
    "fecha_dato": "2026-05-12",
    "confianza": "baja",
-   "nota": "~70.000 afiliados; RCN reportó puntos no habilitados al inicio"
+   "nota": "~70.000 afiliados; RCN reportó puntos no habilitados al inicio",
+   "telefono": ""
   },
   {
    "eps": "nueva-eps",
@@ -714,7 +770,8 @@
    "fuente": "El Espectador / Semana (may 2026)",
    "fecha_dato": "2026-05-12",
    "confianza": "baja",
-   "nota": "~70.000 afiliados; RCN reportó puntos no habilitados al inicio"
+   "nota": "~70.000 afiliados; RCN reportó puntos no habilitados al inicio",
+   "telefono": ""
   },
   {
    "eps": "nueva-eps",
@@ -727,20 +784,22 @@
    "fuente": "El Espectador / Semana (may 2026)",
    "fecha_dato": "2026-05-12",
    "confianza": "baja",
-   "nota": "~70.000 afiliados; RCN reportó puntos no habilitados al inicio"
+   "nota": "~70.000 afiliados; RCN reportó puntos no habilitados al inicio",
+   "telefono": ""
   },
   {
    "eps": "sura",
    "ciudad": "Cali",
    "gestor": "Cruz Verde",
-   "punto": "Cruz Verde Ideo",
-   "direccion": "Calle 62 # 1N-80, local 210",
+   "punto": "Cruz Verde Flora 52",
+   "direccion": "Calle 62 # 1 Norte-80, Local 210, Ideo",
    "horario": "Turno en cruzverde.com.co",
-   "entrega": "PBS y no PBS",
-   "fuente": "Cruz Verde: plan de continuidad por ciudad (2026)",
-   "fecha_dato": "2026-08-20",
-   "confianza": "media",
-   "nota": "Control especial en farmacias habituales (Cali y Pereira)"
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "601 443 0201",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
   },
   {
    "eps": "sura",
@@ -753,20 +812,22 @@
    "fuente": "Cruz Verde: plan de continuidad por ciudad (2026)",
    "fecha_dato": "2026-08-20",
    "confianza": "media",
-   "nota": "Control especial en farmacias habituales (Cali y Pereira)"
+   "nota": "Control especial en farmacias habituales (Cali y Pereira)",
+   "telefono": ""
   },
   {
    "eps": "sura",
    "ciudad": "Cali",
    "gestor": "Cruz Verde",
-   "punto": "Cruz Verde Aventura Plaza",
-   "direccion": "Carrera 100 # 15A-61, locales 201-202",
+   "punto": "Cruz Verde Mall 80",
+   "direccion": "Carrera 100 # 15A-61, Locales 201 y 202",
    "horario": "Turno en cruzverde.com.co",
-   "entrega": "PBS y no PBS",
-   "fuente": "Cruz Verde: plan de continuidad por ciudad (2026)",
-   "fecha_dato": "2026-08-20",
-   "confianza": "media",
-   "nota": "Control especial en farmacias habituales (Cali y Pereira)"
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "601 443 0201",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
   },
   {
    "eps": "sura",
@@ -775,50 +836,54 @@
    "punto": "Cruz Verde Edificio Los Colores",
    "direccion": "Calle 5D # 38A-35",
    "horario": "Turno en cruzverde.com.co",
-   "entrega": "PBS y no PBS",
-   "fuente": "Cruz Verde: plan de continuidad por ciudad (2026)",
-   "fecha_dato": "2026-08-20",
-   "confianza": "media",
-   "nota": "Control especial en farmacias habituales (Cali y Pereira)"
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "322 944 2457",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
   },
   {
    "eps": "sura",
    "ciudad": "Cali",
-   "gestor": "Cruz Verde",
-   "punto": "Cruz Verde FarmaCali Norte",
-   "direccion": "Calle 64 Norte # 5B-146, local 104",
+   "gestor": "Neuromédica",
+   "punto": "Neuromédica Farmacali",
+   "direccion": "Calle 64 Norte # 5B-146, Local 104C, Centro Empresarial",
    "horario": "Turno en cruzverde.com.co",
-   "entrega": "PBS y no PBS",
-   "fuente": "Cruz Verde: plan de continuidad por ciudad (2026)",
-   "fecha_dato": "2026-08-20",
-   "confianza": "media",
-   "nota": "Control especial en farmacias habituales (Cali y Pereira)"
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "413 646 - 300 910 8203 645 2119 (WHATSAPP)",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
   },
   {
    "eps": "sura",
    "ciudad": "Cali",
-   "gestor": "Cruz Verde",
-   "punto": "Cruz Verde FarmaCali Sur",
-   "direccion": "Carrera 80 # 13A-261, piso 2",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio Farmacali Sur",
+   "direccion": "Carrera 80 # 13A-261, Piso 2, Local 215, Centro Comercial Aquarela",
    "horario": "Turno en cruzverde.com.co",
-   "entrega": "PBS y no PBS",
-   "fuente": "Cruz Verde: plan de continuidad por ciudad (2026)",
-   "fecha_dato": "2026-08-20",
-   "confianza": "media",
-   "nota": "Control especial en farmacias habituales (Cali y Pereira)"
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "602 384 4032",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
   },
   {
    "eps": "sura",
    "ciudad": "Cali",
    "gestor": "Cruz Verde",
    "punto": "Cruz Verde Chipichape",
-   "direccion": "Av. 6A Bis # 35N-65, piso 1",
+   "direccion": "Avenida 6A Bis # 35 Norte-65, Piso 1",
    "horario": "Turno en cruzverde.com.co",
-   "entrega": "PBS y no PBS",
-   "fuente": "Cruz Verde: plan de continuidad por ciudad (2026)",
-   "fecha_dato": "2026-08-20",
-   "confianza": "media",
-   "nota": "Control especial en farmacias habituales (Cali y Pereira)"
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "3739, EXTENSIÓN 201",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
   },
   {
    "eps": "sura",
@@ -831,7 +896,8 @@
    "fuente": "epssura.com contingencia sismo",
    "fecha_dato": "2026-08-20",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sura",
@@ -844,7 +910,8 @@
    "fuente": "Cruz Verde plan de continuidad",
    "fecha_dato": "2026-08-20",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sura",
@@ -857,20 +924,22 @@
    "fuente": "epssura.com contingencia sismo",
    "fecha_dato": "2026-08-20",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sura",
    "ciudad": "Medellín",
-   "gestor": "Colsubsidio / Coopsana",
-   "punto": "Colsubsidio Gardel Plaza",
-   "direccion": "Calle 72 # 44-105, local 137",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio Gardel Plaza",
+   "direccion": "Calle 72 # 44-105, Local 137",
    "horario": "",
-   "entrega": "PBS",
-   "fuente": "Directorio de terceros (sin fecha)",
-   "fecha_dato": "",
-   "confianza": "baja",
-   "nota": "Confirmar en línea Medellín 604 448 61 15"
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 516 3049",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
   },
   {
    "eps": "sura",
@@ -883,33 +952,36 @@
    "fuente": "Directorio de terceros (sin fecha)",
    "fecha_dato": "",
    "confianza": "baja",
-   "nota": "Confirmar en línea Medellín 604 448 61 15"
+   "nota": "Confirmar en línea Medellín 604 448 61 15",
+   "telefono": ""
   },
   {
    "eps": "sura",
    "ciudad": "Medellín",
-   "gestor": "Colsubsidio / Coopsana",
-   "punto": "Colsubsidio Almacentro",
-   "direccion": "Carrera 43A # 34-95, locales 245-246",
+   "gestor": "Medicarte",
+   "punto": "Medicarte",
+   "direccion": "Carrera 43A # 34-95, Torre Sur, Piso 13, Oficina 1301, Centro Comercial Almacentro",
    "horario": "",
-   "entrega": "PBS",
-   "fuente": "Directorio de terceros (sin fecha)",
-   "fecha_dato": "",
-   "confianza": "baja",
-   "nota": "Confirmar en línea Medellín 604 448 61 15"
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "4250, EXTENSIÓN 146",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
   },
   {
    "eps": "sura",
    "ciudad": "Medellín",
-   "gestor": "Colsubsidio / Coopsana",
-   "punto": "Colsubsidio Estadio",
-   "direccion": "Carrera 69 # 48D-12",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio Estadio",
+   "direccion": "Carrera 69 # 48 D-12",
    "horario": "",
-   "entrega": "PBS",
-   "fuente": "Directorio de terceros (sin fecha)",
-   "fecha_dato": "",
-   "confianza": "baja",
-   "nota": "Confirmar en línea Medellín 604 448 61 15"
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 260 2758",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
   },
   {
    "eps": "sura",
@@ -922,19 +994,21 @@
    "fuente": "Directorio de terceros (sin fecha)",
    "fecha_dato": "",
    "confianza": "baja",
-   "nota": "Confirmar en línea Medellín 604 448 61 15"
+   "nota": "Confirmar en línea Medellín 604 448 61 15",
+   "telefono": ""
   },
   {
    "eps": "sura",
    "ciudad": "Bogotá",
-   "gestor": "Servicio farmacéutico Sura",
-   "punto": "SF Chapinero Sura",
+   "gestor": "Servicio farmacéutico SURA",
+   "punto": "SF Chapinero SURA",
    "direccion": "Carrera 7 # 56-29",
    "horario": "",
-   "entrega": "PBS",
-   "fuente": "Cartilla PBS EPS Sura ene-2026 / directorio",
-   "fecha_dato": "2026-01-30",
-   "confianza": "media",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "601 211 2100",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
    "nota": ""
   },
   {
@@ -948,7 +1022,8 @@
    "fuente": "Cartilla PBS EPS Sura ene-2026 / directorio",
    "fecha_dato": "2026-01-30",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sura",
@@ -961,7 +1036,8 @@
    "fuente": "Cartilla PBS EPS Sura ene-2026 / directorio",
    "fecha_dato": "2026-01-30",
    "confianza": "media",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sura",
@@ -974,7 +1050,8 @@
    "fuente": "Cartilla PBS EPS Sura (ene-2026)",
    "fecha_dato": "2026-01-30",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "telefono": "605 366 9710"
   },
   {
    "eps": "sura",
@@ -987,33 +1064,1512 @@
    "fuente": "Cartilla PBS EPS Sura (ene-2026)",
    "fecha_dato": "2026-01-30",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "telefono": ""
   },
   {
    "eps": "sura",
    "ciudad": "Bucaramanga",
-   "gestor": "Servicio farmacéutico Sura",
-   "punto": "SF Cabecera Sura",
+   "gestor": "Colsubsidio",
+   "punto": "Caja Colombiana de Subsidio Familiar",
    "direccion": "Carrera 33 # 51-67",
    "horario": "",
-   "entrega": "PBS",
-   "fuente": "Directorio de terceros",
-   "fecha_dato": "",
-   "confianza": "baja",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "322 277 8174",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
    "nota": ""
   },
   {
    "eps": "sura",
    "ciudad": "Cartagena",
    "gestor": "Medicarte",
-   "punto": "Medicarte Cartagena",
-   "direccion": "Carrera 69 # 31-139",
+   "punto": "Medicarte",
+   "direccion": "Carrera 69 # 31-139, Lote B, Local",
    "horario": "",
-   "entrega": "Alto costo / crónicos",
-   "fuente": "Directorio de terceros",
-   "fecha_dato": "",
-   "confianza": "baja",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "605 693 1941",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Pereira",
+   "gestor": "Colsubsidio",
+   "punto": "Ayudas Diagnósticas Colsubsidio",
+   "direccion": "Carrera 16 Bis Piso 4, Local Barrio Pinares",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 444 7428",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Colsubsidio",
+   "punto": "Caja Colombiana de Subsidio Familiar",
+   "direccion": "Carrera 48 # 10-45, Local 1095, Centro Comercial Monterrey",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "310 227 0429",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Cartagena",
+   "gestor": "Colsubsidio",
+   "punto": "Caja Colombiana de Subsidio Familiar",
+   "direccion": "Avenida Pedro de Heredia # 31-45, Locales 106, 107 y 108",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "312 403 6848",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Tunja",
+   "gestor": "Colsubsidio",
+   "punto": "Caja Colombiana de Subsidio Familiar",
+   "direccion": "Diagonal 38 # 12-192",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "608 745 6632",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Manizales",
+   "gestor": "Colsubsidio",
+   "punto": "Caja Colombiana de Subsidio Familiar",
+   "direccion": "Carrera 23 # 67 A-53, Locales 7 y 10, Edificio Atalaya",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "310 451 7889",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Popayán",
+   "gestor": "Colsubsidio",
+   "punto": "Caja Colombiana de Subsidio Familiar",
+   "direccion": "Carrera 10 # 15 Norte-91, Local 10, Centro",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "315 219 7734",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Santa Marta",
+   "gestor": "Colsubsidio",
+   "punto": "Caja Colombiana de Subsidio Familiar",
+   "direccion": "Calle 23 # 4-69, Las Olas",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "312 403 6448",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Villavicencio",
+   "gestor": "Colsubsidio",
+   "punto": "Caja Colombiana de Subsidio Familiar",
+   "direccion": "Calle 26 # 37-50",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "608 678 4301",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Armenia",
+   "gestor": "Colsubsidio",
+   "punto": "Caja Colombiana de Subsidio Familiar",
+   "direccion": "Avenida Bolívar # 1-30 Norte",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "310 241 5673",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Pereira",
+   "gestor": "Colsubsidio",
+   "punto": "Caja Colombiana de Subsidio Familiar",
+   "direccion": "Carrera 13 # 11-26, Avenida Circunvalar",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "312 403 6296",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Cali",
+   "gestor": "Colsubsidio",
+   "punto": "Caja Colombiana de Subsidio Familiar",
+   "direccion": "Avenida Sexta Norte # 37A-68, Barrio la Flora",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "310 281 9173",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "gestor": "Colsubsidio",
+   "punto": "Colsubsidio SURA la Castellana",
+   "direccion": "Carrera 49 # 98-20",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "601 743 0450",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "gestor": "Colsubsidio",
+   "punto": "Colsubsidio SURA Plaza",
+   "direccion": "Carrera 65 # 11-50, Local 247A, Centro",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "601 743 0450",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "gestor": "Colsubsidio",
+   "punto": "Colsubsidio SURA Nuestro Bogotá",
+   "direccion": "Carrera 86 # 55A-75",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "601 743 0450",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Pereira",
+   "gestor": "Colsubsidio",
+   "punto": "Colsubsidio",
+   "direccion": "# 48-74, Apartamento 84-92",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "606 340 2644",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Pereira",
+   "gestor": "Colsubsidio",
+   "punto": "Colsubsidio Pinares",
+   "direccion": "Manzana E, Lotes 4 y 5, Pinares San Martín",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "606 340 2644",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Helpharma",
+   "punto": "Helpharma",
+   "direccion": "Torre Sur, Local 1101, Almacentro",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 322 0689",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Manizales",
+   "gestor": "Helpharma",
+   "punto": "Helpharma",
+   "direccion": "Calle 54 # 26-108, Barrio Arboleda, Piso 4",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "4379, EXTENSIÓN 6108",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Armenia",
+   "gestor": "Helpharma",
+   "punto": "Helpharma",
+   "direccion": "Calle 14 Norte # 11-46, Barrio la Castellana",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "305 336 3256",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Pereira",
+   "gestor": "Helpharma",
+   "punto": "Helpharma",
+   "direccion": "Calle 11 # 16B-40",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "606 893 4379,",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bucaramanga",
+   "gestor": "Medicarte",
+   "punto": "Medicarte",
+   "direccion": "Valencia # 55A-54, Oficina 901",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "607 691 4270",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Servicio farmacéutico SURA",
+   "punto": "SF PAC Las Vegas",
+   "direccion": "Carrera 48 # 25 Sur-136, Local 2010",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "310 230 6076",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Servicio farmacéutico SURA",
+   "punto": "SF San Cristóbal",
+   "direccion": "Calle 61 # 130-29",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "323 239 4950",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Droguería",
+   "punto": "Droguería Punto Clave Industriales",
+   "direccion": "Calle 27 # 46-70, Local 105, Punto Clave",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 604 5783, EXTENSIÓN 79121",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio Avenida Oriental",
+   "direccion": "Carrera 45 # 52-36",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 514 1508",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio la Paz",
+   "direccion": "Calle 57 # 50-63",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 513 3752",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio Castilla",
+   "direccion": "Carrera 65 # 97-65",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 471 0091",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio",
+   "direccion": "Carrera 49 # 45-86, Locales 287 y 288",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 511 6313",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio Aranjuez",
+   "direccion": "Calle 90 # 51A-13",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 212 9689",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio la Aguacatala",
+   "direccion": "Carrera 48A # 15 Sur-61",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 314 1512",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio Sao Paulo",
+   "direccion": "Calle 43A # 18 Sur, Local 553, Centro Comercial Sao Paulo",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 557 8261",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio la América",
+   "direccion": "Calle 44 # 79-128",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 411 2481",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Droguería",
+   "punto": "Droguería PAC Laureles",
+   "direccion": "Calle 32F # 74E-78",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "322 891 2246",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio Coopsana Calasanz",
+   "direccion": "Avenida 80 # 49-61",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 460 0578",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Colsubsidio",
+   "punto": "SF Colsubsidio San Juan",
+   "direccion": "Calle 44 # 82-63",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 492 7520",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio San Diego",
+   "direccion": "Calle 33 # 43-51",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "322 277 5698",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Servicio farmacéutico SURA",
+   "punto": "SF Centro Comercial Molinos",
+   "direccion": "Calle 30A # 80-113",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 557 7989",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio la 80",
+   "direccion": "Calle 31A # 81-79",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 342 0600",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio Cristo Rey",
+   "direccion": "Calle 3 Sur # 51B-12",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 363 2139",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Servicio farmacéutico SURA",
+   "punto": "SF López de Mesa",
+   "direccion": "Diagonal 85 # 79-152",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 437 4697",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Servicio farmacéutico SURA",
+   "punto": "SF PAC Estadio",
+   "direccion": "Calle 49 # 65A-39",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 230 9532",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Droguería",
+   "punto": "Droguería Buenos Aires (Sf)",
+   "direccion": "Calle 49 # 25-86",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "310 227 0686",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Servicio farmacéutico SURA",
+   "punto": "Droguería Multicentro SF Caribe",
+   "direccion": "Transversal 78 # 65-165",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "314 385 2658",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio Farmanorte",
+   "direccion": "Carrera 52 # 65-91, Local 404, Centro",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "604 322 7035",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Barranquilla",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde Genovés",
+   "direccion": "Carrera 24 # 1A-104",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "605 443 0201",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Barranquilla",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde Plaza Granada",
+   "direccion": "Calle 79 # 51-72, Centro Comercial Plaza Granada",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "322 395 8525",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Barranquilla",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde Boston",
+   "direccion": "Carrera 45 # 53-47, Local 2, Edificio Catedral Plaza",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "320 879 6944",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Barranquilla",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde Calle 85",
+   "direccion": "Calle 85 # 51-60, Locales 117 y 118, Torres Decalabria",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "320 879 6739",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Barranquilla",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde San José",
+   "direccion": "Carrera 21 # 44-05, Barrio San José",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "320 879 6762",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Barranquilla",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde Carrera 49",
+   "direccion": "Carrera 49C # 80-166",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "320 879 6889",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Barranquilla",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio Vía 65",
+   "direccion": "Carrera 65 # 81-125",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "310 248 5594",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Barranquilla",
+   "gestor": "Droguería",
+   "punto": "Droguería Parque Alegra",
+   "direccion": "Calle 30 # 6B-25, Locales 1 y 13, Centro Comercial Parque Alegra",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "314 458 6530",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Barranquilla",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio Murillo Plaza",
+   "direccion": "Calle 45 # 43-39, Locales 105 y 106, Plaza Murillo",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "310 273 5756",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Barranquilla",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio Gran Plaza",
+   "direccion": "Carrera 32 # 30-15, Centro Comercial Gran Plaza del Sol, Local 286A",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "310 392 9833",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Barranquilla",
+   "gestor": "Droguería",
+   "punto": "Droguería Luxury",
+   "direccion": "Calle 98 # 52-12, Local 3",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "310 392 9833",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Barranquilla",
+   "gestor": "Medicarte",
+   "punto": "Medicarte",
+   "direccion": "Calle 74 # 56-36, Local 303",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "605 385 1747",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Barranquilla",
+   "gestor": "Helpharma",
+   "punto": "Helpharma",
+   "direccion": "Carrera 49C # 86-39, Local 101, Barrio San Vicente",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "605 482 3324",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Barranquilla",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio Farmbarranquilla",
+   "direccion": "Calle 74 # 50-41, Local 101, Centro Comercial Lama",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "305 336 3256",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Cartagena",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde la Popa",
+   "direccion": "Calle 32 # 20-62, Local 106, Centro Comercial Omni Plaza",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "605 656 4125",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Cartagena",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde Santa Lucía",
+   "direccion": "Carrera 70, Manzana I, Lote 3, Piso 1",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "605 643 1488",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Cartagena",
+   "gestor": "Droguería",
+   "punto": "Droguería Centro Comercial Mall Cartagena",
+   "direccion": "Avenida Pedro de Heredia # 31-45, Locales 106, 107",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "312 403 6848",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Cartagena",
+   "gestor": "Neuromédica",
+   "punto": "Neuromédica Farmacartagena",
+   "direccion": "Calle 30 # 17-140, Centro Comercial Portal de San Felipe",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "413 646 - 300 910 8203 645 2119 (WHATSAPP)",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Tunja",
+   "gestor": "Servicio farmacéutico SURA",
+   "punto": "SF Tunja",
+   "direccion": "Avenida Universitaria # 75A-00, Bloque B",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "312 416 1446",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Tunja",
+   "gestor": "Medicarte",
+   "punto": "Medicarte Farmatunja",
+   "direccion": "Avenida Universitaria # 75A-00, Piso 2, Local 7B",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "608 747 4005",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Manizales",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde Rosales",
+   "direccion": "Carrera 23 # 59-70, Local 8, Centro Comercial Multicentro Estrella",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "606 885 9300",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Manizales",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde San Marcel",
+   "direccion": "Vía Panamericana 30-200",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "320 879 6594",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Manizales",
+   "gestor": "Medicarte",
+   "punto": "Medicarte",
+   "direccion": "Carrera 23B # 64-22, Local 401A",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "4220 Y 606 885 7337",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Popayán",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde Popayán",
+   "direccion": "Carrera 9 # 17A Norte-85, Local 3, Barrio Catay",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "315 219 7734",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Popayán",
+   "gestor": "Helpharma",
+   "punto": "Helpharma Farmapopayán",
+   "direccion": "Local 10, Centro Empresarial Ikonos",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "602 322 0689",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Montería",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde Place Mall Controlados",
+   "direccion": "Carrera 6 # 65-24, Local 3",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "601 443 0201",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Montería",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde Recreo",
+   "direccion": "Carrera 5 # 63-33",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "322 763 3631",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Montería",
+   "gestor": "Neuromédica",
+   "punto": "Neuromédica Farmamontería",
+   "direccion": "Piso 2, Local 62, Centro Comercial Places Mall",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "413 646 - 300 910 8203 645 2119 (WHATSAPP)",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "gestor": "Colsubsidio",
+   "punto": "Droguería Colsubsidio Colina 138",
+   "direccion": "Calle 138 # 55-53, Interior 53",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "312 341 6717",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "gestor": "Servicio farmacéutico SURA",
+   "punto": "SF SURA Centro Internacional",
+   "direccion": "Calle 31 # 13A-51, Edificio Panorama, Locales 17 y 18",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "314 385 0956",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "gestor": "Servicio farmacéutico SURA",
+   "punto": "SF SURA Niza",
+   "direccion": "Calle 127 # 70D-85",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "601 253 3267",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "gestor": "Servicio farmacéutico SURA",
+   "punto": "SF SURA Sur",
+   "direccion": "Carrera 13 # 2-56",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "601 233 3631",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "gestor": "Servicio farmacéutico SURA",
+   "punto": "SF Fontibón SURA",
+   "direccion": "Carrera 100 # 20-59, Local 26, Centro Comercial Plaza 100",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "601 742 7039",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "gestor": "Servicio farmacéutico SURA",
+   "punto": "SF Américas SURA",
+   "direccion": "Calle 6 # 71B-30",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "601 745 2112",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "gestor": "Servicio farmacéutico SURA",
+   "punto": "SF Kennedy SURA",
+   "direccion": "Calle 35A Sur # 78K-17",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "601 453 0566",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "gestor": "Droguería",
+   "punto": "Droguería Mixta Suba Acuarela 2",
+   "direccion": "Calle 145 # 92-30",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "601 746 5376",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "gestor": "Servicio farmacéutico SURA",
+   "punto": "SF Droguería Calle 127",
+   "direccion": "Carrera 19 # 123-86, Piso 1",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "601 637 8910",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "gestor": "Colsubsidio",
+   "punto": "SF Droguería Colsubsidio Calle 100 Mixta",
+   "direccion": "Calle 100 # 19A-35",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "601 745 6179",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "gestor": "Droguería",
+   "punto": "Droguería Edificio Centum",
+   "direccion": "Avenida 100 # 49-38, Local 4",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "322 820 6049",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "gestor": "Servicio farmacéutico SURA",
+   "punto": "SF Nuevo Bogotá",
+   "direccion": "Locales 2 y 5, Centro Comercial Nuestro Bogotá",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "321 227 7966",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "gestor": "Servicio farmacéutico SURA",
+   "punto": "SF PAC SURA",
+   "direccion": "Avenida 19N # 123-86",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "601 637 8910",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "gestor": "Servicio farmacéutico SURA",
+   "punto": "SF Olaya SURA",
+   "direccion": "Carrera 19B # 27-25",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "601 239 8831",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "gestor": "Medicarte",
+   "punto": "Medicarte",
+   "direccion": "Calle 83 # 16A-44, Piso 4",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "601 742 0822",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Santa Marta",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde Acuarium",
+   "direccion": "Calle 20 # 11-75, Local 2",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "322 395 7469",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Armenia",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde Armenia Norte",
+   "direccion": "Carrera 13 # 0 Norte-55",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "606 731 3329",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Armenia",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde Armenia Sur",
+   "direccion": "Carrera 18 # 50-08",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "606 735 7511",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Armenia",
+   "gestor": "Medicarte",
+   "punto": "Medicarte",
+   "direccion": "Carrera 14 # 9 Norte-16, Local 505, Edificio",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "731 2813 - 606 731 2505",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Pereira",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde Dosquebradas",
+   "direccion": "Avenida Simón Bolívar, Carrera 16 # 35-49",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "322 395 7466",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Pereira",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde Maraya",
+   "direccion": "Carrera 8 # 45-33, Edificio Centro",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "606 326 4132",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Pereira",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde Pinares",
+   "direccion": "Carrera 16B # 8-42, Pinares",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "606 443 0201",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Pereira",
+   "gestor": "Medicarte",
+   "punto": "Medicarte",
+   "direccion": "Calle 8 # 19-12, Locales 702 y 703",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "606 340 2415",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Cali",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde la Flora",
+   "direccion": "Avenida Sexta # 37B Norte-100",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "602 382 7300",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Cali",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde la Quinta",
+   "direccion": "Calle 5 # 39-199, Barrio Tequendama",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "602 389 9728",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Cali",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde Paso Ancho",
+   "direccion": "Calle 13 # 53-44, Piso 1, Local 12, Barrio Santa Anita",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "602 379 9895",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Cali",
+   "gestor": "Cruz Verde",
+   "punto": "Cruz Verde Tequendama",
+   "direccion": "Carrera 44 # 11A-43",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "602 552 9581",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Cali",
+   "gestor": "Droguería",
+   "punto": "Droguería Mixta la Flora",
+   "direccion": "Avenida Sexta Norte # 37A-68, Barrio la Flora",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "310 281 9173",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Cali",
+   "gestor": "Droguería",
+   "punto": "Droguería Mixta Homesentry",
+   "direccion": "Avenida 6 # 29 Norte-11, Local 104, Centro Comercial Home Sentry",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "322 345 2327",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Cali",
+   "gestor": "Droguería",
+   "punto": "Droguería la 66",
+   "direccion": "Carrera 66 # 11A-11",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "302 241 2150",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Cali",
+   "gestor": "Medicarte",
+   "punto": "Medicarte",
+   "direccion": "Calle 5E # 42-09, Pisos 1, 2 y 3",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "485 5599 - 313 678 053",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Cali",
+   "gestor": "Helpharma",
+   "punto": "Helpharma",
+   "direccion": "Carrera 39 # 5B-94, Barrio Tequendama",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "602 380 8921",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Cali",
+   "gestor": "Servicio farmacéutico SURA",
+   "punto": "Farmacia SURA",
+   "direccion": "Carrera 38A # 5A-22",
+   "horario": "",
+   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
+   "telefono": "602 556 3055",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
    "nota": ""
   }
- ]
+ ],
+ "fuentes_bloqueadas_2026_12_17": {
+  "nuevaeps.com.co": "Cloudflare (desafío de navegador) devuelve 403 a descargas automáticas",
+  "epssanitas.com": "Firewall (WAF) devuelve 403",
+  "medicamentoscolsubsidio.com.co": "No permitido en la red de este entorno",
+  "prestadores.minsalud.gov.co y web.sispro.gov.co": "Sin conexión desde este entorno (se usó REPS de datos.gov.co)"
+ }
 }

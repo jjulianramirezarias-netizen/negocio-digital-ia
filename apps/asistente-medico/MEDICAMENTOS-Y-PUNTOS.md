@@ -1,5 +1,5 @@
 # Medicamentos y puntos de entrega por ciudad (corte 17-dic-2026)
-Base de datos: `datos/puntos-medicamentos.json`. Tiene 74 puntos en 19 ciudades y municipios, de 3 EPS, además de las líneas por ciudad y los directorios oficiales.
+Base de datos: `datos/puntos-medicamentos.json`. Tiene 179 puntos (124 de confianza alta) de 3 EPS, además de las líneas por ciudad y los directorios oficiales.
 
 ## Verdad importante: el inventario por oficina NO es público
 Ninguna EPS ni ningún gestor (Colsubsidio, Cafam, Cruz Verde, Disfarma, Éticos, Ramédicas) publica en abierto qué medicamento hay en cada punto. Lo que SÍ se sabe y la app usa:
@@ -36,6 +36,45 @@ Cada punto de la base dice su **confianza**:
 - **alta**: comunicado con dirección y horario.
 - **media**: dirección dada por un medio.
 - **baja**: dato viejo, de un tercero o sin dirección.
+
+## Actualización con fuentes oficiales (17-dic-2026)
+| Ciudad | Farmacias N/S/SU | Oficinas N/S/SU | IPS N/S/SU | IPS en REPS |
+|---|---|---|---|---|
+| Bogotá | 9/7/21 | 0/0/3 | 10/8/161 | 2761 |
+| Medellín | 3/4/30 | 2/0/1 | 0/1/229 | 1200 |
+| Cali | 2/6/18 | 2/0/1 | 0/4/111 | 1056 |
+| Barranquilla | 1/3/15 | 3/0/1 | 0/4/134 | 804 |
+| Cartagena | 0/0/6 | 1/0/1 | 0/0/51 | 558 |
+| Bucaramanga | 0/2/3 | 1/0/1 | 0/4/64 | 472 |
+| Cúcuta | 0/0/0 | 1/0/0 | 0/0/3 | 315 |
+| Pereira | 0/1/9 | 0/0/1 | 0/0/65 | 310 |
+| Manizales | 0/1/5 | 0/0/1 | 0/0/51 | 221 |
+| Ibagué | 1/1/0 | 0/0/0 | 0/0/8 | 358 |
+| Neiva | 0/2/0 | 0/0/0 | 0/0/3 | 208 |
+| Santa Marta | 0/2/2 | 0/0/1 | 0/0/25 | 367 |
+| Villavicencio | 0/1/1 | 0/0/0 | 0/0/2 | 313 |
+| Popayán | 0/0/5 | 0/0/0 | 0/0/18 | 237 |
+| Pasto | 0/0/0 | 0/0/0 | 0/0/4 | 258 |
+| Montería | 0/0/3 | 0/0/1 | 0/0/22 | 391 |
+| Valledupar | 0/0/0 | 0/0/0 | 0/0/2 | 330 |
+| Armenia | 0/0/5 | 0/0/1 | 0/0/59 | 200 |
+| Tunja | 0/0/3 | 0/0/0 | 0/0/8 | 193 |
+
+N = Nueva EPS, S = Sanitas, SU = Sura.
+
+- **Sura:** red completa de la Cartilla PBS (edición ene-2026): 164 farmacias y más de 1.000 IPS, más 62 urgencias 24 h. Todo con confianza alta. Las oficinas salen de epssura.com/oficinas con confianza media, porque la página no trae fecha de corte.
+- **REPS:** `datos/reps-ciudades.csv` tiene 10.552 sedes de IPS (corte 12-mar-2026), con nombre, NIT, sede, dirección, teléfono y municipio. La columna de servicios es la capacidad instalada (corte 2022) y viene en 4.942 sedes. No incluye profesionales independientes.
+- **INVIMA:** `datos/desabastecimiento.json` trae el listado de nov-2026 (publicado el 30-nov): 21 medicamentos en alerta (desabastecidos o en riesgo) y 409 en monitorización.
+- **ReTHUS:** se consulta uno a uno en web.sispro.gov.co (por nombre o cédula). La app solo abre esa consulta y no guarda listas de médicos.
+- **Duplicados:** se agrupan por EPS, ciudad y dirección normalizada, y queda el dato más confiable y más nuevo.
+
+### Bloqueos (17-dic-2026)
+- nuevaeps.com.co: Cloudflare bloquea descargas automáticas (403). Faltan los PDF de oficinas y gestores.
+- epssanitas.com: el firewall da 403. Falta Red-Farmacias-PBS.pdf.
+- medicamentoscolsubsidio.com.co: no está permitido en la red de este entorno.
+- prestadores.minsalud.gov.co y web.sispro.gov.co: no conectan. Se usó el REPS de datos.gov.co.
+- cruzverde.com.co y cafam.com.co: son apps web sin listados descargables.
+- **Siguiente:** bajar a mano esos PDF de Nueva EPS y Sanitas (desde el navegador de Julián), dejarlos en `datos/fuentes/` y parsearlos.
 
 ## Huecos y cómo cerrarlos
 1. **Este entorno no pudo abrir las páginas de las EPS** (la red lo bloquea). Ya quedó creado un entorno con esas páginas permitidas: `negocio-digital-ia`. En la próxima sesión, eligiéndolo, se descargan los PDF oficiales:

@@ -1,0 +1,3904 @@
+{
+ "fuente": "INVIMA - Listado de abastecimiento y desabastecimiento de medicamentos de noviembre de 2026 (publicado 30-nov-2026)",
+ "url": "https://www.invima.gov.co/biblioteca/download/146334",
+ "pagina": "https://www.invima.gov.co/productos-vigilados/medicamentos-y-productos-biologicos/desabastecimientos",
+ "vitales_no_disponibles": "https://www.invima.gov.co/productos-vigilados/medicamentos-y-productos-biologicos/medicamentos-vitales-no-disponibles",
+ "fecha_dato": "2026-11-30",
+ "confianza": "alta",
+ "descargado": "2026-12-17",
+ "uso_en_app": "Al leer una fórmula, si el principio activo está en \"alerta\", avisar y sugerir pedir alternativa al médico. \"monitorizacion\" solo se muestra como aviso suave. El INVIMA aclara que es diagnóstico, no pronóstico: revisar cada mes.",
+ "estados": {
+  "Desabastecido": "Oferta insuficiente en el país",
+  "En riesgo de desabastecimiento": "Puede faltar en el corto o mediano plazo",
+  "En monitorización": "Cantidades limitadas o reportes incompletos; NO implica que falte"
+ },
+ "conteo": {
+  "alerta": 21,
+  "monitorizacion": 409
+ },
+ "alerta": [
+  {
+   "medicamento": "CANDESARTAN CILEXETIL + HIDROCLOROTIAZIDA",
+   "forma": "TABLETA",
+   "atc": "C09DA06",
+   "inicio_seguimiento": "11/03/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En riesgo de desabastecimiento",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "CEFUROXIMA",
+   "forma": "GRÁNULOS PARA RECONSTITUIR A",
+   "atc": "J01DC02",
+   "inicio_seguimiento": "14/09/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "Desabastecido",
+   "causa": "Disminución de la oferta",
+   "nota_lmvnd": ""
+  },
+  {
+   "medicamento": "CLOBAZAM",
+   "forma": "TABLETA",
+   "atc": "N05BA09",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En riesgo de desabastecimiento",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CLOMIPRAMINA CLORHIDRATO",
+   "forma": "TABLETA DE LIBERACION PROLONGADA",
+   "atc": "N06AA04",
+   "inicio_seguimiento": "16/10/2026",
+   "ultimo_seguimiento": "22/10/2026",
+   "estado": "Desabastecido",
+   "causa": "Pocos oferentes",
+   "nota_lmvnd": "Pendiente de inclusión en vitales no disponibles"
+  },
+  {
+   "medicamento": "CLOZAPINA",
+   "forma": "TABLETA",
+   "atc": "N05AH02",
+   "inicio_seguimiento": "01/10/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En riesgo de desabastecimiento",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "DESMOPRESINA",
+   "forma": "SOLUCIÓN SUBLINGUAL",
+   "atc": "H01BA02",
+   "inicio_seguimiento": "30/05/2025",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "Desabastecido",
+   "causa": "Disminucion de la oferta",
+   "nota_lmvnd": "Pendiente de inclusión en vitales no disponibles"
+  },
+  {
+   "medicamento": "DESMOPRESINA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "H01BA02",
+   "inicio_seguimiento": "30/05/2025",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En riesgo de desabastecimiento",
+   "causa": "Disminucion de la oferta"
+  },
+  {
+   "medicamento": "DEXAMETASONA",
+   "forma": "TABLETA",
+   "atc": "H02AB02",
+   "inicio_seguimiento": "28/06/2024",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "Desabastecido",
+   "causa": "Sin respuesta de todos los titulares",
+   "nota_lmvnd": "Pendiente de inclusión en vitales no disponibles"
+  },
+  {
+   "medicamento": "ESTRADIOL HEXAHIDROBENZOATO",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "G03CA03",
+   "inicio_seguimiento": "01/12/2025",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En riesgo de desabastecimiento",
+   "causa": "Disminución de la oferta del único titular"
+  },
+  {
+   "medicamento": "IOVERSOL",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "V08AB07",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En riesgo de desabastecimiento",
+   "causa": "Titular indica no comercializacion ya que"
+  },
+  {
+   "medicamento": "LAMIVUDINA",
+   "forma": "SOLUCIÓN ORAL",
+   "atc": "C01CA31",
+   "inicio_seguimiento": "01/10/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "Desabastecido",
+   "causa": "Sin respuesta de todos los titulares",
+   "nota_lmvnd": "Incluido en vitales no disponibles (se puede importar)"
+  },
+  {
+   "medicamento": "LAMIVUDINA",
+   "forma": "TABLETA",
+   "atc": "J05AF05",
+   "inicio_seguimiento": "20/02/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "Desabastecido",
+   "causa": "Disminución de oferentes",
+   "nota_lmvnd": "Incluido en vitales no disponibles (se puede importar)"
+  },
+  {
+   "medicamento": "LAMIVUDINA + ZIDOVUDINA",
+   "forma": "TABLETA",
+   "atc": "J05AR01",
+   "inicio_seguimiento": "01/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "Desabastecido",
+   "causa": "Pocos oferentes",
+   "nota_lmvnd": "Incluido en vitales no disponibles (se puede importar)"
+  },
+  {
+   "medicamento": "MEDROXIPROGESTERONA + CIPIONATO DE ESTRADIOL",
+   "forma": "SUSPENSIÓN INYECTABLE",
+   "atc": "G03AA17",
+   "inicio_seguimiento": "01/06/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En riesgo de desabastecimiento",
+   "causa": "Aumento de la demanda"
+  },
+  {
+   "medicamento": "NIFEDIPINO",
+   "forma": "CÁPSULA BLANDA, CÁPSULA DURA Y TABLETA",
+   "atc": "C08CA05",
+   "inicio_seguimiento": "17/03/2026",
+   "ultimo_seguimiento": "31/03/2026",
+   "estado": "Desabastecido",
+   "causa": "Pérdida total de la oferta",
+   "nota_lmvnd": "Incluido en vitales no disponibles (se puede importar)"
+  },
+  {
+   "medicamento": "OMEPRAZOL",
+   "forma": "CAPSULA DURA",
+   "atc": "A02BC01",
+   "inicio_seguimiento": "31/03/2025",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "Desabastecido",
+   "causa": "Sin respuesta de todos los titulares",
+   "nota_lmvnd": ""
+  },
+  {
+   "medicamento": "OXICODONA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "N02AA05",
+   "inicio_seguimiento": "01/07/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "Desabastecido",
+   "causa": "Baja demanda",
+   "nota_lmvnd": ""
+  },
+  {
+   "medicamento": "SULFACETAMIDA",
+   "forma": "SOLUCIÓN OFTÁLMICA",
+   "atc": "S01AB04",
+   "inicio_seguimiento": "01/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En riesgo de desabastecimiento",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "TICAGRELOR",
+   "forma": "TABLETA",
+   "atc": "B01AC24",
+   "inicio_seguimiento": "01/10/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En riesgo de desabastecimiento",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "TOPIRAMATO",
+   "forma": "TABLETA",
+   "atc": "N03AX11",
+   "inicio_seguimiento": "14/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En riesgo de desabastecimiento",
+   "causa": "Sobredemanda no esperada del producto"
+  },
+  {
+   "medicamento": "ZIDOVUDINA",
+   "forma": "SOLUCIÓN ORAL",
+   "atc": "J05AF01",
+   "inicio_seguimiento": "10/07/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "Desabastecido",
+   "causa": "Inconvenientes asociados a la",
+   "nota_lmvnd": "Pendiente de inclusión en vitales no disponibles"
+  }
+ ],
+ "monitorizacion": [
+  {
+   "medicamento": "ACETAMINOFEN + CODEINA",
+   "forma": "TABLETA",
+   "atc": "N02AJ06",
+   "inicio_seguimiento": "30/01/2026",
+   "ultimo_seguimiento": "30/04/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "ACETAMINOFÉN + OXICODONA",
+   "forma": "TABLETA",
+   "atc": "N02AJ17",
+   "inicio_seguimiento": "01/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ACETATO DE ALUMINIO",
+   "forma": "POLVO MEDICADO PARA USO TOPICO",
+   "atc": "D02AX99",
+   "inicio_seguimiento": "10/07/2026",
+   "ultimo_seguimiento": "21/07/2026",
+   "estado": "En monitorización",
+   "causa": "Escasez de materias primas / insumos"
+  },
+  {
+   "medicamento": "ACETATO DE TRIPTORELINA",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "L02AE04",
+   "inicio_seguimiento": "01/12/2025",
+   "ultimo_seguimiento": "31/12/2025",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "ACETATO DE TRIPTORELINA",
+   "forma": "POLVO ESTERIL PARA RECONSTITUIR A",
+   "atc": "L02AE04",
+   "inicio_seguimiento": "01/12/2025",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ACICLOVIR",
+   "forma": "TABLETA",
+   "atc": "J05AB01",
+   "inicio_seguimiento": "16/04/2026",
+   "ultimo_seguimiento": "22/04/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ACICLOVIR",
+   "forma": "UNGÜENTO OFTÁLMICO",
+   "atc": "J05AB01",
+   "inicio_seguimiento": "01/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ACIDO ACETILSALICILICO",
+   "forma": "TABLETA",
+   "atc": "N02BA01",
+   "inicio_seguimiento": "10/07/2026",
+   "ultimo_seguimiento": "21/07/2026",
+   "estado": "En monitorización",
+   "causa": "Producto no comercializado por baja"
+  },
+  {
+   "medicamento": "ACIDO URSODESOXICOLICO",
+   "forma": "CÁPSULA DURA Y TABLETA",
+   "atc": "A05AA02",
+   "inicio_seguimiento": "09/11/2025",
+   "ultimo_seguimiento": "24/11/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ÁCIDO VALPROICO",
+   "forma": "CÁPSULA DURA",
+   "atc": "N03AG01",
+   "inicio_seguimiento": "16/10/2026",
+   "ultimo_seguimiento": "22/10/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "ACIDO VALPROICO",
+   "forma": "JARABE",
+   "atc": "N03AG01",
+   "inicio_seguimiento": "16/04/2026",
+   "ultimo_seguimiento": "24/04/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ÁCIDO VALPRÓICO",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "N03AG01",
+   "inicio_seguimiento": "16/10/2026",
+   "ultimo_seguimiento": "27/10/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "ÁCIDO VALPRÓICO",
+   "forma": "TABLETA DE LIBERACIÓN PROLONGADA Y",
+   "atc": "N03AG01",
+   "inicio_seguimiento": "16/10/2026",
+   "ultimo_seguimiento": "29/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ACIDO ZOLEDRONICO",
+   "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A",
+   "atc": "M05BA08",
+   "inicio_seguimiento": "23/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ACIDO ZOLEDRONICO",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "M05BA08",
+   "inicio_seguimiento": "23/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ADENOSINA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "C01EB10",
+   "inicio_seguimiento": "20/02/2026",
+   "ultimo_seguimiento": "24/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "AGUA ESTÉRIL DE GRANDES VOLÚMENES",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "V07AB",
+   "inicio_seguimiento": "01/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ALBENDAZOL",
+   "forma": "SUSPENSIÓN ORAL",
+   "atc": "P02CA03",
+   "inicio_seguimiento": "01/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ALBENDAZOL",
+   "forma": "TABLETA",
+   "atc": "P02CA03",
+   "inicio_seguimiento": "01/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ALBÚMINA HUMANA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "B05AA01",
+   "inicio_seguimiento": "09/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Aumento de la demanda"
+  },
+  {
+   "medicamento": "ALBÚMINA MACROAGREGADA DE TECNECIO",
+   "forma": "(^99MTC) (MAA)",
+   "atc": "V09GA04",
+   "inicio_seguimiento": "24/04/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ALCOHOL POLIVINILICO",
+   "forma": "SOLUCION OFTALMICA",
+   "atc": "S01XA20",
+   "inicio_seguimiento": "24/11/2025",
+   "ultimo_seguimiento": "26/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ALENDRONATO SODICO EQUIVALENTE A ACIDO",
+   "forma": "ALENDRONICO",
+   "atc": "M05BA04",
+   "inicio_seguimiento": "19/06/2026",
+   "ultimo_seguimiento": "25/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ALOPURINOL",
+   "forma": "TABLETA",
+   "atc": "M04AA01",
+   "inicio_seguimiento": "09/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ALPRAZOLAM",
+   "forma": "TABLETA",
+   "atc": "N05BA12",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "ALPRAZOLAM",
+   "forma": "SOLUCIÓN ORAL (GOTAS)",
+   "atc": "N05BA12",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "ALPROSTADIL",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "G04BE01",
+   "inicio_seguimiento": "14/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "AMIODARONA CLORHIDRATO",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "C01BD01",
+   "inicio_seguimiento": "17/02/2026",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "AMIODARONA CLORHIDRATO",
+   "forma": "TABLETA",
+   "atc": "C01BD01",
+   "inicio_seguimiento": "01/08/2025",
+   "ultimo_seguimiento": "29/12/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "AMISULPRIDA",
+   "forma": "TABLETA",
+   "atc": "N05AL05",
+   "inicio_seguimiento": "16/10/2026",
+   "ultimo_seguimiento": "23/10/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "AMLODIPINO",
+   "forma": "TABLETA",
+   "atc": "C08CA01",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "AMOXICILINA",
+   "forma": "PARA RECONSTITUIR A SUSPENSIÓN",
+   "atc": "J01CA04",
+   "inicio_seguimiento": "25/08/2025",
+   "ultimo_seguimiento": "29/08/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ANAGRALIDA",
+   "forma": "CAPSULA DURA",
+   "atc": "L01XX35",
+   "inicio_seguimiento": "03/11/2025",
+   "ultimo_seguimiento": "28/11/2025",
+   "estado": "En monitorización",
+   "causa": "Aumento de la demanda"
+  },
+  {
+   "medicamento": "ANFOTERICINA B LIPOSOMAL",
+   "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A",
+   "atc": "J02AA01",
+   "inicio_seguimiento": "20/02/2026",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ANTIACIDOS CON BICARBONATO DE SODIO",
+   "forma": "GRANULOS EFERVESCENTES",
+   "atc": "A02AH99",
+   "inicio_seguimiento": "01/10/2025",
+   "ultimo_seguimiento": "31/10/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ANTIACIDOS CON BICARBONATO DE SODIO +",
+   "forma": "ALGINATO DE SODIO + CARBONATO DE CALCIO",
+   "atc": "A02AB10",
+   "inicio_seguimiento": "01/07/2026",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ANTIACIDOS CON BICARBONATO DE SODIO +",
+   "forma": "ACIDO ACETIL SALICILICO + ACIDO CITRICO",
+   "atc": "A02AH01",
+   "inicio_seguimiento": "01/10/2025",
+   "ultimo_seguimiento": "31/10/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "APIXABAN",
+   "forma": "TABLETA",
+   "atc": "B01AF02",
+   "inicio_seguimiento": "12/09/2025",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ARIPIPRAZOL",
+   "forma": "TABLETA",
+   "atc": "N05AX12",
+   "inicio_seguimiento": "03/11/2025",
+   "ultimo_seguimiento": "28/11/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ARIPIPRAZOL",
+   "forma": "SOLUCIÓN ORAL",
+   "atc": "N05AX12",
+   "inicio_seguimiento": "01/10/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ASFOTASA ALFA",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "A16AB13",
+   "inicio_seguimiento": "20/05/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ATAZANAVIR",
+   "forma": "CÁPSULA DURA",
+   "atc": "J05AE08",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "ATAZANAVIR + RITONAVIR",
+   "forma": "TABLETA",
+   "atc": "J05AR23",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "ATOMOXETINA",
+   "forma": "CÁPSULA DURA",
+   "atc": "N06BA09",
+   "inicio_seguimiento": "15/04/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Productos declarados como"
+  },
+  {
+   "medicamento": "ATORVASTATINA + EZETIMIBE",
+   "forma": "TABLETA",
+   "atc": "C10BA05",
+   "inicio_seguimiento": "20/02/2026",
+   "ultimo_seguimiento": "24/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ATROPINA SULFATO",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "A03BA01",
+   "inicio_seguimiento": "23/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "AZITROMICINA",
+   "forma": "TABLETA",
+   "atc": "J01FA10",
+   "inicio_seguimiento": "25/08/2025",
+   "ultimo_seguimiento": "29/08/2025",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "AZUL DE METILENO",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "V03AB17",
+   "inicio_seguimiento": "13/01/2023",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "BCG VACUNA",
+   "forma": "LVO LIOFILIZADO PARA RECONSTITUIR A",
+   "atc": "L03AX03",
+   "inicio_seguimiento": "21/03/2025",
+   "ultimo_seguimiento": "21/03/2025",
+   "estado": "En monitorización",
+   "causa": "Aumento de la demanda"
+  },
+  {
+   "medicamento": "BECLOMETASONA",
+   "forma": "SOLUCION PARA INHALACION 250mcg - 50mcg",
+   "atc": "R03BA01",
+   "inicio_seguimiento": "01/04/2026",
+   "ultimo_seguimiento": "30/04/2026",
+   "estado": "En monitorización",
+   "causa": "Escacez de materia prima"
+  },
+  {
+   "medicamento": "BETAMETASONA SODIO FOSFATO",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "H02AB01",
+   "inicio_seguimiento": "20/02/2026",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "BETAMETASONA",
+   "forma": "SUSPENSION INYECTABLE",
+   "atc": "H02AB01",
+   "inicio_seguimiento": "09/03/2026",
+   "ultimo_seguimiento": "31/03/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "BETAMETILDIGOXINA",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "C01AA08",
+   "inicio_seguimiento": "20/02/2026",
+   "ultimo_seguimiento": "26/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "BICALUTAMIDA",
+   "forma": "TABLETA",
+   "atc": "L02BB03",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "BICARBONATO DE SODIO",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "B05XA02",
+   "inicio_seguimiento": "18/02/2026",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "BIPERIDENO",
+   "forma": "TABLETA",
+   "atc": "N04AA02",
+   "inicio_seguimiento": "01/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "BOSENTAN",
+   "forma": "TABLETA",
+   "atc": "C02KX01",
+   "inicio_seguimiento": "14/09/2026",
+   "ultimo_seguimiento": "21/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "BRIVARACETAM",
+   "forma": "SOLUCIÓN ORAL",
+   "atc": "N03AX23",
+   "inicio_seguimiento": "16/10/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "BRIVARACETAM",
+   "forma": "TABLETA",
+   "atc": "N03AX23",
+   "inicio_seguimiento": "16/10/2026",
+   "ultimo_seguimiento": "23/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "BUCLIZINA CLORHIDRATO",
+   "forma": "JARABE",
+   "atc": "R06AE01",
+   "inicio_seguimiento": "02/06/2025",
+   "ultimo_seguimiento": "28/11/2025",
+   "estado": "En monitorización",
+   "causa": "Dsminución de la oferta"
+  },
+  {
+   "medicamento": "BUDESONIDA",
+   "forma": "SOLUCIÓN PARA INHALACIÓN",
+   "atc": "R03BA02",
+   "inicio_seguimiento": "02/02/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "BUDESONIDA+FORMOTEROL",
+   "forma": "SUSPENSIÓN PARA INHALACIÓN 0.09 mg + 3.2 mg -",
+   "atc": "R03AK07",
+   "inicio_seguimiento": "02/02/2026",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "BUPIVACAINA CLORHIDRATO",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "N01BB01",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "BUPIVACAINA + DEXTROSA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "N01BB01",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "BUPIVACAINA + EPINEFRINA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "N01BB53",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "CANDESARTAN CILEXETIL",
+   "forma": "TABLETA",
+   "atc": "C09CA06",
+   "inicio_seguimiento": "10/07/2026",
+   "ultimo_seguimiento": "16/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CARBAMAZEPINA",
+   "forma": "SUSPENSION ORAL",
+   "atc": "N03AF01",
+   "inicio_seguimiento": "19/10/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CARBAMAZEPINA",
+   "forma": "TABLETA DE LIBERACION PROLONGADA",
+   "atc": "N03AF01",
+   "inicio_seguimiento": "04/05/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "CARBIDOPA + LEVODOPA + ENTACAPONA",
+   "forma": "TABLETA",
+   "atc": "N04BA03",
+   "inicio_seguimiento": "09/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Aumento de la demanda"
+  },
+  {
+   "medicamento": "CARBIDOPA + LEVODOPA",
+   "forma": "TABLETA",
+   "atc": "N04BA02",
+   "inicio_seguimiento": "20/10/2025",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Aumento de la demanda"
+  },
+  {
+   "medicamento": "CARBONATO DE CALCIO",
+   "forma": "TABLETA",
+   "atc": "A12AA04",
+   "inicio_seguimiento": "01/07/2026",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CARBOXIMETILCELULOSA SODICA + GLICERINA",
+   "forma": "SOLUCION OFTALMICA",
+   "atc": "S01XA20",
+   "inicio_seguimiento": "09/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CARBOXIMETILCELULOSA SODICA +",
+   "forma": "HIALURONATO DE SODIO + GLICERINA",
+   "atc": "S01XA20",
+   "inicio_seguimiento": "24/09/2025",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "CARVEDILOL",
+   "forma": "TABLETA",
+   "atc": "C07AG02",
+   "inicio_seguimiento": "02/03/2026",
+   "ultimo_seguimiento": "30/04/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CEFALOTINA",
+   "forma": "POLVO ESTÉRIL PARA RECONSTITUIR A",
+   "atc": "J01DB04",
+   "inicio_seguimiento": "01/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CEFRADINA",
+   "forma": "SOLUCIÓN ORAL",
+   "atc": "J01DB09",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CEFUROXIMA",
+   "forma": "POLVO PARA RECONSTITUIR EN SOLUCIÓN",
+   "atc": "J01DC02",
+   "inicio_seguimiento": "23/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CELECOXIB",
+   "forma": "CAPSULA DURA",
+   "atc": "M01AH01",
+   "inicio_seguimiento": "01/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CICLOBENZAPRINA CLORHIDRATO",
+   "forma": "TABLETA",
+   "atc": "M03BX08",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CINITAPRIDA + SIMETICONA",
+   "forma": "TABLETA y TABLETA MASTICABLE",
+   "atc": "A03FA08",
+   "inicio_seguimiento": "01/05/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CIPROFLOXACINA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "J01MA02",
+   "inicio_seguimiento": "23/05/2025",
+   "ultimo_seguimiento": "16/09/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CISATRACURIO BESILATO EQUIVALENTE A",
+   "forma": "CISATRACURIO BASE",
+   "atc": "M03AC11",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CITRATO DE CAFEINA",
+   "forma": "SOLUCION INYECTABLE / SOLUCIÓN ORAL",
+   "atc": "N06BC01",
+   "inicio_seguimiento": "20/02/2026",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CLARITROMICINA",
+   "forma": "SUSPENSIÓN ORAL",
+   "atc": "J01FA09",
+   "inicio_seguimiento": "01/05/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CLEMASTINA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "R06AA04",
+   "inicio_seguimiento": "09/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "CLINDAMICINA",
+   "forma": "CAPSULA DURA",
+   "atc": "J01FF01",
+   "inicio_seguimiento": "09/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CLONAZEPAM",
+   "forma": "SOLUCION ORAL",
+   "atc": "N03AE01",
+   "inicio_seguimiento": "12/10/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CLOPIDOGREL",
+   "forma": "TABLETA",
+   "atc": "J01DB01",
+   "inicio_seguimiento": "06/04/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CLORURO DE LUTECIO (177Lu)",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "V10XX10",
+   "inicio_seguimiento": "24/04/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sobredemanda no esperada"
+  },
+  {
+   "medicamento": "CLORURO DE RADIO (223 Ra)",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "V10XX03",
+   "inicio_seguimiento": "24/04/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CLOZAPINA",
+   "forma": "TABLETA",
+   "atc": "N05AH02",
+   "inicio_seguimiento": "09/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "COLECALCIFEROL",
+   "forma": "CÁPSULA BLANDA Y DURA",
+   "atc": "A11CC05",
+   "inicio_seguimiento": "18/09/2025",
+   "ultimo_seguimiento": "31/03/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "CROMOGLICATO SÓDICO",
+   "forma": "SOLUCIÓN OFTÁLMICA",
+   "atc": "S01GX01",
+   "inicio_seguimiento": "14/09/2026",
+   "ultimo_seguimiento": "25/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DAPAGLIFOZINA",
+   "forma": "TABLETA",
+   "atc": "A10BK01",
+   "inicio_seguimiento": "20/05/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DAPAGLIFLOZINA Y METFORMINA",
+   "forma": "TABLETA RECUBIERTA DE LIBERACIÓN",
+   "atc": "A10BD15",
+   "inicio_seguimiento": "01/07/2026",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Inconvenientes asociados con la"
+  },
+  {
+   "medicamento": "DARUNAVIR",
+   "forma": "TABLETA",
+   "atc": "J05AE10",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DARUNAVIR",
+   "forma": "TABLETA 800 mg",
+   "atc": "J05AE10",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DEFERASIROX",
+   "forma": "TABLETA",
+   "atc": "V03AC03",
+   "inicio_seguimiento": "01/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DESLORATADINA",
+   "forma": "TABLETA",
+   "atc": "R06AX27",
+   "inicio_seguimiento": "01/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DESLORATADINA",
+   "forma": "JARABE",
+   "atc": "R06AX27",
+   "inicio_seguimiento": "01/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DESVENLAFAXINA",
+   "forma": "TABLETA",
+   "atc": "N06AX23",
+   "inicio_seguimiento": "28/02/2025",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DEXAMETASONA",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "H02AB02",
+   "inicio_seguimiento": "01/09/2025",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DEXAMETASONA",
+   "forma": "TABLETA",
+   "atc": "H02AB02",
+   "inicio_seguimiento": "10/07/2023",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DEXAMETASONA + TOBRAMICINA",
+   "forma": "SUSPENSIÓN OFTALMICA",
+   "atc": "S01CA01",
+   "inicio_seguimiento": "02/01/2026",
+   "ultimo_seguimiento": "30/01/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DEXAMETASONA + TOBRAMICINA",
+   "forma": "SOLUCIÓN OFTALMICA",
+   "atc": "S01CA01",
+   "inicio_seguimiento": "02/01/2026",
+   "ultimo_seguimiento": "30/01/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DEXLANSOPRAZOL",
+   "forma": "CÁPSULA DE LIBERACIÓN RETARDADA",
+   "atc": "A02BC06",
+   "inicio_seguimiento": "05/03/2026",
+   "ultimo_seguimiento": "30/04/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DEXMEDETOMIDINA CLORHIDRATO",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "N05CM18",
+   "inicio_seguimiento": "02/03/2026",
+   "ultimo_seguimiento": "25/03/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DEXTROSA / GLUCOSA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "B05CX01",
+   "inicio_seguimiento": "21/08/2025",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DIFENHIDRAMINA HCl",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "R06AA02",
+   "inicio_seguimiento": "16/04/2026",
+   "ultimo_seguimiento": "23/04/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "DIFENHIDRAMINA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "R06AA02",
+   "inicio_seguimiento": "17/03/2026",
+   "ultimo_seguimiento": "18/03/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DIPIRIDAMOL",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "B01AC07",
+   "inicio_seguimiento": "18/02/2026",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DIPIRONA SÓDICA / METAMIZOL SÓDICO",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "N02BB02",
+   "inicio_seguimiento": "14/09/2026",
+   "ultimo_seguimiento": "25/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DMSA ACIDO 2,3 DIMERCAPTOSUCCINICO",
+   "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A",
+   "atc": "V09CA02",
+   "inicio_seguimiento": "24/04/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Insuficientes oferentes"
+  },
+  {
+   "medicamento": "DOBUTAMINA",
+   "forma": "SOLUCIÓN INYECTABLE / SOLUCIÓN PARA",
+   "atc": "C01CA07",
+   "inicio_seguimiento": "21/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DOPAMINA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "C01CA04",
+   "inicio_seguimiento": "11/06/2025",
+   "ultimo_seguimiento": "30/09/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DORZOLAMIDA",
+   "forma": "SOLUCION OFTALMICA",
+   "atc": "S01EC03",
+   "inicio_seguimiento": "01/10/2025",
+   "ultimo_seguimiento": "31/10/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DORZOLAMIDA + TIMOLOL",
+   "forma": "SOLUCIÓN OFTÁLMICA",
+   "atc": "S01ED51",
+   "inicio_seguimiento": "01/06/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DOXAZOSINA",
+   "forma": "TABLETA",
+   "atc": "C02CA04",
+   "inicio_seguimiento": "01/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DOXICICLINA",
+   "forma": "CÁPSULA DURA Y TABLETA",
+   "atc": "J01AA02",
+   "inicio_seguimiento": "09/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DOXORRUBICINA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "L01DB01",
+   "inicio_seguimiento": "12/06/2025",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DOXORRUBICINA LIPOSOMAL PEGILADA",
+   "forma": "SUSPENSION INYECTABLE",
+   "atc": "L01DB01",
+   "inicio_seguimiento": "01/06/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DOXORRUBICINA",
+   "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A",
+   "atc": "L01DB01",
+   "inicio_seguimiento": "03/11/2025",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DULOXETINA",
+   "forma": "CÁPSULA DURA",
+   "atc": "N06AX21",
+   "inicio_seguimiento": "01/04/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DULOXETINA",
+   "forma": "TABLETA DE LIBERACIÓN RETARDADA",
+   "atc": "N06AX21",
+   "inicio_seguimiento": "20/05/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DUPILUMAB",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "L04AC13",
+   "inicio_seguimiento": "20/05/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "DUTASTERIDA / DUTASTERIDE",
+   "forma": "CÁPSULA BLANDA",
+   "atc": "G04CB02",
+   "inicio_seguimiento": "20/05/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "EDETATO DE SODIO Y CALCIO",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "V03AB03",
+   "inicio_seguimiento": "02/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "EFAVIRENZ + EMTRICITABINA + TENOFOVIR",
+   "forma": "DISOPROXIL FUMARATO",
+   "atc": "J05AR06",
+   "inicio_seguimiento": "09/12/2025",
+   "ultimo_seguimiento": "18/12/2025",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "ELETRIPTÁN",
+   "forma": "TABLETA",
+   "atc": "N02CC06",
+   "inicio_seguimiento": "01/10/2025",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Reabastecimiento por problemas"
+  },
+  {
+   "medicamento": "ELVITEGRAVIR + COBICISTAT + EMTRICITABINA",
+   "forma": "+TENOFOVIR ALAFENAMIDA FUMARATO",
+   "atc": "J05AR09",
+   "inicio_seguimiento": "01/05/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ELVITEGRAVIR + COBICISTAT + TENOFOVIR",
+   "forma": "DISOPROXIL FUMARATO + EMTRICITABINA",
+   "atc": "J05AR09",
+   "inicio_seguimiento": "01/05/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "EMPAGLIFOZINA + LINAGLIPTINA",
+   "forma": "TABLETA",
+   "atc": "A10BD19",
+   "inicio_seguimiento": "24/07/2025",
+   "ultimo_seguimiento": "31/10/2025",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "EMTRICITABINA + TENOFOVIR ALAFENAMIDA",
+   "forma": "TABLETA",
+   "atc": "J05AR17",
+   "inicio_seguimiento": "01/05/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la demanda"
+  },
+  {
+   "medicamento": "EMTRICITABINA + TENOFOVIR DISOPROXIL",
+   "forma": "TABLETA",
+   "atc": "J05AR03",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ENALAPRIL",
+   "forma": "TABLETA",
+   "atc": "C09AA02",
+   "inicio_seguimiento": "02/06/2025",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ENOXAPARINA SÓDICA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "B01AB05",
+   "inicio_seguimiento": "03/04/2026",
+   "ultimo_seguimiento": "30/04/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "EPOPROSTENOL",
+   "forma": "POLVO ESTERIL PARA RECONSTITUIR A",
+   "atc": "B01AC09",
+   "inicio_seguimiento": "23/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "ERITROMICINA",
+   "forma": "TABLETA",
+   "atc": "J01FA01",
+   "inicio_seguimiento": "14/09/2026",
+   "ultimo_seguimiento": "21/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ERITROPOYETINA HUMANA RECOMBINANTE",
+   "forma": "POLVO ESTERIL PARA RECONSTITUIR A",
+   "atc": "B03XA01",
+   "inicio_seguimiento": "19/06/2026",
+   "ultimo_seguimiento": "25/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ERITROPOYETINA RECOMBINANTE HUMANA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "B03XA01",
+   "inicio_seguimiento": "19/06/2026",
+   "ultimo_seguimiento": "26/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ERLOTINIB",
+   "forma": "TABLETA",
+   "atc": "L01XE03",
+   "inicio_seguimiento": "20/02/2026",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ESCITALOPRAM",
+   "forma": "TABLETA",
+   "atc": "N06AB10",
+   "inicio_seguimiento": "20/04/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ESOMEPRAZOL SODICO",
+   "forma": "POLVO ESTERIL PARA RECONSTITUIR A",
+   "atc": "A02BC05",
+   "inicio_seguimiento": "02/02/2026",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ESOMEPRAZOL MAGNÉSICO TRIHIDRATADO",
+   "forma": "EQUIVALENTE A ESOMEPRAZOL",
+   "atc": "A02BC05",
+   "inicio_seguimiento": "02/02/2026",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ESOMEPRAZOL",
+   "forma": "TABLETA DE LIBERACION PROLONGADA",
+   "atc": "A02BC05",
+   "inicio_seguimiento": "01/04/2026",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ESOMEPRAZOL",
+   "forma": "CAPSULA DURA",
+   "atc": "A02BC05",
+   "inicio_seguimiento": "01/06/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ESOMEPRAZOL",
+   "forma": "TABLETA",
+   "atc": "A02BC05",
+   "inicio_seguimiento": "01/03/2026",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ESTRADIOL",
+   "forma": "GEL TÓPICO",
+   "atc": "G03CA03",
+   "inicio_seguimiento": "04/05/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Dificultades logisticas y escasez de"
+  },
+  {
+   "medicamento": "ESTRADIOL",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "G03CA03",
+   "inicio_seguimiento": "01/06/2026",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ESTRADIOL HEMIHIDRATO",
+   "forma": "SOLUCIÓN TÓPICA (PARCHE TRANSDÉRMICO)",
+   "atc": "G03CA03",
+   "inicio_seguimiento": "01/06/2026",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ESTRÓGENOS CONJUGADOS",
+   "forma": "CREMA VAGINAL",
+   "atc": "G03CA57",
+   "inicio_seguimiento": "01/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ESZOPICLONA",
+   "forma": "TABLETA",
+   "atc": "N05CF04",
+   "inicio_seguimiento": "04/05/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ETOPOSIDO",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "L01CB01",
+   "inicio_seguimiento": "03/11/2025",
+   "ultimo_seguimiento": "15/12/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ETORICOXIB",
+   "forma": "TABLETA",
+   "atc": "M01AH05",
+   "inicio_seguimiento": "01/09/2025",
+   "ultimo_seguimiento": "15/09/2025",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "D,L-EXAMETAZIMA CON TECNECIO 99m",
+   "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A",
+   "atc": "V09DA02",
+   "inicio_seguimiento": "14/09/2026",
+   "ultimo_seguimiento": "24/09/2026",
+   "estado": "En monitorización",
+   "causa": "Pocos oferentes"
+  },
+  {
+   "medicamento": "EXTRACTO DE SURFACTANTE PULMONAR",
+   "forma": "BOVINO",
+   "atc": "R07AA02",
+   "inicio_seguimiento": "25/09/2025",
+   "ultimo_seguimiento": "02/10/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "EXTRACTO NORMALIZADO DE LA CORTEZA DE",
+   "forma": "PINUS PINASTER (PINO MARITIMO)",
+   "atc": "C05CX04",
+   "inicio_seguimiento": "01/07/2026",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "EZETIMIBA",
+   "forma": "TABLETA",
+   "atc": "C10AX09",
+   "inicio_seguimiento": "03/11/2025",
+   "ultimo_seguimiento": "28/11/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "EZETIMIBA + SIMVASTATINA",
+   "forma": "TABLETA",
+   "atc": "C10BA02",
+   "inicio_seguimiento": "03/12/2025",
+   "ultimo_seguimiento": "18/12/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "FAMPRIDINA (4‑AMINOPIRIDINA)",
+   "forma": "TABLETA DE LIBERACIÓN PROLONGADA",
+   "atc": "N07XX07",
+   "inicio_seguimiento": "11/03/2026",
+   "ultimo_seguimiento": "31/03/2026",
+   "estado": "En monitorización",
+   "causa": "Temas asociados con la manufactura del"
+  },
+  {
+   "medicamento": "FACTORES DE COAGULACION IX II. VII Y X EN",
+   "forma": "COMBINACION",
+   "atc": "B02BD01",
+   "inicio_seguimiento": "28/07/2025",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "FACTOR VIII (Plasmatico)",
+   "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A",
+   "atc": "B02BD02",
+   "inicio_seguimiento": "02/02/2026",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Dismunición de la oferta"
+  },
+  {
+   "medicamento": "FACTOR VIII + FACTOR VON WILLEBRAND (Con",
+   "forma": "proporción de Factor VIII superior a la de Factor VW)",
+   "atc": "B02BD02",
+   "inicio_seguimiento": "16/02/2026",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Disminucion de la oferta"
+  },
+  {
+   "medicamento": "FACTOR VIII + FACTOR VON WILLEBRAND (Con",
+   "forma": "proporción de Factor VW superior a la de Factor VIII)",
+   "atc": "B02BD06",
+   "inicio_seguimiento": "16/02/2026",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Disminucion de la oferta"
+  },
+  {
+   "medicamento": "FACTOR VIII + FACTOR VON WILLEBRAND (Con",
+   "forma": "proporción de Factor VW igual a la de Factor VIII)",
+   "atc": "B02BD06",
+   "inicio_seguimiento": "16/02/2026",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Disminucion de la oferta"
+  },
+  {
+   "medicamento": "FEBUXOSTAT",
+   "forma": "CÁPSULA BLANDA",
+   "atc": "M04AA03",
+   "inicio_seguimiento": "18/02/2026",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "FENTANILO CITRATO",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "N01AH01",
+   "inicio_seguimiento": "20/02/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "FITOMENADIONA ( VITAMINA K)",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "B02BA01",
+   "inicio_seguimiento": "03/11/2025",
+   "ultimo_seguimiento": "19/12/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "FLUCONAZOL",
+   "forma": "CAPSULA",
+   "atc": "J02AC01",
+   "inicio_seguimiento": "03/11/2025",
+   "ultimo_seguimiento": "19/12/2025",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "FLUCONAZOL",
+   "forma": "CÁPSULA DURA Y TABLETA",
+   "atc": "J02AC01",
+   "inicio_seguimiento": "03/11/2025",
+   "ultimo_seguimiento": "19/12/2025",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "FLUCONAZOL + SECNIDAZOL",
+   "forma": "1000 mg + 75 mg",
+   "atc": "J02AC01",
+   "inicio_seguimiento": "03/11/2025",
+   "ultimo_seguimiento": "16/12/2025",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "FLUOROURACILO",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "L01BC02",
+   "inicio_seguimiento": "21/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "FLUOXETINA",
+   "forma": "SOLUCION ORAL",
+   "atc": "N06AB03",
+   "inicio_seguimiento": "23/02/2023",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "FONDAPARINUX",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "B01AX05",
+   "inicio_seguimiento": "09/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": ""
+  },
+  {
+   "medicamento": "FOLINATO DE CALCIO",
+   "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A",
+   "atc": "V03AF03",
+   "inicio_seguimiento": "25/09/2025",
+   "ultimo_seguimiento": "02/10/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "FRACCIÓN FLAVÓNICA PURIFICADA",
+   "forma": "MICRONIZADA (DIOSMINA 90% + HESPERIDINA",
+   "atc": "C05CA53",
+   "inicio_seguimiento": "09/03/2026",
+   "ultimo_seguimiento": "31/03/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "FLUDROCORTISONA",
+   "forma": "TABLETA",
+   "atc": "H02AA02",
+   "inicio_seguimiento": "24/09/2025",
+   "ultimo_seguimiento": "03/10/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "GABAPENTINA",
+   "forma": "CÁPSULA DURA",
+   "atc": "N03AX12",
+   "inicio_seguimiento": "04/05/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "GATIFLOXACINO + DEXAMETASONA SOLUCIÓN",
+   "forma": "OFTÁLMICA",
+   "atc": "S01CA02",
+   "inicio_seguimiento": "05/01/2026",
+   "ultimo_seguimiento": "23/01/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "GEFITINIB",
+   "forma": "TABLETA",
+   "atc": "L01EB01",
+   "inicio_seguimiento": "02/06/2025",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "GIVOSIRAN SODICO",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "A16AX18",
+   "inicio_seguimiento": "20/02/2026",
+   "ultimo_seguimiento": "24/02/2026",
+   "estado": "En monitorización",
+   "causa": "Pocos oferentes"
+  },
+  {
+   "medicamento": "GLIBENCLAMIDA",
+   "forma": "TABLETA",
+   "atc": "A10BB01",
+   "inicio_seguimiento": "14/09/2026",
+   "ultimo_seguimiento": "24/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "GLIMEPIRIDA",
+   "forma": "TABLETA",
+   "atc": "A10BB12",
+   "inicio_seguimiento": "02/02/2026",
+   "ultimo_seguimiento": "30/04/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "GLUCOSAMINA + CONDROITINA",
+   "forma": "POLVO PARA RECONSTITUIR A SOLUCION ORAL",
+   "atc": "M01AX25",
+   "inicio_seguimiento": "02/03/2026",
+   "ultimo_seguimiento": "30/04/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "GONADOTROPINA CORIÓNICA HUMANA",
+   "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A",
+   "atc": "G03GA01",
+   "inicio_seguimiento": "20/10/2025",
+   "ultimo_seguimiento": "24/10/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "HALOPERIDOL",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "N05AD01",
+   "inicio_seguimiento": "16/04/2026",
+   "ultimo_seguimiento": "21/04/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "HALOPERIDOL",
+   "forma": "SOLUCION ORAL",
+   "atc": "N05AD01",
+   "inicio_seguimiento": "16/10/2026",
+   "ultimo_seguimiento": "27/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "HALOPERIDOL",
+   "forma": "TABLETA",
+   "atc": "N05AD01",
+   "inicio_seguimiento": "16/04/2026",
+   "ultimo_seguimiento": "23/04/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "HIDRALAZINA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "C02DB02",
+   "inicio_seguimiento": "05/07/2025",
+   "ultimo_seguimiento": "26/09/2025",
+   "estado": "En monitorización",
+   "causa": "Pérdida de la oferta"
+  },
+  {
+   "medicamento": "HIDROCORTISONA",
+   "forma": "TABLETA",
+   "atc": "H02AB09",
+   "inicio_seguimiento": "02/04/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Sin la respuesta de la totalidad de la"
+  },
+  {
+   "medicamento": "HIDROXICINA CLORHIDRATO",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "R06AD01",
+   "inicio_seguimiento": "01/09/2025",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Temas asociados con la materia prima"
+  },
+  {
+   "medicamento": "HIDROXICINA CLORHIDRATO",
+   "forma": "SOLUCION ORAL",
+   "atc": "R06AD01",
+   "inicio_seguimiento": "01/09/2025",
+   "ultimo_seguimiento": "28/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "HIDROXICLOROQUINA",
+   "forma": "TABLETA",
+   "atc": "P01BA02",
+   "inicio_seguimiento": "05/03/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "HIDROXIPROPILMETILCELULOSA",
+   "forma": "SOLUCIÓN OFTÁLMICA",
+   "atc": "S01XA20",
+   "inicio_seguimiento": "24/11/2025",
+   "ultimo_seguimiento": "28/11/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "HIDROXIPROPILMETILCELULOSA + DEXTRAN 70",
+   "forma": "SOLUCIÓN OFTÁLMICA",
+   "atc": "S01XA20",
+   "inicio_seguimiento": "24/09/2025",
+   "ultimo_seguimiento": "01/10/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "HIDROXIUREA (HIDROXICARBAMIDA)",
+   "forma": "CÁPSULA DURA",
+   "atc": "L01XX05",
+   "inicio_seguimiento": "09/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "IFOSFAMIDA",
+   "forma": "LVO LIOFILIZADO PARA RECONSTITUIR A",
+   "atc": "L01AA06",
+   "inicio_seguimiento": "21/08/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Dismunución de la oferta"
+  },
+  {
+   "medicamento": "IMATINIB",
+   "forma": "TABLETA y CÁPSULA DURA",
+   "atc": "L01XE01",
+   "inicio_seguimiento": "01/07/2026",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "IMIPRAMINA",
+   "forma": "TABLETA",
+   "atc": "N06AA02",
+   "inicio_seguimiento": "01/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "INDAPAMIDA",
+   "forma": "TABLETA",
+   "atc": "C03BA11",
+   "inicio_seguimiento": "21/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "INDOMETACINA",
+   "forma": "CÁPSULA BLANDA",
+   "atc": "M01AB01",
+   "inicio_seguimiento": "25/08/2025",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "INMUNOGLOBULINA ANTID - RH",
+   "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A",
+   "atc": "J06BB01",
+   "inicio_seguimiento": "03/11/2025",
+   "ultimo_seguimiento": "28/11/2025",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta por el único"
+  },
+  {
+   "medicamento": "INMUNOGLOBULINA HUMANA NORMAL",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "J06BA01",
+   "inicio_seguimiento": "01/07/2026",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "INDOMETACINA",
+   "forma": "CAPSULA BLANDA",
+   "atc": "M01AB01",
+   "inicio_seguimiento": "12/09/2025",
+   "ultimo_seguimiento": "15/09/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "INSULINA HUMANA ISOFANA (NPH)",
+   "forma": "SUSPENSIÓN INYECTABLE",
+   "atc": "A10AE01",
+   "inicio_seguimiento": "02/01/2025",
+   "ultimo_seguimiento": "30/09/2025",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "INSULINA HUMANA REGULAR (RAPIDA)",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "A10AE01",
+   "inicio_seguimiento": "03/04/2026",
+   "ultimo_seguimiento": "30/04/2026",
+   "estado": "En monitorización",
+   "causa": "Aumento de la demanda"
+  },
+  {
+   "medicamento": "INSULINA DEGLUDEC",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "A10AE06",
+   "inicio_seguimiento": "09/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "INSULINA LISPRO",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "A10AD04",
+   "inicio_seguimiento": "02/03/2026",
+   "ultimo_seguimiento": "27/03/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "INTERFERÓN HUMANO RECOMBINANTE GAMMA-",
+   "forma": "1-B",
+   "atc": "L03AB03",
+   "inicio_seguimiento": "01/06/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Baja rentabilidad"
+  },
+  {
+   "medicamento": "IOVERSOL",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "V08AB07",
+   "inicio_seguimiento": "17/03/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Producto despachado a un distribuidor en"
+  },
+  {
+   "medicamento": "IOVERSOL",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "V08AB07",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Disminucion de la demanda"
+  },
+  {
+   "medicamento": "IRBESARTÁN + AMLODIPINO",
+   "forma": "TABLETA",
+   "atc": "C09DB04",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ISOPROTERENOL",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "C01CA31",
+   "inicio_seguimiento": "28/11/2025",
+   "ultimo_seguimiento": "18/12/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ISOTRETINOINA",
+   "forma": "CAPSULA BLANDA",
+   "atc": "D10BA01",
+   "inicio_seguimiento": "15/09/2025",
+   "ultimo_seguimiento": "30/09/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "L/R - ASPARAGINASA PEGILADA /",
+   "forma": "PEGASPARGASA",
+   "atc": "L01XX24",
+   "inicio_seguimiento": "20/05/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LACOSAMIDA",
+   "forma": "TABLETA",
+   "atc": "N03AX18",
+   "inicio_seguimiento": "16/10/2026",
+   "ultimo_seguimiento": "26/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LACOSAMIDA",
+   "forma": "SOLUCION ORAL",
+   "atc": "N03AX18",
+   "inicio_seguimiento": "16/04/2026",
+   "ultimo_seguimiento": "24/04/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LACOSAMIDA",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "N03AX18",
+   "inicio_seguimiento": "16/10/2026",
+   "ultimo_seguimiento": "23/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LAMIVUDINA + ABACAVIR",
+   "forma": "TABLETA",
+   "atc": "J05AR04",
+   "inicio_seguimiento": "12/06/2025",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LAMIVUDINA + ABACAVIR + DOLUTEGRAVIR",
+   "forma": "TABLETA",
+   "atc": "J05AR13",
+   "inicio_seguimiento": "20/05/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "LAMIVUDINA + DOLUTEGRAVIR",
+   "forma": "TABLETA",
+   "atc": "J05AR25",
+   "inicio_seguimiento": "12/06/2025",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Aumento en la demanda"
+  },
+  {
+   "medicamento": "LAMOTRIGINA",
+   "forma": "TABLETA y TABLETA DISPERSABLE",
+   "atc": "N03AX09",
+   "inicio_seguimiento": "02/06/2025",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LEFLUNOMIDA",
+   "forma": "CAPSULA BLANDA",
+   "atc": "L04AA13",
+   "inicio_seguimiento": "15/09/2025",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LETROZOL",
+   "forma": "TABLETA",
+   "atc": "L02BG04",
+   "inicio_seguimiento": "02/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LEUCOCITOS AUTÓLOGOS MARCADOS CON",
+   "forma": "TECNECIO (^99MTC)",
+   "atc": "V09GA01",
+   "inicio_seguimiento": "24/04/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LEVETIRACETAM",
+   "forma": "TABLETA LIBERACION PROLONGADA",
+   "atc": "N03AX14",
+   "inicio_seguimiento": "01/07/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LEVETIRACETAM",
+   "forma": "SOLUCIÓN INYECTABLE/INFUSIÓN",
+   "atc": "N03AX14",
+   "inicio_seguimiento": "25/03/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LEVETIRACETAM",
+   "forma": "SOLUCIÓN ORAL",
+   "atc": "N03AX14",
+   "inicio_seguimiento": "25/03/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LEVOCETIRIZINA DICLORHIDRATO",
+   "forma": "CÁPSULA BLANDA",
+   "atc": "R06AE09",
+   "inicio_seguimiento": "10/07/2026",
+   "ultimo_seguimiento": "14/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LEVOCETIRIZINA CLORHIDRATO",
+   "forma": "JARABE / SOLUCIÓN ORAL",
+   "atc": "R06AE09",
+   "inicio_seguimiento": "16/10/2026",
+   "ultimo_seguimiento": "23/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LEVOCETIRIZINA DICLORHIDRATO",
+   "forma": "TABLETA",
+   "atc": "R06AE09",
+   "inicio_seguimiento": "16/10/2026",
+   "ultimo_seguimiento": "23/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LEVOMEPROMAZINA",
+   "forma": "",
+   "atc": "N05AA02",
+   "inicio_seguimiento": "01/07/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LEVOSIMENDAN",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "C01CX08",
+   "inicio_seguimiento": "25/07/2023",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LEVOSULPIRIDA",
+   "forma": "TABLETA",
+   "atc": "N05AL07",
+   "inicio_seguimiento": "20/05/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LEVOSULPIRIDA + PANCREATINA + SIMETICONA",
+   "forma": "CÁPSULA DURA",
+   "atc": "A03FA01",
+   "inicio_seguimiento": "20/05/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LEVOTIROXINA SODICA",
+   "forma": "CÁPSULA DURA Y TABLETA",
+   "atc": "H03AA01",
+   "inicio_seguimiento": "02/03/2026",
+   "ultimo_seguimiento": "30/04/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LEVOTIROXINA SÓDICA",
+   "forma": "CÁPSULA DURA Y TABLETA",
+   "atc": "H03AA01",
+   "inicio_seguimiento": "02/03/2026",
+   "ultimo_seguimiento": "30/04/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LEVOTIROXINA",
+   "forma": "CÁPSULA DURA Y TABLETA",
+   "atc": "H03AA01",
+   "inicio_seguimiento": "02/03/2026",
+   "ultimo_seguimiento": "30/04/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LIDOCAÍNA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "N01BB02",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LINAGLIPTINA + METFORMINA",
+   "forma": "TABLETA",
+   "atc": "A10BD11",
+   "inicio_seguimiento": "02/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Aumento de la demanda"
+  },
+  {
+   "medicamento": "LINEZOLID",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "J01XX08",
+   "inicio_seguimiento": "01/05/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LISDEXANFETAMINA DIMESILATO",
+   "forma": "CÁPSULA DURA",
+   "atc": "N06BA12",
+   "inicio_seguimiento": "05/10/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LORAZEPAM",
+   "forma": "TABLETA",
+   "atc": "N05BA06",
+   "inicio_seguimiento": "12/10/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LOSARTAN",
+   "forma": "TABLETA",
+   "atc": "C09CA01",
+   "inicio_seguimiento": "23/03/2026",
+   "ultimo_seguimiento": "30/04/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "LOSARTAN + HIDROCLOROTIAZIDA",
+   "forma": "TABLETA",
+   "atc": "C09DA01",
+   "inicio_seguimiento": "01/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MACITENTAN",
+   "forma": "TABLETA",
+   "atc": "C02KX04",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MEBROFENINA DE TECNECIO (^99MTC)",
+   "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A",
+   "atc": "V09DA04",
+   "inicio_seguimiento": "24/04/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MEDRONATO DE TECNECIO (^99MTC) (MDP)",
+   "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A",
+   "atc": "V09BA02",
+   "inicio_seguimiento": "24/04/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MEDROXIPROGESTERONA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "G03AC06",
+   "inicio_seguimiento": "21/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MEGLUMINA ANTIMONIATO",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "P01CB01",
+   "inicio_seguimiento": "01/10/2025",
+   "ultimo_seguimiento": "31/10/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MELATONINA",
+   "forma": "TABLETA DE LIBERACION PROLONGADA",
+   "atc": "N05CH01",
+   "inicio_seguimiento": "09/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MESALAZINA",
+   "forma": "SUPOSITORIO",
+   "atc": "A07EC02",
+   "inicio_seguimiento": "01/07/2026",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MESALAZINA",
+   "forma": "USPENSION PARA ADMINISTRACION POR VIA",
+   "atc": "A07EC02",
+   "inicio_seguimiento": "01/07/2026",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MESALAZINA",
+   "forma": "GRÁNULOS DE LIBERACIÓN PROLONGADA",
+   "atc": "A07EC02",
+   "inicio_seguimiento": "19/06/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "METADONA",
+   "forma": "TABLETA",
+   "atc": "N02AA05",
+   "inicio_seguimiento": "16/09/2024",
+   "ultimo_seguimiento": "31/03/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "METADOXINA 300 mgSOLUCION INYECTABLE",
+   "forma": "",
+   "atc": "N07BB99",
+   "inicio_seguimiento": "09/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "METFORMINA +GLIMEPIRIDA",
+   "forma": "TABLETA DE LIBERACIÓN PROLONGADA",
+   "atc": "A10BD03",
+   "inicio_seguimiento": "01/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "METIARTIDA - MERCAPTOACETILTRIGLICINA DE",
+   "forma": "TECNECIO (^99MTC) (MAG3)",
+   "atc": "V09CA03",
+   "inicio_seguimiento": "24/04/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "METILDOPA",
+   "forma": "TABLETA",
+   "atc": "C02AB01",
+   "inicio_seguimiento": "28/11/2025",
+   "ultimo_seguimiento": "04/12/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "METILFENIDATO CLORHIDRATO",
+   "forma": "TABLETA DE LIBERACION PROLONGADA",
+   "atc": "N06BA04",
+   "inicio_seguimiento": "01/07/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "METILFENIDATO CLORHIDRATO",
+   "forma": "TABLETA",
+   "atc": "N06BA04",
+   "inicio_seguimiento": "01/07/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Inconvenientes logisticos"
+  },
+  {
+   "medicamento": "METFORMINA",
+   "forma": "TABLETA",
+   "atc": "A10BA02",
+   "inicio_seguimiento": "01/02/2026",
+   "ultimo_seguimiento": "01/03/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "METFORMINA",
+   "forma": "TABLETA DE LIBERACION PROLONGADA",
+   "atc": "A10BA02",
+   "inicio_seguimiento": "01/02/2026",
+   "ultimo_seguimiento": "01/03/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "METOCARBAMOL",
+   "forma": "TABLETA",
+   "atc": "M03BA03",
+   "inicio_seguimiento": "02/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "METOPROLOL SUCCINATO",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "C07AB02",
+   "inicio_seguimiento": "02/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "METOPROLOL TARTRATO",
+   "forma": "TABLETA",
+   "atc": "C07AB02",
+   "inicio_seguimiento": "02/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "METRONIDAZOL",
+   "forma": "SUSPENSIÓN ORAL",
+   "atc": "P01AB01",
+   "inicio_seguimiento": "02/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "METOTREXATO / METOTREXATE",
+   "forma": "TABLETA",
+   "atc": "L01BA01",
+   "inicio_seguimiento": "03/03/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferentes"
+  },
+  {
+   "medicamento": "METOTREXATO / METOTREXATE",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "L01BA01",
+   "inicio_seguimiento": "03/03/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MICOFENOLATO DE MOFETILO",
+   "forma": "EQUIVALENTE A ACIDO MICOFENÓLICO",
+   "atc": "L04AA06",
+   "inicio_seguimiento": "20/01/2026",
+   "ultimo_seguimiento": "20/01/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MICOFENOLATO DE MOFETILO EQUIVALENTE A",
+   "forma": "ACIDO MICOFENÓLICO",
+   "atc": "L04AA06",
+   "inicio_seguimiento": "20/01/2026",
+   "ultimo_seguimiento": "30/01/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MIDAZOLAM",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "N05CD08",
+   "inicio_seguimiento": "09/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MIDODRINA",
+   "forma": "TABLETA",
+   "atc": "C01CA17",
+   "inicio_seguimiento": "19/06/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MIFEPRISTONA",
+   "forma": "TABLETA",
+   "atc": "G03XB01",
+   "inicio_seguimiento": "21/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MIRTAZAPINA",
+   "forma": "TABLETA",
+   "atc": "N06AX11",
+   "inicio_seguimiento": "05/04/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MIRTAZAPINA",
+   "forma": "TABLETA ORODISPERSABLE",
+   "atc": "N06AX11",
+   "inicio_seguimiento": "01/10/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MISOPROSTOL",
+   "forma": "TABLETA VAGINAL",
+   "atc": "G02AD06",
+   "inicio_seguimiento": "09/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MITOMICINA C",
+   "forma": "LVO LIOFILIZADO PARA RECONSTITUIR A",
+   "atc": "L01DC03",
+   "inicio_seguimiento": "01/03/2026",
+   "ultimo_seguimiento": "31/03/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MONTELUKAST",
+   "forma": "CÁPSULA BLANDA",
+   "atc": "R03DC03",
+   "inicio_seguimiento": "17/03/2026",
+   "ultimo_seguimiento": "31/03/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MONTELUKAST",
+   "forma": "TABLETA",
+   "atc": "R03DC03",
+   "inicio_seguimiento": "20/02/2026",
+   "ultimo_seguimiento": "26/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MOSAPRIDA CITRATO DIHIDRATO",
+   "forma": "EQUIVALENTE A MOSAPRIDA",
+   "atc": "A03FA99",
+   "inicio_seguimiento": "02/07/2026",
+   "ultimo_seguimiento": "29/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MOXIFLOXACINA CLORHIDRATO SOLUCIÓN",
+   "forma": "OFTÁLMICA",
+   "atc": "S01AE07",
+   "inicio_seguimiento": "09/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MOXIFLOXACINA + DEXAMETASONA",
+   "forma": "SOLUCIÓN OFTÁLMICA",
+   "atc": "S01CA01",
+   "inicio_seguimiento": "19/06/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "N-ACETILCISTEINA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "V03AB23",
+   "inicio_seguimiento": "11/06/2025",
+   "ultimo_seguimiento": "28/07/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de oferentes"
+  },
+  {
+   "medicamento": "NAFAZOLINA CLORHIDRATO",
+   "forma": "SOLUCION OFTALMICA",
+   "atc": "S01GA01",
+   "inicio_seguimiento": "02/01/2026",
+   "ultimo_seguimiento": "30/01/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "NANOCOLOIDE DE ALBÚMINA HUMANA DE",
+   "forma": "TECNECIO (^99MTC)",
+   "atc": "V09DB01",
+   "inicio_seguimiento": "24/04/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "NAPROXENO",
+   "forma": "TABLETA",
+   "atc": "M01AE02",
+   "inicio_seguimiento": "01/06/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "NEOMICINA SULFATO EQUIVALENTE A",
+   "forma": "NEOMICINA BASE 3.50000 mg + POLIMIXINA B",
+   "atc": "S01CA01",
+   "inicio_seguimiento": "02/01/2026",
+   "ultimo_seguimiento": "30/01/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "NEOMICINA 0.35000 g + DEXAMETASONA BASE",
+   "forma": "0.10000 g + POLIMIXINA B SULFATO 600000.00000",
+   "atc": "S01CA01",
+   "inicio_seguimiento": "02/01/2026",
+   "ultimo_seguimiento": "30/01/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "NEBIVOLOL",
+   "forma": "TABLETA",
+   "atc": "C07AB12",
+   "inicio_seguimiento": "14/09/2026",
+   "ultimo_seguimiento": "28/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "NIFEDIPINO",
+   "forma": "CÁPSULA DE LIBERACIÓN PROLONGADA",
+   "atc": "C08CA05",
+   "inicio_seguimiento": "17/03/2026",
+   "ultimo_seguimiento": "25/03/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "NIFEDIPINA",
+   "forma": "TABLETA DE LIBERACIÓN PROLONGADA",
+   "atc": "C08CA05",
+   "inicio_seguimiento": "19/12/2025",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "NILOTINIB",
+   "forma": "CAPSULAS DURA",
+   "atc": "L01XE08",
+   "inicio_seguimiento": "02/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "NIMODIPINO",
+   "forma": "TABLETA",
+   "atc": "C08CA06",
+   "inicio_seguimiento": "23/12/2024",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "NITROGLICERINA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "C01DA02",
+   "inicio_seguimiento": "23/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "NITROPRUSIATO DE SODIO",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "C02DD01",
+   "inicio_seguimiento": "21/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "MULTIVITAMINAS PARENTERALES",
+   "forma": "",
+   "atc": "B05BA10",
+   "inicio_seguimiento": "10/11/2025",
+   "ultimo_seguimiento": "14/11/2025",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "NUTRICIONES PARENTERALES",
+   "forma": "(COMBINACIONES)",
+   "atc": "B05BA10",
+   "inicio_seguimiento": "10/11/2025",
+   "ultimo_seguimiento": "22/11/2025",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "OLANZAPINA",
+   "forma": "TABLETA",
+   "atc": "N05AH03",
+   "inicio_seguimiento": "02/07/2026",
+   "ultimo_seguimiento": "29/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "OLMERSARTAN",
+   "forma": "TABLETA",
+   "atc": "C09CA08",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "OLMESARTAN MEDOXOMILO + AMLODIPINO",
+   "forma": "TABLETA",
+   "atc": "C09DB02",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "20/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "OLOPATADINA",
+   "forma": "SOLUCIÓN OFTÁLMICA",
+   "atc": "S01GX09",
+   "inicio_seguimiento": "20/10/2025",
+   "ultimo_seguimiento": "30/01/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "OMEGA-3-TRIGLICERIDOS",
+   "forma": "TABLETA",
+   "atc": "C10AX06",
+   "inicio_seguimiento": "02/06/2025",
+   "ultimo_seguimiento": "30/06/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ONDANSETRON",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "A04AA01",
+   "inicio_seguimiento": "31/03/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ONDANSETRÓN",
+   "forma": "TABLETA ORODISPERSABLE",
+   "atc": "A04AA01",
+   "inicio_seguimiento": "28/06/2024",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Traslado de planta fabricante"
+  },
+  {
+   "medicamento": "OXCARBAZEPINA",
+   "forma": "TABLETA",
+   "atc": "N03AF02",
+   "inicio_seguimiento": "01/03/2025",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "OXIBUTININA CLORURO",
+   "forma": "TABLETA",
+   "atc": "G04BD04",
+   "inicio_seguimiento": "02/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "OXICODONA",
+   "forma": "TABLETA DE LIBERACIÓN PROLONGADA",
+   "atc": "N02AA05",
+   "inicio_seguimiento": "01/07/2026",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ÓXIDO NITRICO",
+   "forma": "GAS",
+   "atc": "R07AX01",
+   "inicio_seguimiento": "23/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "OXIDRONATO DE TECNECIO (^99MTC) (HMDP)",
+   "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A",
+   "atc": "V09BA01",
+   "inicio_seguimiento": "24/04/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "OXIGENO",
+   "forma": "GAS",
+   "atc": "V03AN01",
+   "inicio_seguimiento": "01/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "OXITOCINA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "H01BB02",
+   "inicio_seguimiento": "01/04/2026",
+   "ultimo_seguimiento": "30/04/2026",
+   "estado": "En monitorización",
+   "causa": ""
+  },
+  {
+   "medicamento": "PACLITAXEL",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "L01CD01",
+   "inicio_seguimiento": "01/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "PAMOATO DE PIRANTEL",
+   "forma": "SUSPENSIÓN ORAL",
+   "atc": "P02CC01",
+   "inicio_seguimiento": "02/03/2026",
+   "ultimo_seguimiento": "30/04/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "PARACETAMOL / ACETAMINOFEN",
+   "forma": "SOLUCIÓN ORAL",
+   "atc": "N02BE01",
+   "inicio_seguimiento": "04/05/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "PARACETAMOL (ACETAMINOFEN)",
+   "forma": "SOLUCIÓN INYECTABLE PARA INFUSION",
+   "atc": "N02BE01",
+   "inicio_seguimiento": "07/03/2022",
+   "ultimo_seguimiento": "30/04/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "PARACETAMOL / ACETAMINOFÉN",
+   "forma": "TABLETA",
+   "atc": "N02BE01",
+   "inicio_seguimiento": "28/02/2025",
+   "ultimo_seguimiento": "28/02/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "PEMETREXED",
+   "forma": "OLVO LIOFILIZADO PARA RECONSTITUIR A",
+   "atc": "L01BA04",
+   "inicio_seguimiento": "02/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Aumento de la demanda"
+  },
+  {
+   "medicamento": "PENICILINA G BENZATINICA",
+   "forma": "POLVO ESTERIL PARA RECONSTITUIR A",
+   "atc": "J01CE08",
+   "inicio_seguimiento": "09/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "PENTETATO DE TECNECIO (^99MTC) (DTPA)",
+   "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A",
+   "atc": "V09CA01",
+   "inicio_seguimiento": "01/07/2026",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "PIPERACILINA + TAZOBACTAM",
+   "forma": "POLVO ESTERIL PARA RECONSTITUIR A",
+   "atc": "J01CR05",
+   "inicio_seguimiento": "24/10/2025",
+   "ultimo_seguimiento": "31/10/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "PILOCARPINA CLORHIDRATO 20.00000 mg",
+   "forma": "SOLUCION OFTALMICA",
+   "atc": "N07AX01",
+   "inicio_seguimiento": "12/10/2026",
+   "ultimo_seguimiento": "31/10/2025",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "PILOCARPINA CLORHIDRATO 5.00000 mg",
+   "forma": "TABLETA CUBIERTA CON PELICULA",
+   "atc": "N07AX01",
+   "inicio_seguimiento": "12/10/2026",
+   "ultimo_seguimiento": "31/10/2025",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "PIPOTIAZINA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "N05AC04",
+   "inicio_seguimiento": "26/05/2025",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "PIRITINOL",
+   "forma": "TABLETA",
+   "atc": "N06BX02",
+   "inicio_seguimiento": "16/04/2026",
+   "ultimo_seguimiento": "24/04/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "PLERIXAFOR",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "L03AX16",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "POLIDOCANOL",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "C05BB02",
+   "inicio_seguimiento": "04/05/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "POLIESTIRENO SULFONATO CÁLCICO",
+   "forma": "POLVO PARA RECONSTITUIR A SUSPENSION",
+   "atc": "V03AE01",
+   "inicio_seguimiento": "19/06/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "POLIETILENGLICOL + PROPILENGLICOL",
+   "forma": "SOLUCION OFTALMICA",
+   "atc": "S01XA20",
+   "inicio_seguimiento": "14/11/2025",
+   "ultimo_seguimiento": "28/11/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "PREDNISOLONA",
+   "forma": "SUSPENSIÓN OFTÁLMICA",
+   "atc": "S01BA04",
+   "inicio_seguimiento": "31/07/2024",
+   "ultimo_seguimiento": "31/07/2024",
+   "estado": "En monitorización",
+   "causa": "Aumento de la demanda"
+  },
+  {
+   "medicamento": "PREDNISOLONA",
+   "forma": "SUSPENSION OFTALMICA",
+   "atc": "S01BA04",
+   "inicio_seguimiento": "09/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "PREGABALINA",
+   "forma": "SOLUCIÓN ORAL",
+   "atc": "N03AX16",
+   "inicio_seguimiento": "03/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Dsiminución de la oferta"
+  },
+  {
+   "medicamento": "PREGABALINA",
+   "forma": "PSULA DURA Y TABLETA DE LIBERACIÓN",
+   "atc": "N03AX16",
+   "inicio_seguimiento": "02/03/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "PROGESTERONA",
+   "forma": "CÁPSULA BLANDA",
+   "atc": "G03DA04",
+   "inicio_seguimiento": "21/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "PROPOFOL",
+   "forma": "EMULSIÓN INYECTABLE",
+   "atc": "N01AX10",
+   "inicio_seguimiento": "03/04/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin la totalidad de respuesta por parte de"
+  },
+  {
+   "medicamento": "PROPRANOLOL",
+   "forma": "TABLETA",
+   "atc": "C07AA05",
+   "inicio_seguimiento": "28/02/2025",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "PROTAMINA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "V03AB14",
+   "inicio_seguimiento": "14/09/2026",
+   "ultimo_seguimiento": "22/09/2026",
+   "estado": "En monitorización",
+   "causa": "Pocos oferentes"
+  },
+  {
+   "medicamento": "QUETIAPINA",
+   "forma": "TABLETA",
+   "atc": "N05AH04",
+   "inicio_seguimiento": "17/03/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "RAMIPRIL",
+   "forma": "CAPSULA DURA",
+   "atc": "C09AA05",
+   "inicio_seguimiento": "01/09/2025",
+   "ultimo_seguimiento": "30/09/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "REMIFENTANILO",
+   "forma": "POLVO PARA RECONSTITUIR A SOLUCIÓN",
+   "atc": "N01AH06",
+   "inicio_seguimiento": "01/07/2026",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "RILUZOL",
+   "forma": "TABLETA",
+   "atc": "N07XX02",
+   "inicio_seguimiento": "01/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "RIOCIGUAT",
+   "forma": "TABLETA",
+   "atc": "C02KX05",
+   "inicio_seguimiento": "21/08/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "RISPERIDONA",
+   "forma": "TABLETA",
+   "atc": "N05AX08",
+   "inicio_seguimiento": "03/04/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "RISPERIDONA",
+   "forma": "SOLUCION ORAL",
+   "atc": "N05AX08",
+   "inicio_seguimiento": "03/04/2026",
+   "ultimo_seguimiento": "30/04/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de oferentes"
+  },
+  {
+   "medicamento": "RITONAVIR",
+   "forma": "TABLETA",
+   "atc": "J05AE03",
+   "inicio_seguimiento": "30/09/2024",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "RIVAROXABAN",
+   "forma": "TABLETA",
+   "atc": "B01AF01",
+   "inicio_seguimiento": "25/09/2025",
+   "ultimo_seguimiento": "30/09/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "ROCURONIO BROMURO",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "M03AC09",
+   "inicio_seguimiento": "03/04/2026",
+   "ultimo_seguimiento": "31/08/2026",
+   "estado": "En monitorización",
+   "causa": "Registro recien otorgado"
+  },
+  {
+   "medicamento": "ROTIGOTINA",
+   "forma": "PARCHE TRANSDERMICO",
+   "atc": "N04BC09",
+   "inicio_seguimiento": "13/05/2025",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Modificaciones en el proceso productivo"
+  },
+  {
+   "medicamento": "ROSUVASTATINA + FENOFIBRATO",
+   "forma": "CÁPSULA DURA",
+   "atc": "C10BA06",
+   "inicio_seguimiento": "05/01/2025",
+   "ultimo_seguimiento": "13/01/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "SACARATO DE HIERRO III",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "B03AC02",
+   "inicio_seguimiento": "14/09/2026",
+   "ultimo_seguimiento": "25/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "SALBUTAMOL",
+   "forma": "POLVO PARA INHALACIÓN",
+   "atc": "R03CC02",
+   "inicio_seguimiento": "23/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Pocos oferentes"
+  },
+  {
+   "medicamento": "SALBUTAMOL",
+   "forma": "JARABE",
+   "atc": "R03CC02",
+   "inicio_seguimiento": "23/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Pocos oferentes"
+  },
+  {
+   "medicamento": "SALES DE REHIDRATACIÓN (CLORURO DE",
+   "forma": "SODIO + CLORURO DE POTASIO + CITRATO",
+   "atc": "A07CA99",
+   "inicio_seguimiento": "02/03/2026",
+   "ultimo_seguimiento": "26/03/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "SERTRALINA",
+   "forma": "TABLETA",
+   "atc": "N06AB06",
+   "inicio_seguimiento": "20/01/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "SESTAMIBI DE TECNECIO (^99MTC)",
+   "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A",
+   "atc": "V09GA01",
+   "inicio_seguimiento": "24/04/2026",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "SILIMARINA",
+   "forma": "TABLETA",
+   "atc": "A05BA03",
+   "inicio_seguimiento": "24/09/2025",
+   "ultimo_seguimiento": "01/10/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "SIROLIMUS",
+   "forma": "TABLETA",
+   "atc": "L04AA10",
+   "inicio_seguimiento": "16/10/2026",
+   "ultimo_seguimiento": "29/10/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "SITAGLIPTINA + METFORMINA",
+   "forma": "TABLETA",
+   "atc": "A10BD07",
+   "inicio_seguimiento": "23/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "SOMATROPINA",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "H01AC01",
+   "inicio_seguimiento": "03/03/2026",
+   "ultimo_seguimiento": "27/03/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "SUERO ANTIOFÍDICO POLIVALENTE",
+   "forma": "(INMUNOGLOBULINAS ESPECIFICAS",
+   "atc": "J06AA03",
+   "inicio_seguimiento": "01/04/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución oferta"
+  },
+  {
+   "medicamento": "SULFATO DE BARIO",
+   "forma": "POLVO PARA RECONSTRUIR A SUSPENSIÓN",
+   "atc": "V08BA01",
+   "inicio_seguimiento": "01/03/2026",
+   "ultimo_seguimiento": "31/03/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "SULFATO DE MAGNESIO",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "B05XA01",
+   "inicio_seguimiento": "01/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "SULFATO DE ZINC",
+   "forma": "SOLUCIÓN ORAL",
+   "atc": "A12CB01",
+   "inicio_seguimiento": "01/04/2026",
+   "ultimo_seguimiento": "30/04/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "SULFATO FERROSO",
+   "forma": "SOLUCIÓN ORAL",
+   "atc": "B03AA07",
+   "inicio_seguimiento": "14/09/2026",
+   "ultimo_seguimiento": "24/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "SULTAMICILINA",
+   "forma": "TABLETA",
+   "atc": "J01CR04",
+   "inicio_seguimiento": "20/03/2025",
+   "ultimo_seguimiento": "31/03/2025",
+   "estado": "En monitorización",
+   "causa": "Elevados costos de maquila"
+  },
+  {
+   "medicamento": "SULTAMICILINA",
+   "forma": "POLVO PARA RECONSTITUIR A SUSPENSION",
+   "atc": "J01CR04",
+   "inicio_seguimiento": "19/03/2025",
+   "ultimo_seguimiento": "31/03/2025",
+   "estado": "En monitorización",
+   "causa": "Problemas en la cadena de"
+  },
+  {
+   "medicamento": "SUMATRIPTÁN + NAPROXENO",
+   "forma": "TABLETA",
+   "atc": "N02CC01",
+   "inicio_seguimiento": "20/02/2026",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "SUCCINILCOLINA CLORURO",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "M03AB01",
+   "inicio_seguimiento": "21/08/2026",
+   "ultimo_seguimiento": "22/08/2026",
+   "estado": "En monitorización",
+   "causa": "Pocos oferentes"
+  },
+  {
+   "medicamento": "TACROLIMUS",
+   "forma": "CAPSULA DURA",
+   "atc": "L04AD02",
+   "inicio_seguimiento": "04/12/2025",
+   "ultimo_seguimiento": "16/12/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "TACROLIMUS",
+   "forma": "CAPSULA DE LIBERACION PROLONGADA",
+   "atc": "L04AD02",
+   "inicio_seguimiento": "04/12/2025",
+   "ultimo_seguimiento": "16/12/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "TACROLIMUS",
+   "forma": "UNGUENTO TOPICO",
+   "atc": "D11AH01",
+   "inicio_seguimiento": "20/06/2025",
+   "ultimo_seguimiento": "30/10/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "TADALAFILO",
+   "forma": "TABLETA",
+   "atc": "G04BE08",
+   "inicio_seguimiento": "16/04/2026",
+   "ultimo_seguimiento": "23/04/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "TALIDOMIDA",
+   "forma": "TABLETA",
+   "atc": "L04AX02",
+   "inicio_seguimiento": "28/02/2025",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "TEMOZOLOMIDA",
+   "forma": "CÁPSULA DURA",
+   "atc": "L01AX03",
+   "inicio_seguimiento": "10/07/2026",
+   "ultimo_seguimiento": "22/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "TERLIPRESINA",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "H01BA04",
+   "inicio_seguimiento": "09/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "TERIFLUNOMIDA",
+   "forma": "TABLETA",
+   "atc": "L04AA31",
+   "inicio_seguimiento": "10/11/2025",
+   "ultimo_seguimiento": "13/11/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "TERIPARATIDA",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "H05AA02",
+   "inicio_seguimiento": "09/03/2026",
+   "ultimo_seguimiento": "31/03/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "TESTOSTERONA",
+   "forma": "GEL TOPICO",
+   "atc": "G03BA03",
+   "inicio_seguimiento": "14/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "TIMOLOL + TAVOPROST",
+   "forma": "SOLUCIÓN OFTÁLMICA",
+   "atc": "S01ED51",
+   "inicio_seguimiento": "16/02/2026",
+   "ultimo_seguimiento": "27/02/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "TIMOLOL + BIMATOPROST + BIMONIDRINA",
+   "forma": "TARTRATO",
+   "atc": "S01ED51",
+   "inicio_seguimiento": "09/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "TOBRAMICINA",
+   "forma": "SOLUCION OFTALMICA",
+   "atc": "S01AA12",
+   "inicio_seguimiento": "14/03/2025",
+   "ultimo_seguimiento": "30/01/2026",
+   "estado": "En monitorización",
+   "causa": "Dismunicón de la oferta"
+  },
+  {
+   "medicamento": "TOPIRAMATO",
+   "forma": "CAPSULA",
+   "atc": "N03AX11",
+   "inicio_seguimiento": "14/09/2026",
+   "ultimo_seguimiento": "24/09/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "TRAMADOL",
+   "forma": "TABLETA",
+   "atc": "N02AX02",
+   "inicio_seguimiento": "04/05/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "TRAZODONA",
+   "forma": "TABLETA",
+   "atc": "N06AX05",
+   "inicio_seguimiento": "12/10/2026",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "TRIAMCINOLONA",
+   "forma": "SUSPENSION INYECTABLE",
+   "atc": "H02AB08",
+   "inicio_seguimiento": "01/04/2025",
+   "ultimo_seguimiento": "30/09/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "TRIMEBUTINA",
+   "forma": "LVO PARA RECONSTITUIR A SUSPENSION",
+   "atc": "A03AA05",
+   "inicio_seguimiento": "01/10/2025",
+   "ultimo_seguimiento": "31/10/2025",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "TRIMEBUTINA BASE 4.32%",
+   "forma": "POLVO PARA RECONSTITUIR A SUSPENSION",
+   "atc": "A03AA05",
+   "inicio_seguimiento": "01/10/2025",
+   "ultimo_seguimiento": "31/10/2025",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "VACUNA STREPTOCOCCUS PNEUMONIAE TIPO",
+   "forma": "12F / NEUMOCOCO ANTÍGENOS POLISACÁRIDOS",
+   "atc": "J07AP01",
+   "inicio_seguimiento": "11/07/2023",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "VALGANCICLOVIR",
+   "forma": "POLVO PARA RECONSTITUIR A SOLUCION ORAL",
+   "atc": "J05AB14",
+   "inicio_seguimiento": "26/01/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "VALSARTAN",
+   "forma": "CAPSULA DURA",
+   "atc": "C09CA03",
+   "inicio_seguimiento": "04/05/2026",
+   "ultimo_seguimiento": "29/05/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "VALSARTAN + AMLODIPINO",
+   "forma": "TABLETA",
+   "atc": "C09DB01",
+   "inicio_seguimiento": "15/04/2026",
+   "ultimo_seguimiento": "30/04/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "VALSARTÁN + HIDROCLOROTIAZIDA",
+   "forma": "TABLETA",
+   "atc": "C09DA03",
+   "inicio_seguimiento": "23/04/2023",
+   "ultimo_seguimiento": "31/03/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "VALSARTAN + HIDROCLOROTIAZIDA +",
+   "forma": "AMLODIPINO",
+   "atc": "C09DX01",
+   "inicio_seguimiento": "02/06/2025",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "VALSARTÁN + SACUBITRILO",
+   "forma": "TABLETA",
+   "atc": "C09DX02",
+   "inicio_seguimiento": "08/03/2023",
+   "ultimo_seguimiento": "31/07/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "VANCOMICINA",
+   "forma": "CÁPSULA DURA",
+   "atc": "J01XA01",
+   "inicio_seguimiento": "26/05/2025",
+   "ultimo_seguimiento": "30/05/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "VASOPRESINA",
+   "forma": "SOLUCION INYECTABLE",
+   "atc": "H01BA01",
+   "inicio_seguimiento": "02/07/2026",
+   "ultimo_seguimiento": "29/07/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "VECURONIO BROMURO",
+   "forma": "POLVO LIOFILIZADO PARA RECONSTITUIR A",
+   "atc": "M03AC03",
+   "inicio_seguimiento": "23/11/2026",
+   "ultimo_seguimiento": "30/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "VIGABATRINA",
+   "forma": "TABLETA",
+   "atc": "N03AG04",
+   "inicio_seguimiento": "03/11/2025",
+   "ultimo_seguimiento": "31/01/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "VINCRISTINA",
+   "forma": "LVO LIOFILIZADO PARA RECONSTITUIR A",
+   "atc": "L01CA02",
+   "inicio_seguimiento": "14/09/2026",
+   "ultimo_seguimiento": "23/09/2026",
+   "estado": "En monitorización",
+   "causa": "Pocos oferentes"
+  },
+  {
+   "medicamento": "VINCRISTINA",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "L01CA02",
+   "inicio_seguimiento": "14/09/2026",
+   "ultimo_seguimiento": "30/09/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "VITAMINA C (ACIDO ASCORBICO)",
+   "forma": "TABLETA MASTICABLE",
+   "atc": "A11GA01",
+   "inicio_seguimiento": "10/11/2025",
+   "ultimo_seguimiento": "12/11/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "VILDAGLIPTINA",
+   "forma": "TABLETA",
+   "atc": "A10BH02",
+   "inicio_seguimiento": "03/11/2025",
+   "ultimo_seguimiento": "28/11/2025",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "VILDAGLIPTINA+METFORMINA CLORHIDRATO",
+   "forma": "TABLETA",
+   "atc": "A10BD08",
+   "inicio_seguimiento": "15/12/2025",
+   "ultimo_seguimiento": "31/03/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "WARFARINA",
+   "forma": "TABLETA",
+   "atc": "B01AA03",
+   "inicio_seguimiento": "23/11/2026",
+   "ultimo_seguimiento": "27/11/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "YODURO DE SODIO (131I)",
+   "forma": "CAPSULA DURA",
+   "atc": "V10XA01",
+   "inicio_seguimiento": "19/06/2025",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "YODURO DE SODIO (131I)",
+   "forma": "SOLUCIÓN INYECTABLE",
+   "atc": "V10XA01",
+   "inicio_seguimiento": "19/06/2025",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Sin respuesta de todos los titulares"
+  },
+  {
+   "medicamento": "YODURO DE SODIO (131I)",
+   "forma": "SOLUCIÓN ORAL",
+   "atc": "V10XA01",
+   "inicio_seguimiento": "19/06/2025",
+   "ultimo_seguimiento": "30/06/2026",
+   "estado": "En monitorización",
+   "causa": "Disminución de la oferta"
+  },
+  {
+   "medicamento": "ZOFENOPRIL CALCICO",
+   "forma": "TABLETA",
+   "atc": "C09AA15",
+   "inicio_seguimiento": "03/11/2025",
+   "ultimo_seguimiento": "28/11/2025",
+   "estado": "En monitorización",
+   "causa": "Disminución de los oferentes"
+  },
+  {
+   "medicamento": "",
+   "forma": "SOLUCIÓN I",
+   "atc": "J01XX01",
+   "inicio_seguimiento": "30/08/2024",
+   "ultimo_seguimiento": "30/10/2026",
+   "estado": "En monitorización",
+   "causa": ""
+  }
+ ]
+}
