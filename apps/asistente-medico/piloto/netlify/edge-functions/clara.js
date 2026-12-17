@@ -8,14 +8,16 @@ export default async (req) => {
   if (code && req.headers.get("x-clara-code") !== code) {
     return Response.json({ error: "codigo_invalido" }, { status: 401 });
   }
+  // Con la IA de Netlify (AI Gateway) Netlify pone la clave y la dirección solas; si hay clave propia, se usa esa.
   const apiKey = Netlify.env.get("ANTHROPIC_API_KEY");
+  const baseURL = Netlify.env.get("ANTHROPIC_BASE_URL");
   if (!apiKey) return Response.json({ error: "falta_api_key" }, { status: 500 });
 
   const { system, messages, tools = [], web = false, container } = await req.json();
   const T = tools.map((t) => ({ name: t.name, description: t.description, input_schema: t.input_schema || { type: "object" } }));
   if (web) T.push({ type: "web_search_20260318", name: "web_search", max_uses: 3 });
 
-  const client = new Anthropic({ apiKey });
+  const client = new Anthropic({ apiKey, ...(baseURL ? { baseURL } : {}) });
   const params = {
     model: "claude-opus-5-5",
     max_tokens: 8000,
@@ -31,18 +33,27 @@ export default async (req) => {
     async start(ctrl) {
       const send = (o) => ctrl.enqueue(enc.encode(JSON.stringify(o) + "\n"));
       try {
-        let stream;
-        try {
-          // Respaldo automático si el modelo declina una solicitud (refusal)
-          stream = client.beta.messages.stream({ ...params, betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" });
-          stream.on("text", (d) => send({ t: "text", d }));
-          send({ t: "final", m: await stream.finalMessage() });
-        } catch (e) {
-          if (e?.status !== 400) throw e;
-          stream = client.messages.stream(params);
-          stream.on("text", (d) => send({ t: "text", d }));
-          send({ t: "final", m: await stream.finalMessage() });
+        const sinWeb = { ...params, tools: (params.tools || []).filter((t) => !t.type) };
+        if (!sinWeb.tools.length) delete sinWeb.tools;
+        const intentos = [
+          () => client.beta.messages.stream({ ...params, betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" }),
+          () => client.messages.stream(params),
+          () => client.messages.stream(sinWeb),
+        ];
+        let ultimo;
+        for (const crear of intentos) {
+          try {
+            const stream = crear();
+            stream.on("text", (d) => send({ t: "text", d }));
+            send({ t: "final", m: await stream.finalMessage() });
+            ultimo = null;
+            break;
+          } catch (e) {
+            ultimo = e;
+            if (e?.status !== 400 && e?.status !== 404 && e?.status !== 422) break;
+          }
         }
+        if (ultimo) throw ultimo;
       } catch (e) {
         send({ t: "error", status: e?.status || 500, msg: String(e?.message || e) });
       }
