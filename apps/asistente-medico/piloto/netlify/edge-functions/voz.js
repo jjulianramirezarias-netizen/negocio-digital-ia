@@ -7,24 +7,38 @@ export default async (req) => {
   if (req.method !== "POST") return new Response("Solo POST", { status: 405 });
   const code = env("CLARA_CODE");
   if (code && req.headers.get("x-clara-code") !== code) return Response.json({ error: "codigo_invalido" }, { status: 401 });
-  const { op, text, audio, mime = "audio/mp4" } = await req.json();
+  const body = await req.json();
+  const { op, text, audio, mime = "audio/mp4" } = body;
   const oBase = (env("OPENAI_BASE_URL") || "https://api.openai.com/v1").replace(/\/$/, "");
   const oKey = env("OPENAI_API_KEY");
 
   if (op === "tts") {
-    if (!oKey) return Response.json({ error: "sin_openai" }, { status: 501 });
-    const r = await fetch(`${oBase}/audio/speech`, {
+    // Voz natural: ElevenLabs (clave ELEVENLABS_API_KEY y voz ELEVENLABS_VOICE_ID en Netlify)
+    const xk = env("ELEVENLABS_API_KEY");
+    if (!xk) return Response.json({ error: "sin_voz_natural" }, { status: 501 });
+    const vid = env("ELEVENLABS_VOICE_ID") || "EXAVITQu4vr4xnSDxMaL";
+    const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${vid}/stream?output_format=mp3_44100_64`, {
       method: "POST",
-      headers: { authorization: `Bearer ${oKey}`, "content-type": "application/json" },
-      body: JSON.stringify({
-        model: "gpt-4o-mini-tts", voice: "nova", input: String(text || "").slice(0, 1500), response_format: "mp3",
-        instructions: "Voz de mujer cálida y tranquila, español latinoamericano neutro, sin acento de España, ritmo pausado y claro para adultos mayores.",
-      }),
+      headers: { "xi-api-key": xk, "content-type": "application/json", accept: "audio/mpeg" },
+      body: JSON.stringify({ text: String(text || "").slice(0, 1200), model_id: "eleven_flash_v2_5", language_code: "es", voice_settings: { stability: 0.5, similarity_boost: 0.8, style: 0.2, use_speaker_boost: true, speed: 1.0 } }),
     });
     if (!r.ok) return Response.json({ error: "tts_" + r.status, detalle: (await r.text()).slice(0, 300) }, { status: 502 });
     return new Response(r.body, { headers: { "content-type": "audio/mpeg", "cache-control": "no-store" } });
   }
-
+  if (op === "voces") {
+    // Ayuda de configuración: voces de mujer en español latino de la biblioteca de ElevenLabs
+    const xk = env("ELEVENLABS_API_KEY");
+    if (!xk) return Response.json({ error: "sin_voz_natural" }, { status: 501 });
+    const r = await fetch("https://api.elevenlabs.io/v1/shared-voices?page_size=30&gender=female&language=es&sort=usage_character_count_1y", { headers: { "xi-api-key": xk } });
+    const j = await r.json();
+    return Response.json((j.voices || []).map((v) => ({ id: v.voice_id, owner: v.public_owner_id, name: v.name, accent: v.accent, age: v.age, use: v.use_case, desc: (v.description || "").slice(0, 90) })));
+  }
+  if (op === "agregar") {
+    const xk = env("ELEVENLABS_API_KEY");
+    const { owner, id, name } = body;
+    const r = await fetch(`https://api.elevenlabs.io/v1/voices/add/${owner}/${id}`, { method: "POST", headers: { "xi-api-key": xk, "content-type": "application/json" }, body: JSON.stringify({ new_name: name || "Clara" }) });
+    return Response.json({ status: r.status, body: (await r.text()).slice(0, 300) });
+  }
   if (op === "stt") {
     const bytes = b64ToBytes(audio || "");
     const ext = mime.includes("webm") ? "webm" : mime.includes("ogg") ? "ogg" : mime.includes("mpeg") ? "mp3" : "m4a";

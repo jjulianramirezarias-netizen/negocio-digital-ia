@@ -96,9 +96,22 @@ function makeRecorderDictation(){
 const IOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const DICT=(!IOS&&makeDictation())||makeRecorderDictation();
 window.__claraMic=DICT;
+/* voz natural (ElevenLabs vía /api/voz): cola de frases que se piden en paralelo y suenan en orden */
+const SIL='data:audio/mpeg;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjYwLjE2LjEwMAAAAAAAAAAAAAAA//NwwAAAAAAAAAAAAEluZm8AAAAPAAAACAAAA/oAR0dHR0dHR0dHR0dHYmJiYmJiYmJiYmJifHx8fHx8fHx8fHx8fJaWlpaWlpaWlpaWlrGxsbGxsbGxsbGxsbHLy8vLy8vLy8vLy8vl5eXl5eXl5eXl5eXl////////////////AAAAAExhdmM2MC4zMQAAAAAAAAAAAAAAACQC1AAAAAAAAAP6yysejgAAAAAAAAAAAAAAAAD/80DEAAAAA0gAAAAATEFNRTMuMTAwVVVVVVVVVVVVVUxBTUUzLjEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/zQsRbAAADSAAAAABVVVVVVVVVVVVVVVVVVVVVVVVVVUxBTUUzLjEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/zQMSkAAADSAAAAABVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMuMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NCxKMAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMuMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NAxKQAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy4xMDBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVX/80LEowAAA0gAAAAAVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy4xMDBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVX/80DEpAAAA0gAAAAAVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/zQsSjAAADSAAAAABVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVQ==';
+const TTSN={ok:true,q:[],playing:false,au:new Audio(),onidle:null,onstart:null,fallback:null,
+  say(text){if(!text||!text.trim())return;const p=fetch('/api/voz',{method:'POST',headers:{'content-type':'application/json','x-clara-code':getCode()},body:JSON.stringify({op:'tts',text:text.trim()})}).then(r=>r.ok?r.blob():Promise.reject(r.status));
+    p.catch(()=>{});this.q.push({p,text});if(!this.playing)this.next()},
+  async next(){const it=this.q.shift();if(!it){this.playing=false;this.onidle&&this.onidle();return}this.playing=true;
+    try{const b=await it.p;const u=URL.createObjectURL(b);this.au.src=u;this.onstart&&this.onstart();await this.au.play();await new Promise(ok=>{this.au.onended=ok;this.au.onerror=ok});URL.revokeObjectURL(u)}
+    catch(e){if(e===501)this.ok=false;this.playing=false;const rest=[it.text,...this.q.map(x=>x.text)];this.q=[];this.fallback&&this.fallback(rest.join(' '));return}
+    this.next()},
+  cancel(){this.q=[];try{this.au.pause()}catch(e){}this.playing=false},
+  unlock(){try{this.au.playsInline=true;this.au.src=SIL;this.au.play().catch(()=>{})}catch(e){}}};
+window.__claraTTS=TTSN;
 /* el iPhone solo deja sonar la voz si se "desbloquea" en el primer toque */
 let voiceUnlocked=false;
-document.addEventListener('touchend',()=>{if(voiceUnlocked)return;voiceUnlocked=true;try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}},{capture:true});
+document.addEventListener('touchend',()=>{if(voiceUnlocked)return;voiceUnlocked=true;TTSN.unlock();try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}},{capture:true});
+document.addEventListener('click',()=>{if(!voiceUnlocked){voiceUnlocked=true;TTSN.unlock()}},{capture:true});
 const perms={state:async()=>'granted',request:async()=>({sample:'granted',tts:'granted'})};
 window.claude={use:async n=>({sample,dictation:DICT,permissions:perms}[n]||null)};
 })();

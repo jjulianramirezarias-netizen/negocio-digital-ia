@@ -249,9 +249,22 @@ function makeRecorderDictation(){
 const IOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const DICT=(!IOS&&makeDictation())||makeRecorderDictation();
 window.__claraMic=DICT;
+/* voz natural (ElevenLabs vía /api/voz): cola de frases que se piden en paralelo y suenan en orden */
+const SIL='data:audio/mpeg;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjYwLjE2LjEwMAAAAAAAAAAAAAAA//NwwAAAAAAAAAAAAEluZm8AAAAPAAAACAAAA/oAR0dHR0dHR0dHR0dHYmJiYmJiYmJiYmJifHx8fHx8fHx8fHx8fJaWlpaWlpaWlpaWlrGxsbGxsbGxsbGxsbHLy8vLy8vLy8vLy8vl5eXl5eXl5eXl5eXl////////////////AAAAAExhdmM2MC4zMQAAAAAAAAAAAAAAACQC1AAAAAAAAAP6yysejgAAAAAAAAAAAAAAAAD/80DEAAAAA0gAAAAATEFNRTMuMTAwVVVVVVVVVVVVVUxBTUUzLjEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/zQsRbAAADSAAAAABVVVVVVVVVVVVVVVVVVVVVVVVVVUxBTUUzLjEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/zQMSkAAADSAAAAABVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMuMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NCxKMAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMuMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NAxKQAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy4xMDBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVX/80LEowAAA0gAAAAAVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy4xMDBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVX/80DEpAAAA0gAAAAAVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/zQsSjAAADSAAAAABVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVQ==';
+const TTSN={ok:true,q:[],playing:false,au:new Audio(),onidle:null,onstart:null,fallback:null,
+  say(text){if(!text||!text.trim())return;const p=fetch('/api/voz',{method:'POST',headers:{'content-type':'application/json','x-clara-code':getCode()},body:JSON.stringify({op:'tts',text:text.trim()})}).then(r=>r.ok?r.blob():Promise.reject(r.status));
+    p.catch(()=>{});this.q.push({p,text});if(!this.playing)this.next()},
+  async next(){const it=this.q.shift();if(!it){this.playing=false;this.onidle&&this.onidle();return}this.playing=true;
+    try{const b=await it.p;const u=URL.createObjectURL(b);this.au.src=u;this.onstart&&this.onstart();await this.au.play();await new Promise(ok=>{this.au.onended=ok;this.au.onerror=ok});URL.revokeObjectURL(u)}
+    catch(e){if(e===501)this.ok=false;this.playing=false;const rest=[it.text,...this.q.map(x=>x.text)];this.q=[];this.fallback&&this.fallback(rest.join(' '));return}
+    this.next()},
+  cancel(){this.q=[];try{this.au.pause()}catch(e){}this.playing=false},
+  unlock(){try{this.au.playsInline=true;this.au.src=SIL;this.au.play().catch(()=>{})}catch(e){}}};
+window.__claraTTS=TTSN;
 /* el iPhone solo deja sonar la voz si se "desbloquea" en el primer toque */
 let voiceUnlocked=false;
-document.addEventListener('touchend',()=>{if(voiceUnlocked)return;voiceUnlocked=true;try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}},{capture:true});
+document.addEventListener('touchend',()=>{if(voiceUnlocked)return;voiceUnlocked=true;TTSN.unlock();try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}},{capture:true});
+document.addEventListener('click',()=>{if(!voiceUnlocked){voiceUnlocked=true;TTSN.unlock()}},{capture:true});
 const perms={state:async()=>'granted',request:async()=>({sample:'granted',tts:'granted'})};
 window.claude={use:async n=>({sample,dictation:DICT,permissions:perms}[n]||null)};
 })();
@@ -363,6 +376,7 @@ function waBox(){if(!S.wa)return srcBox();return srcBox()+`<div class="ok"><a cl
 const ORBSVG=`<svg viewBox="0 0 168 168"><g class="r3" fill="none" stroke="#0d6b66" stroke-opacity=".35" stroke-width="1.5"><circle cx="84" cy="84" r="81" stroke-dasharray="2 6"/></g><g class="r1" fill="none" stroke="#14a89a" stroke-width="4" stroke-linecap="round"><circle cx="84" cy="84" r="72" stroke-dasharray="70 40 20 40 110 60"/></g><g class="r2" fill="none" stroke="#0d6b66" stroke-width="2.5"><circle cx="84" cy="84" r="62" stroke-dasharray="30 14 8 14"/></g><g class="core"><circle cx="84" cy="84" r="50" fill="none" stroke="#2ad4c4" stroke-opacity=".6" stroke-width="1.5"/></g></svg><svg class="cross" viewBox="0 0 44 44" style="position:relative;width:54px;height:54px;inset:auto"><rect x="15" y="4" width="14" height="36" rx="3" fill="#e5383b"/><rect x="4" y="15" width="36" height="14" rx="3" fill="#e5383b"/></svg>`;
 function setOrb(st){S.orb=st;S.orbTxt={listen:'Te escucho…',speak:'Hablando…',think:'Pensando…'}[st]||(S.live?'Conversación abierta: háblame cuando quieras':'Toca la cruz y háblame');document.querySelectorAll('.orb').forEach(o=>{o.className='orb'+(o.id==='mini'?' mini':'')+' '+(st==='think'?'listen':st||'')+(S.live?' live':'')});const ot=$('orbtxt');if(ot)ot.textContent=S.live&&!st?'Conversación abierta: háblame cuando quieras':S.orbTxt}
 function show(html){$('sub').hidden=!S.cc||(S.tab==='chat'&&!S.portal);$('sub').innerHTML=html}
+if(window.__claraTTS){window.__claraTTS.onstart=()=>setOrb('speak');window.__claraTTS.onidle=()=>{S.speaking=0;setOrb('');setTimeout(micResume,250)};window.__claraTTS.fallback=t=>{window.__claraTTS.ok=false;sayQueue(t)}}
 function micPause(){try{window.__claraMic?.pause?.()}catch(e){}}
 function micResume(){try{window.__claraMic?.resume?.()}catch(e){}}
 function speak(t,extra=''){
@@ -373,11 +387,11 @@ function speak(t,extra=''){
   TTS.speak(t,{voice:'airy',language:S.lang||'es-MX',rate:0.97}).then(()=>{dg('voz','voz de Claude OK')}).catch(e=>{clearTimeout(fb);dg('voz','voz de Claude: '+(e?.code||'error')+' → voz de Chrome');browserSay(t)}).finally(()=>{try{off&&off()}catch(e){}});return}
  browserSay(t);
 }
-function sayQueue(t){if(!t||!t.trim())return;try{const u=new SpeechSynthesisUtterance(t.trim());const v=femaleVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang='es-MX';u.rate=1.02;u.pitch=1;
+function sayQueue(t){if(!t||!t.trim())return;if(window.__claraTTS?.ok){S.speaking=1;micPause();clearTimeout(S.spT);window.__claraTTS.say(t);return}try{const u=new SpeechSynthesisUtterance(t.trim());const v=femaleVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang='es-MX';u.rate=1.02;u.pitch=1;
  S.speaking=1;micPause();clearTimeout(S.spT);u.onstart=()=>setOrb('speak');
  u.onend=()=>{if(!speechSynthesis.speaking&&!speechSynthesis.pending){S.speaking=0;setOrb('');setTimeout(micResume,250)}};
  S.spT=setTimeout(()=>{if(!speechSynthesis.speaking){S.speaking=0;setOrb('');micResume()}},30000);speechSynthesis.speak(u)}catch(e){}}
-function browserSay(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=(femaleVoice()||{}).lang||'es-MX';const v=femaleVoice();if(v)u.voice=v;u.onstart=()=>setOrb('speak');u.onend=()=>{clearTimeout(S.spT);S.speaking=0;setOrb('');setTimeout(micResume,300)};u.onerror=ev=>dg('voz','voz de Chrome error: '+ev.error);u.rate=1.02;u.pitch=1;speechSynthesis.speak(u);dg('voz','voz de Chrome: '+((v&&v.name)||'por defecto'))}catch(e){dg('voz','sin voz: '+e.message)}}
+function browserSay(t){if(window.__claraTTS?.ok){sayQueue(t);return}try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=(femaleVoice()||{}).lang||'es-MX';const v=femaleVoice();if(v)u.voice=v;u.onstart=()=>setOrb('speak');u.onend=()=>{clearTimeout(S.spT);S.speaking=0;setOrb('');setTimeout(micResume,300)};u.onerror=ev=>dg('voz','voz de Chrome error: '+ev.error);u.rate=1.02;u.pitch=1;speechSynthesis.speak(u);dg('voz','voz de Chrome: '+((v&&v.name)||'por defecto'))}catch(e){dg('voz','sin voz: '+e.message)}}
 /* ---------- Cerebro: Claude con herramientas que ejecutan en la app ---------- */
 const today=()=>{const d=new Date(),p=n=>String(n).padStart(2,'0');return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`};
 const ACT={abrir_pestana:i=>'Abrí '+tabName(i.tab),agregar_registro:i=>'Guardé en '+tabName(i.tab)+': '+i.titulo,elegir_oficina:i=>'Fijé tu '+({ips:'centro médico',of:'oficina',far:'farmacia'})[i.tipo],cambiar_eps_ciudad:i=>'Cambié '+[i.eps&&EPS[i.eps]?.n,i.ciudad].filter(Boolean).join(' · '),donde_ir:i=>'Busqué a dónde ir: '+(RT[i.tipo]||i.tipo),crear_aviso:i=>'Creé un aviso: '+i.cuando,preparar_whatsapp:i=>'Dejé listo el WhatsApp: '+i.tramite,buscar_en_web:i=>'Busqué en la web: '+i.pregunta,tramite_portal:i=>'Abrí el portal de la EPS: '+(i.tipo==='cita'?'cita':'autorización')};
@@ -420,7 +434,7 @@ async function ask(q){
  if(!AI){const r=R.find(([re])=>re.test(q));const t=r?r[1]():'Te escucho. Cuéntame más: puedo ayudarte con citas, medicamentos, exámenes, autorizaciones o explicarte lo que te dijo el médico.';done(t);return}
  S.chat.push({role:'user',content:q});S.chat=S.chat.slice(-20);
  const msgs=[{role:'user',content:context()},{role:'assistant',content:'Listo, te escucho.'},...S.chat];
- S.said=0;if(!TTS){try{speechSynthesis.cancel()}catch(e){}}setOrb('think');const live={r:'a',t:'…'};S.log.push(live);if(inChat)render();
+ S.said=0;if(!TTS){try{speechSynthesis.cancel();window.__claraTTS?.cancel()}catch(e){}}setOrb('think');const live={r:'a',t:'…'};S.log.push(live);if(inChat)render();
  const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),45000);
  try{const r=await AI(msgs,{signal:ctl.signal,tools:TOOLS,modelTier:'default',cache:false,onText:({text})=>{live.t=text;if(!TTS&&text.length>S.said){const rest=text.slice(S.said);const m=rest.match(/^[\s\S]*?[.!?…:](\s|$)/);if(m&&m[0].trim().length>12){S.said+=m[0].length;sayQueue(m[0])}}if(S.tab==='chat'||inChat){const m=document.querySelectorAll('.msg.a');if(m.length)m[m.length-1].textContent=text}}});
   clearTimeout(to);dg('ultimo','IA respondió OK');const t=(r.text||'').trim()||'Listo.';S.log.splice(S.log.indexOf(live),1);S.chat.push({role:'assistant',content:t});done(t)}
