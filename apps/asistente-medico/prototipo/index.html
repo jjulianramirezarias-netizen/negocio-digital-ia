@@ -58,6 +58,23 @@ button:focus-visible,select:focus-visible,label:focus-within{outline:3px solid #
 .ok button{background:#8fe3dc;color:#0a1413}
 .bell{border:0;background:var(--soft);color:var(--ink);border-radius:999px;padding:6px 12px;min-height:40px;font-weight:600;cursor:pointer}.bell b{background:var(--red);color:#fff;border-radius:999px;padding:0 7px;margin-left:4px;font-size:13px}
 .nt{border-left:4px solid var(--teal);border-radius:12px;background:var(--soft);padding:10px 12px;margin-bottom:8px}.nt.hoy{border-color:var(--red)}.nt.done{opacity:.55}.nt small{color:var(--mut);display:block}.nt .ok{margin-top:6px}
+.orbwrap{position:sticky;top:0;z-index:2;display:grid;place-items:center;padding:6px 0 10px;background:var(--app);box-shadow:0 10px 12px -8px var(--app);margin-bottom:6px}
+.orb{width:168px;height:168px;border:0;padding:0;background:none;cursor:pointer;border-radius:50%;position:relative;display:grid;place-items:center}
+.orb::before{content:"";position:absolute;inset:18px;border-radius:50%;background:radial-gradient(circle,#ffffff 0 34%,#dff7f4 52%,#9fe7df 70%,#0d6b6600 72%);box-shadow:0 0 34px #2ad4c455,0 0 80px #0d6b6633}
+.orb svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.orb .r1{transform-origin:84px 84px;animation:spin 18s linear infinite}
+.orb .r2{transform-origin:84px 84px;animation:spin 11s linear infinite reverse}
+.orb .r3{transform-origin:84px 84px;animation:spin 26s linear infinite}
+.orb .cross{position:relative;width:54px;height:54px}
+.orb.listen .r1{animation-duration:4s}.orb.listen .r2{animation-duration:3s}
+.orb.listen .core{transform-origin:84px 84px;animation:pulse 1s ease-in-out infinite}
+.orb.speak .r1{animation-duration:2.4s}.orb.speak .r2{animation-duration:1.8s}.orb.speak .r3{animation-duration:3s}
+.orb.speak .core{transform-origin:84px 84px;animation:pulse .45s ease-in-out infinite}
+.orbtxt{font-size:14px;color:var(--teal);font-weight:600;margin-top:2px;min-height:20px;text-align:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{50%{transform:scale(1.08)}}
+@media(prefers-reduced-motion:reduce){.orb .r1,.orb .r2,.orb .r3,.orb .core{animation:none!important}}
+.dock.chat .bubble{visibility:hidden}
 .log{display:flex;flex-direction:column;gap:8px}.msg{max-width:86%;padding:10px 14px;border-radius:18px;line-height:1.45;white-space:pre-wrap}.msg.u{align-self:flex-end;background:var(--teal);color:#fff;border-bottom-right-radius:6px}.msg.a{align-self:flex-start;background:var(--soft);border-bottom-left-radius:6px}.msg.act{align-self:center;background:transparent;border:1px dashed var(--teal);color:var(--teal);font-size:14px;padding:6px 12px}
 .wa{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;background:#25d366;color:#0a1413;font-weight:800;text-decoration:none}
 input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
@@ -68,7 +85,7 @@ input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
     <h1>Tu salud, en un solo lugar y por voz</h1>
     <p>Le tomas foto a la orden, la fórmula o el resultado. El asistente la lee, la guarda en la pestaña correcta y te dice dónde ir: tu IPS, tu oficina de la EPS y la farmacia con su dirección.</p>
     <p>Elige EPS y ciudad arriba del teléfono. En Resumen fijas tu oficina principal. Cada pestaña tiene su botón para tomar foto.</p>
-    <small>Prototipo v7: conversación abierta como un chat (escribe o habla); toca la burbuja y habla (micrófono), ella te responde con voz de mujer y hace lo que pides; la foto (o el pantallazo de WhatsApp de la EPS) la lee la IA, cada foto crea sus avisos y una charla que te explica todo, y los trámites por WhatsApp te los deja listos para un toque. Las direcciones salen de la base investigada (dic-2026). Citas, fórmulas y médicos son de ejemplo. </small>
+    <small>Prototipo v8: en la conversación, el círculo central con la cruz roja es al que le hablas; gira distinto cuando te escucha y cuando habla. Conversación abierta como un chat (escribe o habla); toca la burbuja y habla (micrófono), ella te responde con voz de mujer y hace lo que pides; la foto (o el pantallazo de WhatsApp de la EPS) la lee la IA, cada foto crea sus avisos y una charla que te explica todo, y los trámites por WhatsApp te los deja listos para un toque. Las direcciones salen de la base investigada (dic-2026). Citas, fórmulas y médicos son de ejemplo. </small>
   </section>
 
   <div class="phone">
@@ -152,9 +169,10 @@ function homeBox(){
 function render(){
  $('tabs').innerHTML=TABS.map(([k,l])=>`<button aria-pressed="${S.tab===k}" data-t="${k}">${l}</button>`).join('');
  const e=EPS[S.eps];let h='';
+ document.querySelector('.dock').classList.toggle('chat',S.tab==='chat');
  $('nb').textContent=S.notifs.filter(n=>!n.done).length;
  if(S.tab==='chat'){
-  $('view').innerHTML=`<div class="log">${S.log.map(m=>`<div class="msg ${m.r}">${m.r==='act'?'✓ ':''}${esc(m.t)}</div>`).join('')}</div>${S.wa?waBox():''}`;
+  $('view').innerHTML=`<div class="orbwrap"><button class="orb ${S.orb||''}" id="orb" aria-label="Hablar con la asistente"><svg viewBox="0 0 168 168"><g class="r3" fill="none" stroke="#0d6b66" stroke-opacity=".35" stroke-width="1.5"><circle cx="84" cy="84" r="81" stroke-dasharray="2 6"/></g><g class="r1" fill="none" stroke="#14a89a" stroke-width="4" stroke-linecap="round"><circle cx="84" cy="84" r="72" stroke-dasharray="70 40 20 40 110 60"/></g><g class="r2" fill="none" stroke="#0d6b66" stroke-width="2.5"><circle cx="84" cy="84" r="62" stroke-dasharray="30 14 8 14"/></g><g class="core"><circle cx="84" cy="84" r="50" fill="none" stroke="#2ad4c4" stroke-opacity=".6" stroke-width="1.5"/></g></svg><svg class="cross" viewBox="0 0 44 44" style="position:relative;width:54px;height:54px;inset:auto"><rect x="15" y="4" width="14" height="36" rx="3" fill="#e5383b"/><rect x="4" y="15" width="36" height="14" rx="3" fill="#e5383b"/></svg></button><div class="orbtxt" id="orbtxt">${esc(S.orbTxt||'Tócame y háblame')}</div></div><div class="log">${S.log.map(m=>`<div class="msg ${m.r}">${m.r==='act'?'✓ ':''}${esc(m.t)}</div>`).join('')}</div>${S.wa?waBox():''}`;
   const v=$('view');v.scrollTop=v.scrollHeight;return;
  }
  if(S.tab==='avi'){
@@ -175,19 +193,20 @@ function render(){
 }
 /* ---------- Voz de mujer: Claude TTS si está, si no la voz femenina del navegador ---------- */
 let TTS=null,DICT=null,AI=null;
-(async()=>{try{TTS=await window.claude?.use?.('tts')}catch(e){}})();
-(async()=>{try{DICT=await window.claude?.use?.('dictation');if(DICT){DICT.onPartial(({text})=>show(`<em>Tú:</em> ${esc(text)}…`));DICT.onFinal(({text})=>{if(text.trim())ask(text.trim())});DICT.onState(({state})=>$('bubble').classList.toggle('on',state==='listening'||state==='starting'))}}catch(e){}})();
+(async()=>{try{TTS=await window.claude?.use?.('tts');TTS?.onState?.(({state})=>setOrb(state==='speaking'?'speak':''))}catch(e){}})();
+(async()=>{try{DICT=await window.claude?.use?.('dictation');if(DICT){DICT.onPartial(({text})=>show(`<em>Tú:</em> ${esc(text)}…`));DICT.onFinal(({text})=>{if(text.trim())ask(text.trim())});DICT.onState(({state})=>{const on=state==='listening'||state==='starting';$('bubble').classList.toggle('on',on);setOrb(on?'listen':'')})}}catch(e){}})();
 (async()=>{try{AI=await window.claude?.use?.('sample')}catch(e){}})();
 const FEM=/paulina|m[oó]nica|helena|sabina|dalia|salome|elvira|laura|lucia|luc[ií]a|paloma|camila|female|mujer|google espa/i;
 function femaleVoice(){try{const v=speechSynthesis.getVoices().filter(v=>/^es/i.test(v.lang));return v.find(x=>/CO/.test(x.lang)&&FEM.test(x.name))||v.find(x=>FEM.test(x.name))||v[0]}catch(e){}}
 function waBox(){if(!S.wa)return '';return `<div class="ok"><a class="wa" href="${esc(S.wa.u)}" target="_blank" rel="noopener">Abrir WhatsApp con el mensaje listo</a></div><div style="font-size:14px;opacity:.85;margin-top:6px">Mensaje: ${esc(S.wa.m)}</div>`}
+function setOrb(st){S.orb=st;S.orbTxt={listen:'Te escucho…',speak:'Hablando…',think:'Pensando…'}[st]||'Tócame y háblame';const o=$('orb');if(o){o.className='orb '+(st==='think'?'listen':st||'');$('orbtxt').textContent=S.orbTxt}}
 function show(html){$('sub').hidden=!S.cc||S.tab==='chat';$('sub').innerHTML=html}
 function speak(t,extra=''){
  show(`<em>Asistente:</em> ${esc(t)}${extra}`);
  if(TTS){TTS.speak(t,{voice:'airy',language:'es-CO',rate:0.97}).catch(()=>browserSay(t));return}
  browserSay(t);
 }
-function browserSay(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='es-CO';const v=femaleVoice();if(v)u.voice=v;u.rate=.96;u.pitch=1.08;speechSynthesis.speak(u)}catch(e){}}
+function browserSay(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='es-CO';const v=femaleVoice();if(v)u.voice=v;u.onstart=()=>setOrb('speak');u.onend=()=>setOrb('');u.rate=.96;u.pitch=1.08;speechSynthesis.speak(u)}catch(e){}}
 /* ---------- Cerebro: Claude con herramientas que ejecutan en la app ---------- */
 const today=()=>{const d=new Date(),p=n=>String(n).padStart(2,'0');return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`};
 const ACT={abrir_pestana:i=>'Abrí '+tabName(i.tab),agregar_registro:i=>'Guardé en '+tabName(i.tab)+': '+i.titulo,elegir_oficina:i=>'Fijé tu '+({ips:'centro médico',of:'oficina',far:'farmacia'})[i.tipo],cambiar_eps_ciudad:i=>'Cambié '+[i.eps&&EPS[i.eps]?.n,i.ciudad].filter(Boolean).join(' · '),donde_ir:i=>'Busqué a dónde ir: '+(RT[i.tipo]||i.tipo),crear_aviso:i=>'Creé un aviso: '+i.cuando,preparar_whatsapp:i=>'Dejé listo el WhatsApp: '+i.tramite};
@@ -227,7 +246,7 @@ async function ask(q){
  if(!AI){const r=R.find(([re])=>re.test(q));const t=r?r[1]():'Te escucho. Cuéntame más: puedo ayudarte con citas, medicamentos, exámenes, autorizaciones o explicarte lo que te dijo el médico.';done(t);return}
  S.chat.push({role:'user',content:q});S.chat=S.chat.slice(-20);
  const msgs=[{role:'user',content:context()},{role:'assistant',content:'Listo, te escucho.'},...S.chat];
- const live={r:'a',t:'…'};S.log.push(live);if(inChat)render();
+ setOrb('think');const live={r:'a',t:'…'};S.log.push(live);if(inChat)render();
  try{const r=await AI(msgs,{tools:TOOLS,modelTier:'default',cache:false,onText:({text})=>{live.t=text;if(S.tab==='chat'||inChat){const m=document.querySelectorAll('.msg.a');if(m.length)m[m.length-1].textContent=text}}});
   const t=(r.text||'').trim()||'Listo.';S.log.splice(S.log.indexOf(live),1);S.chat.push({role:'assistant',content:t});done(t)}
  catch(e){S.log.splice(S.log.indexOf(live),1);const r=R.find(([re])=>re.test(q));done(r?r[1]():'Perdón, no te entendí bien. ¿Me lo repites?')}
@@ -254,6 +273,7 @@ function saveDoc(k){
 }
 /* ---------- Eventos ---------- */
 document.addEventListener('click',e=>{
+ if(e.target.closest('#orb')){$('bubble').onclick();return}
  const t=e.target.closest('[data-t]');if(t){S.tab=t.dataset.t;render()}
  const q=e.target.closest('[data-q]');if(q)ask(quick[q.dataset.q]);
  if(e.target.id==='yes'&&S.pend)saveDoc($('fix').value);

@@ -23,3 +23,4 @@
 - 2026-12-17 (v6): ciclo foto ➜ guarda ➜ avisos ➜ charla ➜ memoria. Prototipo: pestaña Avisos con contador (Hecho/Escuchar), Charlas para ti, cada foto genera 1-4 avisos + charla, herramienta crear_aviso. BORRADOR.md: tabla de avisos (tipos, tiempos, canales, reglas) y charlas.
 - 2026-12-17: EN PAUSA para verificación final de Julián (prototipo v6 + datos). Flutter NO se empieza hasta su visto bueno. Al volver: leer sus comentarios y ajustar; app con datos e IA en servidor (cambios sin publicar versión) + Shorebird.
 - 2026-12-17 (v7): pestaña 'Conversación' (inicial): chat abierto con historial (20 turnos), respuesta que se escribe en vivo y en voz, acciones de la IA visibles en el chat. Julián sigue revisando el borrador; se itera hasta la versión para realizar.
+- 2026-12-17 (v8): círculo central estilo Jarvis (anillos que giran, cruz roja) en la Conversación: se toca para hablar; estados escuchando/pensando/hablando; reemplaza la burbuja inferior en esa vista.
