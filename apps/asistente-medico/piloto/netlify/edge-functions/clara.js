@@ -1,6 +1,6 @@
 // Clara piloto: puente seguro entre el celular y la IA de Claude.
 // La clave ANTHROPIC_API_KEY y el código CLARA_CODE viven en Netlify (variables de entorno).
-import Anthropic from "npm:@anthropic-ai/sdk";
+import Anthropic from "@anthropic-ai/sdk";
 
 export default async (req) => {
   if (req.method !== "POST") return new Response("Solo POST", { status: 405 });
