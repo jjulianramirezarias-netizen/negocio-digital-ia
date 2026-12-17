@@ -104,65 +104,65 @@ Se muestra el primer lugar de cada tipo; "—" significa que se aplica la regla 
 
 | Ciudad | EPS | Laboratorio | Imágenes | Medicamentos PBS | Urgencias |
 |---|---|---|---|---|---|
-| Bogotá | Nueva EPS | — | — | Bienestar IPS Fontibón | — |
-| Bogotá | Sanitas | — | — | Colsubsidio Calle 26 | Centro Médico Kennedy |
+| Bogotá | Nueva EPS | VITALEA 109 | IDIME SEDE LAGO CALLE 77 | Bienestar IPS Fontibón | — |
+| Bogotá | Sanitas | VITALEA 109 | IDIME SEDE LAGO CALLE 77 | Colsubsidio Calle 26 | Centro Médico Kennedy |
 | Bogotá | Sura | Ayudas Diagnósticas SURA | Ayudas Diagnósticas SURA | SF Chapinero SURA | Hospital Clínica San Rafael |
-| Medellín | Nueva EPS | — | — | Colsubsidio Poblado | — |
-| Medellín | Sanitas | — | — | Ramédicas Cra 80 | — |
+| Medellín | Nueva EPS | COLMEDICOS FURATENA | IMAGENES ICOR | Colsubsidio Poblado | — |
+| Medellín | Sanitas | COLMEDICOS FURATENA | IMAGENES ICOR | Ramédicas Cra 80 | — |
 | Medellín | Sura | Ayudas Diagnósticas SURA Los Almendros | Ayudas Diagnósticas SURA Los Almendros | Droguería Colsubsidio Gardel Plaza | IPS SURA Los Molinos |
-| Cali | Nueva EPS | — | — | Angiografía de Occidente IPS Capitolio | — |
-| Cali | Sanitas | — | — | Cafam Versalles | Centro Médico Calle 5E |
+| Cali | Nueva EPS | LABORATORIO CLINICO ESPECIALIZADO Sede Centro | A SANCHEZ RADIOLOGOS | Angiografía de Occidente IPS Capitolio | — |
+| Cali | Sanitas | LABORATORIO CLINICO ESPECIALIZADO Sede Centro | A SANCHEZ RADIOLOGOS | Cafam Versalles | Centro Médico Calle 5E |
 | Cali | Sura | Ayudas Diagnósticas SURA | Ayudas Diagnósticas SURA | Cruz Verde Flora 52 | IPS SURA Paso Ancho |
-| Barranquilla | Nueva EPS | — | — | Propharmacy (subsidiado Atlántico) | — |
-| Barranquilla | Sanitas | — | — | ETICOS Alto Prado | — |
+| Barranquilla | Nueva EPS | PASTEUR LABORATORIO CLINICO DE COLOMBIA | INVERSIONES IMÁGENES VITALES DE LA COSTA S.A | Propharmacy (subsidiado Atlántico) | — |
+| Barranquilla | Sanitas | PASTEUR LABORATORIO CLINICO DE COLOMBIA | INVERSIONES IMÁGENES VITALES DE LA COSTA S.A | ETICOS Alto Prado | — |
 | Barranquilla | Sura | Ayudas Diagnósticas SURA | Ayudas Diagnósticas SURA | Farmacia Sura | IPS SURA Altos del Prado |
-| Cartagena | Nueva EPS | — | — | — | — |
-| Cartagena | Sanitas | — | — | — | — |
-| Cartagena | Sura | Ayudas Diagnósticas SURA | Ayudas Diagnósticas SURA | Medicarte | Gestión Salud |
-| Bucaramanga | Nueva EPS | — | — | — | — |
-| Bucaramanga | Sanitas | — | — | Disfarma Mejoras Públicas (subsidiado) | — |
+| Cartagena | Nueva EPS | LABORATORIO CLINICO RONDA REAL | IMÁGENES Y RADIOLOGIA | — | — |
+| Cartagena | Sanitas | LABORATORIO CLINICO RONDA REAL | IMÁGENES Y RADIOLOGIA | — | — |
+| Cartagena | Sura | Ayudas Diagnósticas SURA | Ayudas Diagnósticas SURA | Medicarte | Clínica Madre Bernarda |
+| Bucaramanga | Nueva EPS | LABORATORIO CLINICO DE ESPECIALIDADES BOLIVAR SA | IMÁGENES DIAGNOSTICAS SAS | — | — |
+| Bucaramanga | Sanitas | LABORATORIO CLINICO DE ESPECIALIDADES BOLIVAR SA | IMÁGENES DIAGNOSTICAS SAS | Disfarma Mejoras Públicas (subsidiado) | — |
 | Bucaramanga | Sura | Ayudas Diagnósticas SURA | Ayudas Diagnósticas SURA | Punto Sura | Clínica Chicamocha |
-| Cúcuta | Nueva EPS | — | — | — | — |
-| Cúcuta | Sanitas | — | — | — | — |
+| Cúcuta | Nueva EPS | CENTRO DE IMAGENOLOGIA Y LABORATORIO CLINICO CEIMLAB SAS | ELASER RADIOLOGOS S.A.S. | — | — |
+| Cúcuta | Sanitas | CENTRO DE IMAGENOLOGIA Y LABORATORIO CLINICO CEIMLAB SAS | ELASER RADIOLOGOS S.A.S. | — | — |
 | Cúcuta | Sura | Instituto de Diagnóstico Médico Ayudas Diagnósticas SURA | Instituto de Diagnóstico Médico Ayudas Diagnósticas SURA | — | — |
-| Pereira | Nueva EPS | — | — | — | — |
-| Pereira | Sanitas | — | — | Disfarma Maraya | — |
+| Pereira | Nueva EPS | LABORATORIO CLINICO MARCELA BETTIN | AGENCIA CLÍNICA LOS ROSALES PISO 1 | — | — |
+| Pereira | Sanitas | LABORATORIO CLINICO MARCELA BETTIN | AGENCIA CLÍNICA LOS ROSALES PISO 1 | Disfarma Maraya | — |
 | Pereira | Sura | Ayudas Diagnósticas Colsubsidio | Ayudas Diagnósticas Colsubsidio | Caja Colombiana de Subsidio Familiar | Clínica Comfamiliar |
-| Manizales | Nueva EPS | — | — | — | — |
-| Manizales | Sanitas | — | — | Disfarma Edificio Tacuara | — |
+| Manizales | Nueva EPS | LABORATORIO CLINICO DE CALDAS IPS LTDA | IMAGENES DIAGNOSTICAS PARQUE MEDICO SAS | — | — |
+| Manizales | Sanitas | LABORATORIO CLINICO DE CALDAS IPS LTDA | IMAGENES DIAGNOSTICAS PARQUE MEDICO SAS | Disfarma Edificio Tacuara | — |
 | Manizales | Sura | — | — | Caja Colombiana de Subsidio Familiar | Confamiliares Sede Clínica San Marcel |
-| Ibagué | Nueva EPS | — | — | Drogas La Rebaja | — |
-| Ibagué | Sanitas | — | — | Disfarma Arkacentro | — |
+| Ibagué | Nueva EPS | ANALICEMOS LABORATORIO CLÍNICO ESPECIALIZADO SAS | IDIME -IBAGUÉ. - (730010123401) | Drogas La Rebaja | — |
+| Ibagué | Sanitas | ANALICEMOS LABORATORIO CLÍNICO ESPECIALIZADO SAS | IDIME -IBAGUÉ. - (730010123401) | Disfarma Arkacentro | — |
 | Ibagué | Sura | — | Idime | — | — |
-| Neiva | Nueva EPS | — | — | — | — |
-| Neiva | Sanitas | — | — | PAF Centro | — |
+| Neiva | Nueva EPS | LABORATORIO CLINICO E INMUNOLOGICO E.U. | IMAGENES Y ESPECIALIDADES | — | — |
+| Neiva | Sanitas | LABORATORIO CLINICO E INMUNOLOGICO E.U. | IMAGENES Y ESPECIALIDADES | PAF Centro | — |
 | Neiva | Sura | — | — | — | — |
-| Santa Marta | Nueva EPS | — | — | — | — |
-| Santa Marta | Sanitas | — | — | ETICOS Quinta Avenida | — |
-| Santa Marta | Sura | — | Radioimágenes Radiólogos Asociados Instituto de Diagnóstico Médico Idime | Caja Colombiana de Subsidio Familiar | — |
-| Villavicencio | Nueva EPS | — | — | — | — |
-| Villavicencio | Sanitas | — | — | Droguerías Cafam | — |
+| Santa Marta | Nueva EPS | LABORATORIO CLINICO MARTINEZ | RADIOIMAGENES RADIOLOGOS ASOCIADOS LTDA. | — | — |
+| Santa Marta | Sanitas | LABORATORIO CLINICO MARTINEZ | RADIOIMAGENES RADIOLOGOS ASOCIADOS LTDA. | ETICOS Quinta Avenida | — |
+| Santa Marta | Sura | — | Radioimágenes Radiólogos Asociados Instituto de Diagnóstico Médico Idime | Caja Colombiana de Subsidio Familiar | IPS Avidanti |
+| Villavicencio | Nueva EPS | LABORATORIO CLINICO CENTRO DE ESPECIALISTAS MULTISALUD | CENTRAL DE IMAGENES Y DIAGNOSTICOS M&M SAS | — | — |
+| Villavicencio | Sanitas | LABORATORIO CLINICO CENTRO DE ESPECIALISTAS MULTISALUD | CENTRAL DE IMAGENES Y DIAGNOSTICOS M&M SAS | Droguerías Cafam | — |
 | Villavicencio | Sura | — | — | Caja Colombiana de Subsidio Familiar | — |
-| Popayán | Nueva EPS | — | — | — | — |
-| Popayán | Sanitas | — | — | — | — |
-| Popayán | Sura | Ayudas Diagnósticas SURA Centro de Estudios De | Ayudas Diagnósticas SURA Centro de Estudios De | Caja Colombiana de Subsidio Familiar | — |
-| Pasto | Nueva EPS | — | — | — | — |
-| Pasto | Sanitas | — | — | — | — |
+| Popayán | Nueva EPS | Laboratorio clínico Siempree | CARDIOIMAGENES DEL CAUCA LTDA. | — | — |
+| Popayán | Sanitas | Laboratorio clínico Siempree | CARDIOIMAGENES DEL CAUCA LTDA. | — | — |
+| Popayán | Sura | Ayudas Diagnósticas SURA Centro de Estudios De | Ayudas Diagnósticas SURA Centro de Estudios De | Caja Colombiana de Subsidio Familiar | Clínica la Estancia |
+| Pasto | Nueva EPS | LABORATORIO CLINICO GLICOL & CIA SAS TRAUMEDICAL | INSTITUTO RADIOLOGICO DEL SUR SAS LA RIVIERA | — | — |
+| Pasto | Sanitas | LABORATORIO CLINICO GLICOL & CIA SAS TRAUMEDICAL | INSTITUTO RADIOLOGICO DEL SUR SAS LA RIVIERA | — | — |
 | Pasto | Sura | — | — | — | — |
-| Montería | Nueva EPS | — | — | — | — |
-| Montería | Sanitas | — | — | — | — |
-| Montería | Sura | Ayudas Diagnósticas SURA | Ayudas Diagnósticas SURA | Cruz Verde Place Mall Controlados | — |
-| Valledupar | Nueva EPS | — | — | — | — |
-| Valledupar | Sanitas | — | — | — | — |
+| Montería | Nueva EPS | HOSPITAL EL AMPARO- TOMA DE MUESTRA DE LABORATORIO CLÍNICO | radiologos asociados s.a.s | — | — |
+| Montería | Sanitas | HOSPITAL EL AMPARO- TOMA DE MUESTRA DE LABORATORIO CLÍNICO | radiologos asociados s.a.s | — | — |
+| Montería | Sura | Ayudas Diagnósticas SURA | Ayudas Diagnósticas SURA | Cruz Verde Place Mall Controlados | Clínica Zayma |
+| Valledupar | Nueva EPS | LABORATORIOCLINICOCRISTIAM GRAM IPS S.A.S | AARON RADIOLOGOS INTERVENCIONISTAS SAS | — | — |
+| Valledupar | Sanitas | LABORATORIOCLINICOCRISTIAM GRAM IPS S.A.S | AARON RADIOLOGOS INTERVENCIONISTAS SAS | — | — |
 | Valledupar | Sura | — | — | — | — |
-| Armenia | Nueva EPS | — | — | — | — |
-| Armenia | Sanitas | — | — | — | — |
+| Armenia | Nueva EPS | LABORATORIO CLINICO SISTEMATIZADO | NEUROIMAGENES S.A. | — | — |
+| Armenia | Sanitas | LABORATORIO CLINICO SISTEMATIZADO | NEUROIMAGENES S.A. | — | — |
 | Armenia | Sura | Ayudas Diagnósticas SURA | Ayudas Diagnósticas SURA | Caja Colombiana de Subsidio Familiar | Clínica Central del Quindío |
-| Tunja | Nueva EPS | — | — | — | — |
-| Tunja | Sanitas | — | — | — | — |
-| Tunja | Sura | Carvajal Laboratorios | — | Caja Colombiana de Subsidio Familiar | Inversiones Médicas de Los Andes |
+| Tunja | Nueva EPS | IPS LABORATORIO CLINICO S&L E. U | SOCIEDAD DE IMAGENES Y DIAGNOSTICO ESPECIALIZADO LTDA | — | — |
+| Tunja | Sanitas | IPS LABORATORIO CLINICO S&L E. U | SOCIEDAD DE IMAGENES Y DIAGNOSTICO ESPECIALIZADO LTDA | — | — |
+| Tunja | Sura | Carvajal Laboratorios | — | Caja Colombiana de Subsidio Familiar | IPS Inversiones Médicas de Los Andes |
 
-- Sura: tiene lugar en 127 de 266 casillas (ciudad × tipo). Los datos salen de la cartilla ene-2026, que incluye red, urgencias 24 h y urgencias odontológicas nocturnas.
-- Nueva EPS tiene lugar en 12 casillas y Sanitas en 29; el resto queda con la regla general. Sus webs, y la de Cafam, bloquean las descargas automáticas (403 o verificación de navegador), y no se encontró una lista pública de 2026 de sus laboratorios o centros de imágenes.
+- Sura: tiene lugar en 130 de 266 casillas (ciudad × tipo). Los datos salen de la cartilla ene-2026, que incluye red, 96 urgencias (vueltas a extraer el 17-dic con la dirección completa) y urgencias odontológicas nocturnas.
+- Nueva EPS tiene lugar en 50 casillas y Sanitas en 67. Laboratorio e imágenes salen del REPS con confianza baja, porque no hay convenio confirmado; el resto queda con la regla general. Sus webs, y la de Cafam, bloquean las descargas automáticas (403 o verificación de navegador), y no se encontró una lista pública de 2026 de sus laboratorios o centros de imágenes.
 - `referencia_reps` lista laboratorios y centros de imágenes habilitados por ciudad (REPS). No confirma convenio con la EPS, por eso tiene confianza baja.
 
