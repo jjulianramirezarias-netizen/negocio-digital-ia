@@ -109,7 +109,7 @@ input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
     <h1>Clara, tu asistente de salud</h1>
     <p>Le tomas foto a la orden, la fórmula o el resultado. El asistente la lee, la guarda en la pestaña correcta y te dice dónde ir: tu IPS, tu oficina de la EPS y la farmacia con su dirección.</p>
     <p>Elige EPS y ciudad arriba del teléfono. En Resumen fijas tu oficina principal. Cada pestaña tiene su botón para tomar foto.</p>
-    <small>Prototipo v12: arriba dice si la IA está activa; si no, toca "Activar la IA y el micrófono" (funciona en Chrome o en la app de escritorio de Claude). Voz en español latino neutro. v11: Clara pide autorizaciones y citas en el portal de la EPS contigo (simulación). Clara es una IA; si algo no está en la app, lo busca en la web y te muestra las fuentes. Toca una vez el círculo con la cruz roja y la conversación queda abierta: le hablas, ella lleva la app a lo que pediste y el círculo se va a la esquina, escuchando. Tócalo otra vez para cerrar. Conversación abierta como un chat (escribe o habla); toca la burbuja y habla (micrófono), ella te responde con voz de mujer y hace lo que pides; la foto (o el pantallazo de WhatsApp de la EPS) la lee la IA, cada foto crea sus avisos y una charla que te explica todo, y los trámites por WhatsApp te los deja listos para un toque. Las direcciones salen de la base investigada (dic-2026). Citas, fórmulas y médicos son de ejemplo. </small>
+    <small>Prototipo v13: un toque a la cruz activa todo (IA, micrófono y voz) y deja la conversación abierta; otro toque la cierra. Funciona completo en Chrome o en la app de escritorio de Claude. Voz en español latino neutro. v11: Clara pide autorizaciones y citas en el portal de la EPS contigo (simulación). Clara es una IA; si algo no está en la app, lo busca en la web y te muestra las fuentes. Toca una vez el círculo con la cruz roja y la conversación queda abierta: le hablas, ella lleva la app a lo que pediste y el círculo se va a la esquina, escuchando. Tócalo otra vez para cerrar. Conversación abierta como un chat (escribe o habla); toca la burbuja y habla (micrófono), ella te responde con voz de mujer y hace lo que pides; la foto (o el pantallazo de WhatsApp de la EPS) la lee la IA, cada foto crea sus avisos y una charla que te explica todo, y los trámites por WhatsApp te los deja listos para un toque. Las direcciones salen de la base investigada (dic-2026). Citas, fórmulas y médicos son de ejemplo. </small>
   </section>
 
   <div class="phone">
@@ -199,7 +199,7 @@ function render(){
  {const m=$('mini');if(!m.innerHTML)m.innerHTML=ORBSVG;const was=!m.hidden;m.hidden=S.tab==='chat';if(!m.hidden&&!was){m.classList.remove('fly');void m.offsetWidth;m.classList.add('fly')}}
  $('nb').textContent=S.notifs.filter(n=>!n.done).length;
  if(S.tab==='chat'){
-  $('view').innerHTML=`${!AI&&S.aiReady?'<button class="fix" id="fixai">Activar la IA y el micrófono</button>':''}<div class="orbwrap"><button class="orb ${S.orb||''}" id="orb" aria-label="Hablar con la asistente">${ORBSVG}</button><div class="orbtxt" id="orbtxt">${esc(S.orbTxt||'Soy Clara. Tócame y háblame')}</div></div><div class="log">${S.log.map(m=>`<div class="msg ${m.r}">${m.r==='act'?'✓ ':''}${esc(m.t)}${m.src&&m.src.length?`<div style="font-size:13px;margin-top:6px">Fuentes: ${m.src.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a>`).join(' · ')}</div>`:''}</div>`).join('')}</div>${S.wa?waBox():''}`;
+  $('view').innerHTML=`${/negado/.test(S.aiNote||'')?'<button class="fix" id="fixai">Volver a dar permiso a Clara</button>':''}<div class="orbwrap"><button class="orb ${S.orb||''}" id="orb" aria-label="Hablar con la asistente">${ORBSVG}</button><div class="orbtxt" id="orbtxt">${esc(S.orbTxt||'Toca la cruz y háblame')}</div></div><div class="log">${S.log.map(m=>`<div class="msg ${m.r}">${m.r==='act'?'✓ ':''}${esc(m.t)}${m.src&&m.src.length?`<div style="font-size:13px;margin-top:6px">Fuentes: ${m.src.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a>`).join(' · ')}</div>`:''}</div>`).join('')}</div>${S.wa?waBox():''}`;
   const v=$('view');v.scrollTop=v.scrollHeight;return;
  }
  if(S.tab==='avi'){
@@ -225,8 +225,9 @@ let TTS=null,DICT=null,AI=null;
 (async()=>{try{DICT=await window.claude?.use?.('dictation');if(DICT){DICT.onPartial(({text})=>show(`<em>Tú:</em> ${esc(text)}…`));DICT.onFinal(({text})=>{if(S.speaking)return;if(text.trim())ask(text.trim())});DICT.onState(({state})=>{const on=state==='listening'||state==='starting';S.live=on;$('bubble').classList.toggle('on',on);setOrb(S.speaking?'speak':'')})}}catch(e){}})();
 (async()=>{try{AI=await window.claude?.use?.('sample')}catch(e){}S.aiReady=true;aiStatus()})();
 setTimeout(()=>{if(!S.aiReady)aiStatus()},4000);
+(async()=>{try{S.P=await window.claude?.use?.('permissions')}catch(e){}})();
 async function aiStatus(){const el=$('aist');if(!el)return;let st='';try{const P=await window.claude?.use?.('permissions');if(P)st=await P.state('sample')}catch(e){}
- if(AI&&st!=='denied'){el.textContent='IA: activa'+(st==='prompt'?' (acepta el permiso la primera vez)':'');el.className='aist on'}
+ if(AI&&st!=='denied'){el.textContent=st==='prompt'?'IA: toca la cruz para empezar':'IA: activa';el.className='aist on'}
  else{el.textContent=!window.claude?'IA: no disponible aquí (modo básico)':st==='denied'?'IA: permiso negado':'IA: no disponible aquí (modo básico)';el.className='aist off'}
  S.aiNote=el.textContent;if(S.tab==='chat')render()}
 async function activarIA(){try{const P=await window.claude?.use?.('permissions');if(P){const r=await P.request(['sample','dictation','tts']);if(r.sample==='denied'&&P.manage)await P.manage().catch(()=>{})}}catch(e){}aiStatus()}
@@ -236,7 +237,7 @@ function femaleVoice(){try{const v=speechSynthesis.getVoices().filter(v=>/^es/i.
 function srcBox(){if(!S.src||!S.src.length)return '';return `<div style="font-size:13px;margin-top:6px">Fuentes: ${S.src.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener" style="color:#8fe3dc">${esc(s.title||s.url)}</a>`).join(' · ')}</div>`}
 function waBox(){if(!S.wa)return srcBox();return srcBox()+`<div class="ok"><a class="wa" href="${esc(S.wa.u)}" target="_blank" rel="noopener">Abrir WhatsApp con el mensaje listo</a></div><div style="font-size:14px;opacity:.85;margin-top:6px">Mensaje: ${esc(S.wa.m)}</div>`}
 const ORBSVG=`<svg viewBox="0 0 168 168"><g class="r3" fill="none" stroke="#0d6b66" stroke-opacity=".35" stroke-width="1.5"><circle cx="84" cy="84" r="81" stroke-dasharray="2 6"/></g><g class="r1" fill="none" stroke="#14a89a" stroke-width="4" stroke-linecap="round"><circle cx="84" cy="84" r="72" stroke-dasharray="70 40 20 40 110 60"/></g><g class="r2" fill="none" stroke="#0d6b66" stroke-width="2.5"><circle cx="84" cy="84" r="62" stroke-dasharray="30 14 8 14"/></g><g class="core"><circle cx="84" cy="84" r="50" fill="none" stroke="#2ad4c4" stroke-opacity=".6" stroke-width="1.5"/></g></svg><svg class="cross" viewBox="0 0 44 44" style="position:relative;width:54px;height:54px;inset:auto"><rect x="15" y="4" width="14" height="36" rx="3" fill="#e5383b"/><rect x="4" y="15" width="36" height="14" rx="3" fill="#e5383b"/></svg>`;
-function setOrb(st){S.orb=st;S.orbTxt={listen:'Te escucho…',speak:'Hablando…',think:'Pensando…'}[st]||'Soy Clara. Tócame y háblame';document.querySelectorAll('.orb').forEach(o=>{o.className='orb'+(o.id==='mini'?' mini':'')+' '+(st==='think'?'listen':st||'')+(S.live?' live':'')});const ot=$('orbtxt');if(ot)ot.textContent=S.live&&!st?'Conversación abierta: háblame cuando quieras':S.orbTxt}
+function setOrb(st){S.orb=st;S.orbTxt={listen:'Te escucho…',speak:'Hablando…',think:'Pensando…'}[st]||(S.live?'Conversación abierta: háblame cuando quieras':'Toca la cruz y háblame');document.querySelectorAll('.orb').forEach(o=>{o.className='orb'+(o.id==='mini'?' mini':'')+' '+(st==='think'?'listen':st||'')+(S.live?' live':'')});const ot=$('orbtxt');if(ot)ot.textContent=S.live&&!st?'Conversación abierta: háblame cuando quieras':S.orbTxt}
 function show(html){$('sub').hidden=!S.cc||(S.tab==='chat'&&!S.portal);$('sub').innerHTML=html}
 function speak(t,extra=''){
  S.speaking=1;clearTimeout(S.spT);S.spT=setTimeout(()=>{S.speaking=0;setOrb('')},Math.min(20000,1500+t.length*70));
@@ -368,8 +369,15 @@ const quick=['Pídeme la autorización de la radiografía en el portal','¿Qué 
 $('chips').innerHTML=quick.map((q,i)=>`<button data-q="${i}">${q}</button>`).join('');
 $('foto').onchange=e=>{if(e.target.files.length){analyze([...e.target.files]);e.target.value=''}};
 $('bubble').onclick=()=>{
- if(DICT){if(DICT.active()){DICT.stop().catch(()=>{});S.live=false;setOrb('');show('<em>Clara:</em> Cerré la conversación. Tócame cuando me necesites.');return}try{TTS?.stop?.()}catch(e){}DICT.start({language:'es-CO'}).catch(err=>{$('txt').focus();speak(err?.code==='not_granted'?'Sin micrófono también podemos: escríbeme abajo.':'No pude abrir el micrófono. Escríbeme abajo.')});show('<em>Clara:</em> Te escucho…');return}
- $('bubble').classList.add('on');setTimeout(()=>$('bubble').classList.remove('on'),1800);$('txt').focus();S.live=!S.live;setOrb('');speak(S.live?'Hola, Rosa. Aquí estoy, cuéntame qué necesitas.':'Listo, aquí estaré.');
+ /* cerrar si ya está abierta */
+ if(S.live){S.live=false;try{DICT?.active()&&DICT.stop().catch(()=>{})}catch(e){}setOrb('');show('<em>Clara:</em> Cerré la conversación. Toca la cruz cuando me necesites.');return}
+ /* 1) micrófono: debe arrancar en el mismo toque */
+ if(DICT){try{TTS?.stop?.()}catch(e){}DICT.start({language:'es-CO'}).catch(err=>{S.micOff=true;$('txt').focus();speak(err?.code==='not_granted'?'No tengo permiso del micrófono; igual podemos seguir: escríbeme abajo.':'Aquí no puedo abrir el micrófono; escríbeme abajo y yo te respondo.')})}
+ /* 2) IA y voz: se piden en el mismo toque, sin pasos extra */
+ try{S.P?.request(['sample','tts']).then(()=>aiStatus()).catch(()=>{})}catch(e){}
+ S.live=true;setOrb('');
+ if(!DICT)$('txt').focus();
+ speak(DICT?'Hola, Rosa. Soy Clara. Te escucho, cuéntame qué necesitas.':'Hola, Rosa. Soy Clara. En este navegador no puedo escucharte, pero escríbeme abajo y yo me encargo.');
 };
 $('cc').onclick=()=>{S.cc=!S.cc;$('cc').setAttribute('aria-pressed',S.cc);$('sub').hidden=!S.cc};
 $('say').onsubmit=e=>{e.preventDefault();const v=$('txt').value.trim();if(v){ask(v);$('txt').value=''}};
