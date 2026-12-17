@@ -63,7 +63,42 @@ function makeDictation(){const SR=window.SpeechRecognition||window.webkitSpeechR
     stop(){on=false;try{rec&&rec.stop()}catch(e){}return Promise.resolve()},active(){return on},
     onPartial(f){H.p.push(f);return()=>{}},onFinal(f){H.f.push(f);return()=>{}},onState(f){H.s.push(f);return()=>{}}};
 }
-const DICT=makeDictation();
+/* iPhone (y navegadores sin reconocimiento): graba, detecta cuándo terminas de hablar y transcribe en el servidor */
+function makeRecorderDictation(){
+  if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder)return null;
+  let on=false,paused=false,stream=null,ctx=null,an=null,timer=null,rec=null,chunks=[],talking=false,loud=0,quiet=0;
+  const H={p:[],f:[],s:[]};const emit=(k,v)=>H[k].forEach(f=>{try{f(v)}catch(e){}});
+  const mime=['audio/mp4','audio/webm;codecs=opus','audio/webm'].find(m=>MediaRecorder.isTypeSupported?.(m))||'';
+  async function openMic(){stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}});
+    const src=ctx.createMediaStreamSource(stream);an=ctx.createAnalyser();an.fftSize=1024;src.connect(an);loud=quiet=0;talking=false;
+    const buf=new Float32Array(an.fftSize);clearInterval(timer);
+    timer=setInterval(()=>{if(!an||paused)return;an.getFloatTimeDomainData(buf);let e=0;for(const x of buf)e+=x*x;const rms=Math.sqrt(e/buf.length);
+      if(rms>0.025){loud++;quiet=0}else{quiet++;loud=0}
+      if(!talking&&loud>=3){talking=true;chunks=[];rec=new MediaRecorder(stream,mime?{mimeType:mime}:{});rec.ondataavailable=ev=>ev.data.size&&chunks.push(ev.data);rec.onstop=send;rec.start();emit('p',{text:'…'})}
+      if(talking&&(quiet>=22||(rec&&Date.now()-rec._t>20000))){talking=false;try{rec.stop()}catch(e){}}
+      if(rec&&!rec._t)rec._t=Date.now();
+    },50);
+    emit('s',{state:'listening'});}
+  function closeMic(){clearInterval(timer);timer=null;try{rec&&rec.state!=='inactive'&&rec.stop()}catch(e){}talking=false;stream&&stream.getTracks().forEach(t=>t.stop());stream=null;an=null}
+  async function send(){const blob=new Blob(chunks,{type:(rec&&rec.mimeType)||mime||'audio/mp4'});if(blob.size<4000)return;
+    emit('p',{text:'(entendiendo…)'});
+    try{const b64=await new Promise(ok=>{const fr=new FileReader();fr.onload=()=>ok(String(fr.result).split(',')[1]);fr.readAsDataURL(blob)});
+      const r=await fetch('/api/voz',{method:'POST',headers:{'content-type':'application/json','x-clara-code':getCode()},body:JSON.stringify({op:'stt',audio:b64,mime:blob.type})});
+      const j=await r.json();if(j.text&&j.text.trim())emit('f',{text:j.text.trim()});else emit('p',{text:''})}catch(e){emit('p',{text:''})}}
+  return {
+    start(){on=true;paused=false;ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();ctx.resume?.();emit('s',{state:'starting'});
+      return openMic().catch(e=>{on=false;emit('s',{state:'idle',reason:'not_granted'});throw {code:'not_granted'}})},
+    stop(){on=false;closeMic();emit('s',{state:'idle',reason:'stopped'});return Promise.resolve()},active(){return on},
+    pause(){if(!on||paused)return;paused=true;closeMic()},               // mientras Clara habla: suelta el micrófono (el sonido va al parlante)
+    resume(){if(!on||!paused)return;paused=false;openMic().catch(()=>{})},
+    onPartial(f){H.p.push(f);return()=>{}},onFinal(f){H.f.push(f);return()=>{}},onState(f){H.s.push(f);return()=>{}}};
+}
+const IOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const DICT=(!IOS&&makeDictation())||makeRecorderDictation();
+window.__claraMic=DICT;
+/* el iPhone solo deja sonar la voz si se "desbloquea" en el primer toque */
+let voiceUnlocked=false;
+document.addEventListener('touchend',()=>{if(voiceUnlocked)return;voiceUnlocked=true;try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}},{capture:true});
 const perms={state:async()=>'granted',request:async()=>({sample:'granted',tts:'granted'})};
 window.claude={use:async n=>({sample,dictation:DICT,permissions:perms}[n]||null)};
 })();
