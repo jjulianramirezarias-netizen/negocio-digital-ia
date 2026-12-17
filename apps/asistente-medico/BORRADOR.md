@@ -92,3 +92,31 @@ Comentarios de Julián al prototipo ➜ nombre ➜ pantallas finales ➜ Flutter
 - **Fotos:** la IA lee la imagen, dice en voz alta qué es y qué sigue, y pide confirmación antes de guardarla.
 - **Límites fijos:** no diagnostica, no receta, no cambia dosis. Ante síntomas de alarma: 123 o urgencias.
 - **Prototipo v3** (mismo artifact): micrófono real, voz de Claude (con la voz femenina del navegador si la de Claude no está), IA con herramientas que hacen los cambios en la app, y lectura real de fotos.
+
+## v6 (dictado 17-dic): de la foto al conocimiento y a los avisos
+**Ciclo completo:** foto ➜ la IA la lee ➜ la guarda donde va ➜ crea los avisos ➜ deja una charla que la explica ➜ queda en la memoria.
+
+### Avisos (lo más importante para estar al día)
+| Tipo | Cuándo | Ejemplo |
+|---|---|---|
+| Toma de medicamento | a cada hora indicada; si no confirma en 30 min, repite | "Rosa, son las 8: el losartán". Se responde por voz: "ya me la tomé" |
+| Renovar fórmula | 5 días antes de acabarse (calcula con el conteo) | "Te quedan 5: ¿pido la renovación por WhatsApp?" |
+| Medicamento pendiente | 48 h después de dejarlo pendiente | "¿Ya te entregaron la metformina?" |
+| Autorización | al pedirla, a los 3 días sin respuesta, y 10 y 3 días antes de vencer | "Tu autorización vence el 14: pide la cita ya" |
+| Cita | 1 día antes y 2 horas antes, con qué llevar y cómo llegar | "Mañana 7:40, lleva cédula y autorización" |
+| Examen | el día antes (ayuno, orden) y cuando llega el resultado | "Mañana en ayunas desde las 10 p. m." |
+| Control y vacunas | control crónico, chequeo anual, refuerzos | "Te toca control de presión este mes" |
+| Pagos y trámites | cuota moderadora antes de la cita; plazos de PQRS y reembolsos | "La EPS tiene hasta el 30 para responder tu PQRS" |
+| Novedades de la EPS | cambio de farmacia, medicamento escaso (INVIMA) | "Desde el 1, Sanitas entrega en Colsubsidio Calle 26" |
+
+**Canales:** aviso del celular (funciona sin internet), la burbuja que habla, resumen diario a las 7 a. m. ("hoy tienes 3 cosas"), WhatsApp de la asistente (v1.5) y copia al cuidador si la persona lo permite.
+**Reglas:** máximo 3 avisos importantes al día para no cansar; los de medicamento nunca se silencian solos; todo se puede posponer por voz ("recuérdamelo en una hora").
+
+### Charlas (generar conocimiento)
+- Cada documento nuevo trae una **charla de 30 a 60 segundos** en voz: qué es, para qué sirve el medicamento o el examen, qué cuidar y qué sigue. Sin tecnicismos ni diagnósticos.
+- **Charlas por tema:** qué es una autorización, PBS y MIPRES, cómo reclamar un medicamento pendiente, cómo pedir un reembolso, y las enfermedades crónicas que tiene la persona (presión, azúcar).
+- **Antes de cada cita:** "esto es lo que le vas a contar al médico".
+- Todo queda en la memoria: "¿qué me dijeron del losartán?" responde con lo guardado.
+
+### En el prototipo v6
+Botón **Avisos** con contador; pestaña Avisos con **Hecho** y **Escuchar**; sección **Charlas para ti**; cada foto crea de 1 a 4 avisos y una charla (la IA los genera; sin IA usa reglas por tipo); aviso de hoy al abrir; la IA crea avisos por voz ("recuérdame…").
