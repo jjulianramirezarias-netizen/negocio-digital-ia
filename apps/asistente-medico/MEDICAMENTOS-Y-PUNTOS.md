@@ -96,3 +96,73 @@ N = Nueva EPS, S = Sanitas, SU = Sura.
 - `datos/directorio-atencion.json`: 55 sedes (centros médicos Sanitas, IPS SURA, IPS primarias y oficinas de Nueva EPS) en Bogotá, Medellín, Cali, Barranquilla, Soledad, Bucaramanga, Cartagena y Cúcuta, más líneas de citas de Sanitas por ciudad.
 - **Profesionales:** ninguna EPS publica su lista de médicos. Fuentes: REPS (todas las IPS y profesionales independientes habilitados), ReTHUS (verificar a un médico) y el directorio PAC de Nueva EPS. La app arma "Mis médicos" sola, con cada foto de orden o fórmula.
 - **Siguiente para completarlo:** descargar el REPS completo (datos.gov.co / prestadores.minsalud.gov.co), filtrarlo por las ciudades principales y cruzarlo con la red de cada EPS. Esos dos sitios hay que agregarlos al entorno `negocio-digital-ia`.
+
+## Exámenes vs. medicamentos: a dónde voy (`datos/rutas.json`, 17-dic-2026)
+Para cada EPS y ciudad, `rutas.json` cubre 14 tipos: medicamentos PBS, no PBS/MIPRES, control especial, alto costo; laboratorio; imágenes; otras ayudas; medicina general; especialistas; urgencias; odontología; terapias; vacunación y trámites. Cada lugar trae dirección, teléfono, fuente, fecha y confianza, con los requisitos y canales de cita de cada EPS.
+**Regla general cuando no hay dato:** la orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria o pregunta por los canales de tu EPS.
+Se muestra el primer lugar de cada tipo; "—" significa que se aplica la regla general.
+
+| Ciudad | EPS | Laboratorio | Imágenes | Medicamentos PBS | Urgencias |
+|---|---|---|---|---|---|
+| Bogotá | Nueva EPS | — | — | Bienestar IPS Fontibón | — |
+| Bogotá | Sanitas | — | — | Colsubsidio Calle 26 | Centro Médico Kennedy |
+| Bogotá | Sura | Ayudas Diagnósticas SURA | Ayudas Diagnósticas SURA | SF Chapinero SURA | Hospital Clínica San Rafael |
+| Medellín | Nueva EPS | — | — | Colsubsidio Poblado | — |
+| Medellín | Sanitas | — | — | Ramédicas Cra 80 | — |
+| Medellín | Sura | Ayudas Diagnósticas SURA Los Almendros | Ayudas Diagnósticas SURA Los Almendros | Droguería Colsubsidio Gardel Plaza | IPS SURA Los Molinos |
+| Cali | Nueva EPS | — | — | Angiografía de Occidente IPS Capitolio | — |
+| Cali | Sanitas | — | — | Cafam Versalles | Centro Médico Calle 5E |
+| Cali | Sura | Ayudas Diagnósticas SURA | Ayudas Diagnósticas SURA | Cruz Verde Flora 52 | IPS SURA Paso Ancho |
+| Barranquilla | Nueva EPS | — | — | Propharmacy (subsidiado Atlántico) | — |
+| Barranquilla | Sanitas | — | — | ETICOS Alto Prado | — |
+| Barranquilla | Sura | Ayudas Diagnósticas SURA | Ayudas Diagnósticas SURA | Farmacia Sura | IPS SURA Altos del Prado |
+| Cartagena | Nueva EPS | — | — | — | — |
+| Cartagena | Sanitas | — | — | — | — |
+| Cartagena | Sura | Ayudas Diagnósticas SURA | Ayudas Diagnósticas SURA | Medicarte | Gestión Salud |
+| Bucaramanga | Nueva EPS | — | — | — | — |
+| Bucaramanga | Sanitas | — | — | Disfarma Mejoras Públicas (subsidiado) | — |
+| Bucaramanga | Sura | Ayudas Diagnósticas SURA | Ayudas Diagnósticas SURA | Punto Sura | Clínica Chicamocha |
+| Cúcuta | Nueva EPS | — | — | — | — |
+| Cúcuta | Sanitas | — | — | — | — |
+| Cúcuta | Sura | Instituto de Diagnóstico Médico Ayudas Diagnósticas SURA | Instituto de Diagnóstico Médico Ayudas Diagnósticas SURA | — | — |
+| Pereira | Nueva EPS | — | — | — | — |
+| Pereira | Sanitas | — | — | Disfarma Maraya | — |
+| Pereira | Sura | Ayudas Diagnósticas Colsubsidio | Ayudas Diagnósticas Colsubsidio | Caja Colombiana de Subsidio Familiar | Clínica Comfamiliar |
+| Manizales | Nueva EPS | — | — | — | — |
+| Manizales | Sanitas | — | — | Disfarma Edificio Tacuara | — |
+| Manizales | Sura | — | — | Caja Colombiana de Subsidio Familiar | Confamiliares Sede Clínica San Marcel |
+| Ibagué | Nueva EPS | — | — | Drogas La Rebaja | — |
+| Ibagué | Sanitas | — | — | Disfarma Arkacentro | — |
+| Ibagué | Sura | — | Idime | — | — |
+| Neiva | Nueva EPS | — | — | — | — |
+| Neiva | Sanitas | — | — | PAF Centro | — |
+| Neiva | Sura | — | — | — | — |
+| Santa Marta | Nueva EPS | — | — | — | — |
+| Santa Marta | Sanitas | — | — | ETICOS Quinta Avenida | — |
+| Santa Marta | Sura | — | Radioimágenes Radiólogos Asociados Instituto de Diagnóstico Médico Idime | Caja Colombiana de Subsidio Familiar | — |
+| Villavicencio | Nueva EPS | — | — | — | — |
+| Villavicencio | Sanitas | — | — | Droguerías Cafam | — |
+| Villavicencio | Sura | — | — | Caja Colombiana de Subsidio Familiar | — |
+| Popayán | Nueva EPS | — | — | — | — |
+| Popayán | Sanitas | — | — | — | — |
+| Popayán | Sura | Ayudas Diagnósticas SURA Centro de Estudios De | Ayudas Diagnósticas SURA Centro de Estudios De | Caja Colombiana de Subsidio Familiar | — |
+| Pasto | Nueva EPS | — | — | — | — |
+| Pasto | Sanitas | — | — | — | — |
+| Pasto | Sura | — | — | — | — |
+| Montería | Nueva EPS | — | — | — | — |
+| Montería | Sanitas | — | — | — | — |
+| Montería | Sura | Ayudas Diagnósticas SURA | Ayudas Diagnósticas SURA | Cruz Verde Place Mall Controlados | — |
+| Valledupar | Nueva EPS | — | — | — | — |
+| Valledupar | Sanitas | — | — | — | — |
+| Valledupar | Sura | — | — | — | — |
+| Armenia | Nueva EPS | — | — | — | — |
+| Armenia | Sanitas | — | — | — | — |
+| Armenia | Sura | Ayudas Diagnósticas SURA | Ayudas Diagnósticas SURA | Caja Colombiana de Subsidio Familiar | Clínica Central del Quindío |
+| Tunja | Nueva EPS | — | — | — | — |
+| Tunja | Sanitas | — | — | — | — |
+| Tunja | Sura | Carvajal Laboratorios | — | Caja Colombiana de Subsidio Familiar | Inversiones Médicas de Los Andes |
+
+- Sura: tiene lugar en 127 de 266 casillas (ciudad × tipo). Los datos salen de la cartilla ene-2026, que incluye red, urgencias 24 h y urgencias odontológicas nocturnas.
+- Nueva EPS tiene lugar en 12 casillas y Sanitas en 29; el resto queda con la regla general. Sus webs, y la de Cafam, bloquean las descargas automáticas (403 o verificación de navegador), y no se encontró una lista pública de 2026 de sus laboratorios o centros de imágenes.
+- `referencia_reps` lista laboratorios y centros de imágenes habilitados por ciudad (REPS). No confirma convenio con la EPS, por eso tiene confianza baja.
+
