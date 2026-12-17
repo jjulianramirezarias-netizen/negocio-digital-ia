@@ -38,5 +38,5 @@ Clara puede hacer el trámite **dentro de la app, en el portal real de la EPS, c
 - **Autorización de tercero** (camino 3): formato firmado y copia de la cédula, como lo piden las EPS en sus oficinas.
 - Buscar **alianzas** con las EPS (camino 2): Clara les baja llamadas y filas, y eso es un argumento de venta.
 
-## En el prototipo (siguiente paso, si se aprueba)
-Una pantalla de simulación del portal: Clara llena los campos, adjunta la orden y pregunta "¿Lo envío?". No conecta con la EPS real.
+## En el prototipo v11 (hecho)
+Pantalla **simulada** del portal. Se abre por voz ("pídeme la autorización de la radiografía en el portal") o con los botones de Órdenes y Autorizaciones. El recorrido: ingreso con usuario y clave (la escribe la persona) ➜ código por mensaje ➜ Clara llena 7 campos en vivo (documento, servicio, código CUPS, diagnóstico, orden adjunta y observaciones) ➜ "¿Lo envío?" ➜ radicado ➜ se guarda en Autorizaciones y crea avisos para revisar a los 3 y a los 5 días. No conecta con la EPS real.

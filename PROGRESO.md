@@ -29,3 +29,4 @@
 - 2026-12-17: Clara = ASISTENTE de salud (no médica ni enfermera), modo charla, regla de veracidad (no inventa; busca en fuentes oficiales o dice que no está segura).
 - 2026-12-17: Julián aprobó el nombre CLARA (definitivo).
 - 2026-12-17: PORTALES-EPS.md: cómo Clara pide citas/autorizaciones en los portales. Recomendado v1: copiloto en navegador dentro de la app (la persona inicia sesión y confirma; Clara llena y adjunta; no se guardan claves en servidor). v1.5 gestión con autorización firmada; v2 API por alianza con EPS; NO robot con clave guardada. Pendiente: simulación en prototipo si Julián aprueba.
+- 2026-12-17 (v11): simulación del copiloto de portal EPS en el prototipo (login ➜ código ➜ Clara llena 7 campos ➜ confirmación ➜ radicado ➜ Autorizaciones + avisos 3 y 5 días). Herramienta tramite_portal; botones en Órdenes/Autorizaciones.
