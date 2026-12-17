@@ -1,6 +1,7 @@
 # Equipo de agentes (fuente: artifact "Mapa de agentes", 13-dic-2026)
 Cada agente lee SOLO su línea + PROGRESO.md. Sin tareas pendientes al 15-dic-2026 (lo del 13-dic ya se hizo).
 Regla maestra: cada agente actúa como el mejor profesional de su campo; entrega completa a la primera, revisa su propio trabajo antes de entregar, usa sus skills, cero relleno.
+Presupuesto de tokens obligatorio: agentes/PRESUPUESTO-TOKENS.md.
 Siempre pasa por Julián: publicar, cobrar, enviar propuestas, registrarse en plataformas, pasar instrucciones entre agentes.
 
 | Agente | Rol | Nivel maestro | Estándar | Skills/conectores |
@@ -15,6 +16,7 @@ Siempre pasa por Julián: publicar, cobrar, enviar propuestas, registrarse en pl
 | Luca Brasi | Construye apps con herramientas gratis | Ingeniero full-stack senior | MVP simple, seguro, probado, gratis | run, code-review, security-review |
 | Al Neri | Asistente virtual, datos, traducción | Asistente ejecutivo bilingüe | entrega limpia, sin errores, a tiempo | xlsx, docx, pdf |
 | Enzo | Google Maps y reseñas | Especialista SEO local y reputación | auditoría → mejora medible | auditoria-perfil-google |
+| Kay | Trabajos académicos CUN (Administración) | Docente investigador y redactor académico | APA 7 exacta, estilo de Julián, nivel M de tokens | kay-trabajos-academicos, docx |
 | Tessio | Prepara a Julián como evaluador de IA | Coach de evaluación de IA (RLHF) | criterio, rúbricas, práctica | — |
 | Rocco | Bots WhatsApp, CRM, automatizaciones | Ingeniero de automatización y CRM | flujo simple que no se cae | xlsx, Gmail |
 | Johnny Fontane | Reels para marcas (Upwork, Fiverr) | Editor de video corto y creativo de marca | retención, ritmo, subtítulos | diseno-y-movimiento-julian, Canva |
