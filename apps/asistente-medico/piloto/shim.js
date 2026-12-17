@@ -75,7 +75,7 @@ function makeRecorderDictation(){
     timer=setInterval(()=>{if(!an||paused)return;an.getFloatTimeDomainData(buf);let e=0;for(const x of buf)e+=x*x;const rms=Math.sqrt(e/buf.length);
       if(rms>0.025){loud++;quiet=0}else{quiet++;loud=0}
       if(!talking&&loud>=3){talking=true;chunks=[];rec=new MediaRecorder(stream,mime?{mimeType:mime}:{});rec.ondataavailable=ev=>ev.data.size&&chunks.push(ev.data);rec.onstop=send;rec.start();emit('p',{text:'…'})}
-      if(talking&&(quiet>=22||(rec&&Date.now()-rec._t>20000))){talking=false;try{rec.stop()}catch(e){}}
+      if(talking&&(quiet>=14||(rec&&Date.now()-rec._t>20000))){talking=false;try{rec.stop()}catch(e){}}
       if(rec&&!rec._t)rec._t=Date.now();
     },50);
     emit('s',{state:'listening'});}
