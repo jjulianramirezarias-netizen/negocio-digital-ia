@@ -56,6 +56,8 @@ button:focus-visible,select:focus-visible,label:focus-within{outline:3px solid #
 .ok{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
 .ok button,.ok select{border:0;border-radius:10px;padding:6px 12px;min-height:40px;font-weight:600;cursor:pointer;flex:none}
 .ok button{background:#8fe3dc;color:#0a1413}
+.aist{display:block;font-size:12px;font-weight:600;color:var(--mut)}.aist.on{color:#1f8a4c}.aist.off{color:var(--red)}
+.fix{display:block;margin:8px auto;border:0;border-radius:999px;background:var(--red);color:#fff;font-weight:700;min-height:44px;padding:0 16px;cursor:pointer}
 .bell{border:0;background:var(--soft);color:var(--ink);border-radius:999px;padding:6px 12px;min-height:40px;font-weight:600;cursor:pointer}.bell b{background:var(--red);color:#fff;border-radius:999px;padding:0 7px;margin-left:4px;font-size:13px}
 .nt{border-left:4px solid var(--teal);border-radius:12px;background:var(--soft);padding:10px 12px;margin-bottom:8px}.nt.hoy{border-color:var(--red)}.nt.done{opacity:.55}.nt small{color:var(--mut);display:block}.nt .ok{margin-top:6px}
 .orbwrap{position:sticky;top:0;z-index:2;display:grid;place-items:center;padding:6px 0 10px;background:var(--app);box-shadow:0 10px 12px -8px var(--app);margin-bottom:6px}
@@ -107,11 +109,11 @@ input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
     <h1>Clara, tu asistente de salud</h1>
     <p>Le tomas foto a la orden, la fórmula o el resultado. El asistente la lee, la guarda en la pestaña correcta y te dice dónde ir: tu IPS, tu oficina de la EPS y la farmacia con su dirección.</p>
     <p>Elige EPS y ciudad arriba del teléfono. En Resumen fijas tu oficina principal. Cada pestaña tiene su botón para tomar foto.</p>
-    <small>Prototipo v11: Clara pide autorizaciones y citas en el portal de la EPS contigo (simulación). Clara es una IA; si algo no está en la app, lo busca en la web y te muestra las fuentes. Toca una vez el círculo con la cruz roja y la conversación queda abierta: le hablas, ella lleva la app a lo que pediste y el círculo se va a la esquina, escuchando. Tócalo otra vez para cerrar. Conversación abierta como un chat (escribe o habla); toca la burbuja y habla (micrófono), ella te responde con voz de mujer y hace lo que pides; la foto (o el pantallazo de WhatsApp de la EPS) la lee la IA, cada foto crea sus avisos y una charla que te explica todo, y los trámites por WhatsApp te los deja listos para un toque. Las direcciones salen de la base investigada (dic-2026). Citas, fórmulas y médicos son de ejemplo. </small>
+    <small>Prototipo v12: arriba dice si la IA está activa; si no, toca "Activar la IA y el micrófono" (funciona en Chrome o en la app de escritorio de Claude). Voz en español latino neutro. v11: Clara pide autorizaciones y citas en el portal de la EPS contigo (simulación). Clara es una IA; si algo no está en la app, lo busca en la web y te muestra las fuentes. Toca una vez el círculo con la cruz roja y la conversación queda abierta: le hablas, ella lleva la app a lo que pediste y el círculo se va a la esquina, escuchando. Tócalo otra vez para cerrar. Conversación abierta como un chat (escribe o habla); toca la burbuja y habla (micrófono), ella te responde con voz de mujer y hace lo que pides; la foto (o el pantallazo de WhatsApp de la EPS) la lee la IA, cada foto crea sus avisos y una charla que te explica todo, y los trámites por WhatsApp te los deja listos para un toque. Las direcciones salen de la base investigada (dic-2026). Citas, fórmulas y médicos son de ejemplo. </small>
   </section>
 
   <div class="phone">
-    <header><b>Hola, Rosa</b><button class="bell" data-t="avi" id="bell" aria-label="Avisos">Avisos <b id="nb">0</b></button></header>
+    <header><b>Hola, Rosa <span id="aist" class="aist">IA: revisando…</span></b><button class="bell" data-t="avi" id="bell" aria-label="Avisos">Avisos <b id="nb">0</b></button></header>
     <div class="sel">
       <select id="eps" aria-label="Tu EPS"></select>
       <select id="city" aria-label="Tu ciudad"></select>
@@ -197,7 +199,7 @@ function render(){
  {const m=$('mini');if(!m.innerHTML)m.innerHTML=ORBSVG;const was=!m.hidden;m.hidden=S.tab==='chat';if(!m.hidden&&!was){m.classList.remove('fly');void m.offsetWidth;m.classList.add('fly')}}
  $('nb').textContent=S.notifs.filter(n=>!n.done).length;
  if(S.tab==='chat'){
-  $('view').innerHTML=`<div class="orbwrap"><button class="orb ${S.orb||''}" id="orb" aria-label="Hablar con la asistente">${ORBSVG}</button><div class="orbtxt" id="orbtxt">${esc(S.orbTxt||'Soy Clara. Tócame y háblame')}</div></div><div class="log">${S.log.map(m=>`<div class="msg ${m.r}">${m.r==='act'?'✓ ':''}${esc(m.t)}${m.src&&m.src.length?`<div style="font-size:13px;margin-top:6px">Fuentes: ${m.src.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a>`).join(' · ')}</div>`:''}</div>`).join('')}</div>${S.wa?waBox():''}`;
+  $('view').innerHTML=`${!AI&&S.aiReady?'<button class="fix" id="fixai">Activar la IA y el micrófono</button>':''}<div class="orbwrap"><button class="orb ${S.orb||''}" id="orb" aria-label="Hablar con la asistente">${ORBSVG}</button><div class="orbtxt" id="orbtxt">${esc(S.orbTxt||'Soy Clara. Tócame y háblame')}</div></div><div class="log">${S.log.map(m=>`<div class="msg ${m.r}">${m.r==='act'?'✓ ':''}${esc(m.t)}${m.src&&m.src.length?`<div style="font-size:13px;margin-top:6px">Fuentes: ${m.src.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a>`).join(' · ')}</div>`:''}</div>`).join('')}</div>${S.wa?waBox():''}`;
   const v=$('view');v.scrollTop=v.scrollHeight;return;
  }
  if(S.tab==='avi'){
@@ -219,11 +221,18 @@ function render(){
 }
 /* ---------- Voz de mujer: Claude TTS si está, si no la voz femenina del navegador ---------- */
 let TTS=null,DICT=null,AI=null;
-(async()=>{try{TTS=await window.claude?.use?.('tts');TTS?.onState?.(({state})=>{if(state==='speaking')setOrb('speak');else{S.speaking=0;setOrb('')}})}catch(e){}})();
+(async()=>{try{TTS=await window.claude?.use?.('tts');try{const ls=await TTS?.languages?.();if(ls&&ls.includes('es'))S.lang='es-MX'}catch(e){}TTS?.onState?.(({state})=>{if(state==='speaking')setOrb('speak');else{S.speaking=0;setOrb('')}})}catch(e){}})();
 (async()=>{try{DICT=await window.claude?.use?.('dictation');if(DICT){DICT.onPartial(({text})=>show(`<em>Tú:</em> ${esc(text)}…`));DICT.onFinal(({text})=>{if(S.speaking)return;if(text.trim())ask(text.trim())});DICT.onState(({state})=>{const on=state==='listening'||state==='starting';S.live=on;$('bubble').classList.toggle('on',on);setOrb(S.speaking?'speak':'')})}}catch(e){}})();
-(async()=>{try{AI=await window.claude?.use?.('sample')}catch(e){}})();
+(async()=>{try{AI=await window.claude?.use?.('sample')}catch(e){}S.aiReady=true;aiStatus()})();
+setTimeout(()=>{if(!S.aiReady)aiStatus()},4000);
+async function aiStatus(){const el=$('aist');if(!el)return;let st='';try{const P=await window.claude?.use?.('permissions');if(P)st=await P.state('sample')}catch(e){}
+ if(AI&&st!=='denied'){el.textContent='IA: activa'+(st==='prompt'?' (acepta el permiso la primera vez)':'');el.className='aist on'}
+ else{el.textContent=!window.claude?'IA: no disponible aquí (modo básico)':st==='denied'?'IA: permiso negado':'IA: no disponible aquí (modo básico)';el.className='aist off'}
+ S.aiNote=el.textContent;if(S.tab==='chat')render()}
+async function activarIA(){try{const P=await window.claude?.use?.('permissions');if(P){const r=await P.request(['sample','dictation','tts']);if(r.sample==='denied'&&P.manage)await P.manage().catch(()=>{})}}catch(e){}aiStatus()}
+const LATAM=/^es[-_](MX|US|419|CO|AR|CL|PE|VE|EC|UY|PY|BO|CR|PA|DO|GT|HN|NI|SV|PR|CU)/i;
 const FEM=/paulina|m[oó]nica|helena|sabina|dalia|salome|elvira|laura|lucia|luc[ií]a|paloma|camila|female|mujer|google espa/i;
-function femaleVoice(){try{const v=speechSynthesis.getVoices().filter(v=>/^es/i.test(v.lang));return v.find(x=>/CO/.test(x.lang)&&FEM.test(x.name))||v.find(x=>FEM.test(x.name))||v[0]}catch(e){}}
+function femaleVoice(){try{const v=speechSynthesis.getVoices().filter(v=>/^es/i.test(v.lang)&&!/es[-_]ES/i.test(v.lang));const L=v.filter(x=>LATAM.test(x.lang));return L.find(x=>/MX|US|419/i.test(x.lang)&&FEM.test(x.name))||L.find(x=>FEM.test(x.name))||L.find(x=>/MX|US|419/i.test(x.lang))||L[0]||v[0]}catch(e){}}
 function srcBox(){if(!S.src||!S.src.length)return '';return `<div style="font-size:13px;margin-top:6px">Fuentes: ${S.src.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener" style="color:#8fe3dc">${esc(s.title||s.url)}</a>`).join(' · ')}</div>`}
 function waBox(){if(!S.wa)return srcBox();return srcBox()+`<div class="ok"><a class="wa" href="${esc(S.wa.u)}" target="_blank" rel="noopener">Abrir WhatsApp con el mensaje listo</a></div><div style="font-size:14px;opacity:.85;margin-top:6px">Mensaje: ${esc(S.wa.m)}</div>`}
 const ORBSVG=`<svg viewBox="0 0 168 168"><g class="r3" fill="none" stroke="#0d6b66" stroke-opacity=".35" stroke-width="1.5"><circle cx="84" cy="84" r="81" stroke-dasharray="2 6"/></g><g class="r1" fill="none" stroke="#14a89a" stroke-width="4" stroke-linecap="round"><circle cx="84" cy="84" r="72" stroke-dasharray="70 40 20 40 110 60"/></g><g class="r2" fill="none" stroke="#0d6b66" stroke-width="2.5"><circle cx="84" cy="84" r="62" stroke-dasharray="30 14 8 14"/></g><g class="core"><circle cx="84" cy="84" r="50" fill="none" stroke="#2ad4c4" stroke-opacity=".6" stroke-width="1.5"/></g></svg><svg class="cross" viewBox="0 0 44 44" style="position:relative;width:54px;height:54px;inset:auto"><rect x="15" y="4" width="14" height="36" rx="3" fill="#e5383b"/><rect x="4" y="15" width="36" height="14" rx="3" fill="#e5383b"/></svg>`;
@@ -232,10 +241,10 @@ function show(html){$('sub').hidden=!S.cc||(S.tab==='chat'&&!S.portal);$('sub').
 function speak(t,extra=''){
  S.speaking=1;clearTimeout(S.spT);S.spT=setTimeout(()=>{S.speaking=0;setOrb('')},Math.min(20000,1500+t.length*70));
  show(`<em>Clara:</em> ${esc(t)}${extra}`);
- if(TTS){TTS.speak(t,{voice:'airy',language:'es-CO',rate:0.97}).catch(()=>browserSay(t));return}
+ if(TTS){TTS.speak(t,{voice:'airy',language:S.lang||'es-MX',rate:0.97}).catch(()=>browserSay(t));return}
  browserSay(t);
 }
-function browserSay(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='es-CO';const v=femaleVoice();if(v)u.voice=v;u.onstart=()=>setOrb('speak');u.onend=()=>{S.speaking=0;setOrb('')};u.rate=.96;u.pitch=1.08;speechSynthesis.speak(u)}catch(e){}}
+function browserSay(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=(femaleVoice()||{}).lang||'es-MX';const v=femaleVoice();if(v)u.voice=v;u.onstart=()=>setOrb('speak');u.onend=()=>{S.speaking=0;setOrb('')};u.rate=.96;u.pitch=1.08;speechSynthesis.speak(u)}catch(e){}}
 /* ---------- Cerebro: Claude con herramientas que ejecutan en la app ---------- */
 const today=()=>{const d=new Date(),p=n=>String(n).padStart(2,'0');return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`};
 const ACT={abrir_pestana:i=>'Abrí '+tabName(i.tab),agregar_registro:i=>'Guardé en '+tabName(i.tab)+': '+i.titulo,elegir_oficina:i=>'Fijé tu '+({ips:'centro médico',of:'oficina',far:'farmacia'})[i.tipo],cambiar_eps_ciudad:i=>'Cambié '+[i.eps&&EPS[i.eps]?.n,i.ciudad].filter(Boolean).join(' · '),donde_ir:i=>'Busqué a dónde ir: '+(RT[i.tipo]||i.tipo),crear_aviso:i=>'Creé un aviso: '+i.cuando,preparar_whatsapp:i=>'Dejé listo el WhatsApp: '+i.tramite,buscar_en_web:i=>'Busqué en la web: '+i.pregunta,tramite_portal:i=>'Abrí el portal de la EPS: '+(i.tipo==='cita'?'cita':'autorización')};
@@ -253,7 +262,7 @@ const TOOLS=[
 TOOLS.forEach(t=>{const f=t.execute;t.execute=(i,c)=>{const r=f(i,c);try{S.log.push({r:'act',t:(ACT[t.name]||(()=>t.name))(i)})}catch(e){}return r}});
 function context(){
  const e=EPS[S.eps],lst=k=>list(k).map((p,i)=>`${i}. ${p.n}${p.d?' ('+p.d+')':''}${p.t?' ['+p.t+']':''}`).join('; ')||'sin datos';
- return `Eres Clara, asistente de salud de Rosa: una IA de acompañamiento, por voz, en Colombia. NO eres médica ni enfermera: eres una asistente. Si te preguntan, dilo con naturalidad. Hablas siempre en modo charla: como una conversación tranquila entre dos personas, cálida y cercana. VERACIDAD: solo das datos verdaderos y comprobables; si no estás segura o no está en la app, buscas en la web o dices 'no estoy segura, déjame averiguarlo' y nunca inventas direcciones, fechas, normas ni cifras. Para síntomas, diagnósticos o dosis, remites a su médico. Hablas como una mujer cálida y paisa-neutra: frases naturales, de tú, sin listas ni símbolos, en español colombiano. Es una conversación abierta: si la persona quiere conversar, contar cómo se siente o entender algo, conversa con calma y empatía, pregunta y explica (hasta 6 frases); si pide una tarea, hazla y responde corto (1-3 frases). Recuerda lo hablado antes en esta conversación. Si la respuesta no está en los datos de la app (normas, medicamentos en general, trámites, noticias de su EPS, qué significa un término), usa buscar_en_web con una pregunta general, sin nombres, cédulas ni datos personales, y responde con lo encontrado mencionando de dónde sale. Haces las cosas con tus herramientas en vez de explicar cómo hacerlas. Para pedir autorizaciones o citas usa primero tramite_portal (copiloto en el portal); si la persona prefiere WhatsApp, usa preparar_whatsapp. Para exámenes y medicamentos usa donde_ir y di el lugar exacto y la dirección (no confundas: laboratorio e imágenes van a ayudas diagnósticas; medicamentos a la farmacia del tipo que corresponda). Nunca diagnosticas, recetas ni cambias dosis; ante síntomas de alarma dices que llame al 123 o vaya a urgencias. Si falta un dato para hacer algo, pregúntalo en una frase.
+ return `Eres Clara, asistente de salud de Rosa: una IA de acompañamiento, por voz, en Colombia. NO eres médica ni enfermera: eres una asistente. Si te preguntan, dilo con naturalidad. Hablas siempre en modo charla: como una conversación tranquila entre dos personas, cálida y cercana. VERACIDAD: solo das datos verdaderos y comprobables; si no estás segura o no está en la app, buscas en la web o dices 'no estoy segura, déjame averiguarlo' y nunca inventas direcciones, fechas, normas ni cifras. Para síntomas, diagnósticos o dosis, remites a su médico. Hablas como una mujer cálida, en español latinoamericano neutro (sin acento ni modismos de España ni regionales; usa "tú", nunca "vosotros"): frases naturales, de tú, sin listas ni símbolos, en español latinoamericano neutro. Es una conversación abierta: si la persona quiere conversar, contar cómo se siente o entender algo, conversa con calma y empatía, pregunta y explica (hasta 6 frases); si pide una tarea, hazla y responde corto (1-3 frases). Recuerda lo hablado antes en esta conversación. Si la respuesta no está en los datos de la app (normas, medicamentos en general, trámites, noticias de su EPS, qué significa un término), usa buscar_en_web con una pregunta general, sin nombres, cédulas ni datos personales, y responde con lo encontrado mencionando de dónde sale. Haces las cosas con tus herramientas en vez de explicar cómo hacerlas. Para pedir autorizaciones o citas usa primero tramite_portal (copiloto en el portal); si la persona prefiere WhatsApp, usa preparar_whatsapp. Para exámenes y medicamentos usa donde_ir y di el lugar exacto y la dirección (no confundas: laboratorio e imágenes van a ayudas diagnósticas; medicamentos a la farmacia del tipo que corresponda). Nunca diagnosticas, recetas ni cambias dosis; ante síntomas de alarma dices que llame al 123 o vaya a urgencias. Si falta un dato para hacer algo, pregúntalo en una frase.
 Hoy: ${today()}. EPS: ${e.n} (línea ${e.tel}${e.wa?', WhatsApp '+e.wa:''}). Ciudad: ${S.city}.
 Oficina principal: IPS=${addr(pick('ips'))}; oficina EPS=${addr(pick('of'))}; farmacia=${addr(pick('far'))}.
 Centros médicos: ${lst('ips')}. Oficinas EPS: ${lst('of')}. Farmacias: ${lst('far')}.
@@ -279,9 +288,10 @@ async function ask(q){
  S.chat.push({role:'user',content:q});S.chat=S.chat.slice(-20);
  const msgs=[{role:'user',content:context()},{role:'assistant',content:'Listo, te escucho.'},...S.chat];
  setOrb('think');const live={r:'a',t:'…'};S.log.push(live);if(inChat)render();
- try{const r=await AI(msgs,{tools:TOOLS,modelTier:'default',cache:false,onText:({text})=>{live.t=text;if(S.tab==='chat'||inChat){const m=document.querySelectorAll('.msg.a');if(m.length)m[m.length-1].textContent=text}}});
-  const t=(r.text||'').trim()||'Listo.';S.log.splice(S.log.indexOf(live),1);S.chat.push({role:'assistant',content:t});done(t)}
- catch(e){S.log.splice(S.log.indexOf(live),1);const r=R.find(([re])=>re.test(q));done(r?r[1]():'Perdón, no te entendí bien. ¿Me lo repites?')}
+ const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),45000);
+ try{const r=await AI(msgs,{signal:ctl.signal,tools:TOOLS,modelTier:'default',cache:false,onText:({text})=>{live.t=text;if(S.tab==='chat'||inChat){const m=document.querySelectorAll('.msg.a');if(m.length)m[m.length-1].textContent=text}}});
+  clearTimeout(to);const t=(r.text||'').trim()||'Listo.';S.log.splice(S.log.indexOf(live),1);S.chat.push({role:'assistant',content:t});done(t)}
+ catch(e){clearTimeout(to);S.log.splice(S.log.indexOf(live),1);const c=e?.code;const why=c==='not_granted'?'No tengo permiso para usar la IA: toca "Activar la IA".':c==='rate_limited'?'Estoy recibiendo muchas preguntas, intenta en un minuto.':ctl.signal.aborted?'La IA se demoró demasiado.':'';const r=R.find(([re])=>re.test(q));setOrb('');done((why?why+' ':'')+(r?r[1]():'Mientras tanto te ayudo en modo básico: pregúntame por tus citas, medicamentos o avisos.'))}
 }
 /* ---------- Fotos: la IA lee y decide la pestaña ---------- */
 async function analyze(files,forced){
@@ -339,6 +349,7 @@ function portalStep(p){
 }
 /* ---------- Eventos ---------- */
 document.addEventListener('click',e=>{
+ if(e.target.id==='fixai'){activarIA();return}
  const pp=e.target.closest('[data-p]');if(pp){portalStep(pp.dataset.p);return}
  const op=e.target.closest('[data-portal]');if(op){openPortal(op.dataset.portal);return}
  if(e.target.closest('#orb,#mini')){$('bubble').onclick();return}
