@@ -919,26 +919,28 @@
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Salutem",
-   "direccion": "Albergue Calle 36 # 65D-61, Barrio Conquistadores",
+   "direccion": "Calle 36 # 65D-61, Barrio Conquistadores",
    "telefono": "604 448 4038 - 487 2431 - 311 305 3011",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Medmicro",
-   "direccion": "Vía Las Palmas, Lemont 1, Casa 12",
+   "direccion": "Kilómetro 15, 750 Metros / Vía las Palmas, Lemont 1, Casa 12",
    "telefono": "311 263 0103",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
-   "confianza": "alta",
-   "nota": ""
+   "confianza": "baja",
+   "nota": "verificar",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -984,13 +986,14 @@
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Emermédica",
-   "direccion": "Ambulancias Carrera 47A # 5-100",
+   "direccion": "Carrera 47A # 5-100",
    "telefono": "604 448 7911",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -1088,13 +1091,14 @@
    "ciudad": "Bogotá",
    "tipo": "IPS red SURA",
    "nombre": "Global Life Ambulancias",
-   "direccion": "672 Calle 163 # 16C-62 314",
+   "direccion": "Calle 163 # 16C-62",
    "telefono": "2844 - 320 833 8193 - 397 9941 - 321 209 3808",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -1184,8 +1188,9 @@
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
-   "confianza": "alta",
-   "nota": ""
+   "confianza": "baja",
+   "nota": "verificar",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -1210,8 +1215,9 @@
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
-   "confianza": "alta",
-   "nota": ""
+   "confianza": "baja",
+   "nota": "verificar",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -1491,13 +1497,14 @@
    "ciudad": "Barranquilla",
    "tipo": "IPS red SURA",
    "nombre": "Laboratorio Cardiovascular",
-   "direccion": "Consultorio 503",
+   "direccion": "Carrera 49C # 80-125, Consultorio 503 315 630",
    "telefono": "350 485 9915",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -1595,26 +1602,28 @@
    "ciudad": "Cartagena",
    "tipo": "IPS red SURA",
    "nombre": "Health Cars",
-   "direccion": "Díazgranados # 29 - 122, Piedra de Bolívar",
+   "direccion": "Calle César Díazgranados # 29 - 122, Piedra de Bolívar",
    "telefono": "304 539 8280",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Cartagena",
    "tipo": "IPS red SURA",
    "nombre": "Idimag Paramédicos",
-   "direccion": "Calle 31 # 58-38, Local 1, Avenida Pedro de Heredia",
+   "direccion": "Calle 31 # 58-38, Local 1",
    "telefono": "8998 - 320 347 7503",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -1865,16 +1874,17 @@
   },
   {
    "eps": "sura",
-   "ciudad": "Santa Marta",
+   "ciudad": "Cali",
    "tipo": "IPS red SURA",
    "nombre": "Asociados",
-   "direccion": "Calle 22 # 13-84",
+   "direccion": "Calle 9 C # 50-25, Piso 4, Consultorio 402",
    "telefono": "436 5159, OPCIÓN 1",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -1912,8 +1922,9 @@
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
-   "confianza": "alta",
-   "nota": ""
+   "confianza": "baja",
+   "nota": "verificar",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -1933,221 +1944,238 @@
    "ciudad": "Armenia",
    "tipo": "IPS red SURA",
    "nombre": "Cedicaf",
-   "direccion": "Calle 2 Norte Barrio Alcázar",
+   "direccion": "Calle 2 Norte # 12-32, Barrio Alcázar",
    "telefono": "606 736 2888",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad # 12-32,"
+   "nota": "Complejidad # 12-32,",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Armenia",
    "tipo": "IPS SURA (propia)",
    "nombre": "Ayudas Diagnósticas SURA",
-   "direccion": "Carrera 14 # Piso 2 Centro Mocawa",
+   "direccion": "Carrera 14 # 9 Norte-16, Piso 2 Centro Comercial Mocawa",
    "telefono": "01 8000 517 736",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad 9 norte-16, comercial"
+   "nota": "Complejidad 9 norte-16, comercial",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Armenia",
    "tipo": "IPS red SURA",
    "nombre": "Calculaser",
-   "direccion": "Carrera 12 # Consultorios Clínica del Café",
+   "direccion": "Carrera 12 # 0-75, Consultorios 513 y 514, Clínica del Café",
    "telefono": "300 913 7999",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad 0-75, 513 y 514,"
+   "nota": "Complejidad 0-75, 513 y 514,",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Armenia",
    "tipo": "IPS red SURA",
    "nombre": "Cardiogroup del Quindío",
-   "direccion": "Carrera 13 # Piso 1",
+   "direccion": "Carrera 13 # 1 Norte-35, Piso 1",
    "telefono": "300 822 3312",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad 1 norte-35,"
+   "nota": "Complejidad 1 norte-35,",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Armenia",
    "tipo": "IPS red SURA",
    "nombre": "Cemde Programa Obesidad",
-   "direccion": "Carrera 14 # Interior 103, Comercial",
+   "direccion": "Carrera 14 # 9 Norte-16, Interior 103, Centro Comercial",
    "telefono": "606 347 0100",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad 9 norte-16, centro"
+   "nota": "Complejidad 9 norte-16, centro",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Armenia",
    "tipo": "IPS red SURA",
    "nombre": "Estudios Oftalmológicos",
-   "direccion": "Carrera 12 # Piso 3, Edificio",
+   "direccion": "Carrera 12 # 0 Norte-22, 310 Piso 3, Edificio Medsalud",
    "telefono": "315 7384, OPCIÓN 1",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad 0 norte-22, 310 medsalud"
+   "nota": "Complejidad 0 norte-22, 310 medsalud",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Armenia",
    "tipo": "IPS red SURA",
    "nombre": "Fundación Alejandro Londoño",
-   "direccion": "Carrera 15 #",
+   "direccion": "Carrera 15 # 1 Norte-49",
    "telefono": "606 731 4370",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad 1 norte-49"
+   "nota": "Complejidad 1 norte-49",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Armenia",
    "tipo": "IPS red SURA",
    "nombre": "Gamanuclear",
-   "direccion": "Piso 2",
+   "direccion": "Calle 17 # 11-70, Local 01, 316 778 Piso 2",
    "telefono": "9703 - 333 033 3353",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad 316 778"
+   "nota": "Complejidad 316 778",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Armenia",
    "tipo": "IPS red SURA",
    "nombre": "Instituto de Diagnóstico Médico Idime",
-   "direccion": "Carrera 19 #",
+   "direccion": "Carrera 19 # 2 Norte-38",
    "telefono": "606 735 8282",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad 2 norte-38"
+   "nota": "Complejidad 2 norte-38",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Armenia",
    "tipo": "IPS red SURA",
    "nombre": "Laboratorio Clínico Patológico Rita María Páez",
-   "direccion": "Carrera 13 # Consultorio",
+   "direccion": "Carrera 13 # 1 Norte-35, Consultorio 507",
    "telefono": "731 8911 - 300 551 6321",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad 1 norte-35, 606 507"
+   "nota": "Complejidad 1 norte-35, 606 507",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Armenia",
    "tipo": "IPS red SURA",
    "nombre": "Neuroconexión",
-   "direccion": "Carrera 14 #",
+   "direccion": "Carrera 14 # 18 Norte-40",
    "telefono": "315 553 1103",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad 18 norte-40"
+   "nota": "Complejidad 18 norte-40",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Armenia",
    "tipo": "IPS red SURA",
    "nombre": "Radiologos Asociados",
-   "direccion": "Carrera 12 # Local 101 y 102, Uninorte",
+   "direccion": "Carrera 12 # 1A Norte-20, Local 101 y 102, Edificio Uninorte",
    "telefono": "606 735 7357",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad 1a norte-20, edificio"
+   "nota": "Complejidad 1a norte-20, edificio",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Armenia",
    "tipo": "IPS red SURA",
    "nombre": "Riesgo de Fractura",
-   "direccion": "Calle 1A Norte 36, Edificio Uninorte, Consultorio",
+   "direccion": "Calle 1A Norte # 12- 36, Edificio Uninorte, Consultorio",
    "telefono": "606 735 8142",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad # 12-"
+   "nota": "Complejidad # 12-",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Armenia",
    "tipo": "IPS red SURA",
    "nombre": "Unión de Cirujanos",
-   "direccion": "Carrera 23 Con Pisos 1 y 2",
+   "direccion": "Calle 1 A Norte # 12-36 Edificio Uninorte, Carrera 23 con Calle 46, Pisos 1 y 2",
    "telefono": "300 912 5123",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad calle 46,"
+   "nota": "Complejidad calle 46, Dirección vial tomada del REPS (corte mar-2026).",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Pereira",
    "tipo": "IPS red SURA",
    "nombre": "Calculaser",
-   "direccion": "Carrera 19 # Megacentro, Cirugía",
+   "direccion": "Carrera 19 # 12-50, Megacentro, Nivel Pp Cirugía",
    "telefono": "300 913 7999",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad 12-50, nivel pp"
+   "nota": "Complejidad 12-50, nivel pp",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Pereira",
    "tipo": "IPS red SURA",
    "nombre": "Cedicaf",
-   "direccion": "Carrera 15 # Los Alpes",
+   "direccion": "Carrera 15 # 13-28, los Alpes",
    "telefono": "606 340 2111",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad 13-28,"
+   "nota": "Complejidad 13-28,",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Pereira",
    "tipo": "IPS red SURA",
    "nombre": "Cemde Clínica de Obesidad",
-   "direccion": "Calle 15 # 13-110, Local 246, Centro Comercial Pereira",
+   "direccion": "Calle 15 # 13-110, Local 246, Centro Comercial Pereira Plaza",
    "telefono": "606 347 0100",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad plaza"
+   "nota": "Complejidad plaza",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -2167,39 +2195,42 @@
    "ciudad": "Pereira",
    "tipo": "IPS red SURA",
    "nombre": "Diagnóstico Vascular",
-   "direccion": "Carrera 19 # Torre 1, Consultorio",
+   "direccion": "Carrera 19 # 12-50, 316 0424 Torre 1, Consultorio 610 - 314",
    "telefono": "- 316 0422 - 316 0425 701 6373 - 324 332 9411",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad 12-50, 316 0424 610 - 314"
+   "nota": "Complejidad 12-50, 316 0424 610 - 314",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Pereira",
    "tipo": "IPS red SURA",
    "nombre": "Estudios Oftalmológicos",
-   "direccion": "Calle 14 # 23-105, Barrio Álamos",
+   "direccion": "Calle 14 # 23-105, 310 Barrio Álamos 333 033",
    "telefono": "315 7384, OPCIÓN 2",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad 310"
+   "nota": "Complejidad 310",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Pereira",
    "tipo": "IPS red SURA",
    "nombre": "Gamanuclear",
-   "direccion": "Carrera 14 #",
+   "direccion": "Carrera 14 # 11-27, Local 2 315",
    "telefono": "3353 - 315 302 1091 - 397 306 - 606 334 3599",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad 333 033 11-27, local 2 315"
+   "nota": "Complejidad 333 033 11-27, local 2 315",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -2232,13 +2263,14 @@
    "ciudad": "Pereira",
    "tipo": "IPS red SURA",
    "nombre": "Kinetika Sede Circunvalar",
-   "direccion": "Carrera 12 Bis # 12-52 321",
+   "direccion": "Carrera 12 Bis # 12-52",
    "telefono": "758 4481 - 301 297 8088",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -2518,13 +2550,14 @@
    "ciudad": "Cali",
    "tipo": "IPS red SURA",
    "nombre": "Centro de Estudios de Reumatología y Dermatología",
-   "direccion": "Carrera 37A # 5B5-96 350",
+   "direccion": "Carrera 37A # 5B5-96",
    "telefono": "854 1296 - 316 024 6437",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -2622,13 +2655,14 @@
    "ciudad": "Cali",
    "tipo": "IPS red SURA",
    "nombre": "Ángela María Jaramillo Merino",
-   "direccion": "Avenida 2C # 24 Norte-120 316",
+   "direccion": "Avenida 2C # 24 Norte-120",
    "telefono": "019 1542 - 316 019 1545",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -2674,13 +2708,14 @@
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Inbios",
-   "direccion": "Casas de Material Osteosíntesis Carrera 37 A # 15-24",
+   "direccion": "Carrera 37 A # 15-24",
    "telefono": "604 444 5913",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -2700,13 +2735,14 @@
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Drug Store",
-   "direccion": "Carrera 43 B # 14-51",
+   "direccion": "Carrera 43 B # 14-51, Oficina 712",
    "telefono": "5836, EXTENSIÓN 1801",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -2752,13 +2788,14 @@
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Mediimplantes",
-   "direccion": "Parque Industrial 1, Manzana C, Bodega 10",
+   "direccion": "Parque Industrial 1 / Manzana C, Bodega 10",
    "telefono": "607 676 1915",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
-   "confianza": "alta",
-   "nota": ""
+   "confianza": "baja",
+   "nota": "verificar",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -2804,13 +2841,14 @@
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Disortho",
-   "direccion": "Carrera 43 A # 19-49, Avenida El Poblado",
+   "direccion": "Carrera 43 A # 19-49",
    "telefono": "604 312 4444",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -2843,7 +2881,7 @@
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Ortomac",
-   "direccion": "Carrera 48 # 26 Sur-181, Centro Internacional Las Vegas",
+   "direccion": "Carrera 48 # 26 Sur-181, Centro Internacional las Vegas",
    "telefono": "332 0255 - 604 331 6505",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
@@ -3103,13 +3141,14 @@
    "ciudad": "Cali",
    "tipo": "IPS red SURA",
    "nombre": "Industrias Médicas Sampedro",
-   "direccion": "Calle 78 D Sur # 47 G-71 Centros Médicos",
+   "direccion": "Calle 78 D Sur # 47 G-71",
    "telefono": "602 301 3939",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -3142,20 +3181,21 @@
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Boston Medical Care",
-   "direccion": "Local 102, Almacentro",
+   "direccion": "Carrera 43 A # 34-95, Local 102, Almacentro",
    "telefono": "322 8858, OPCIÓN 1",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Cero 70",
-   "direccion": "Calle 2 Sur # 46-55, Local 52, Las Vegas",
+   "direccion": "Calle 2 Sur # 46-55, Local 52, las Vegas",
    "telefono": "604 448 6070",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
@@ -3480,13 +3520,14 @@
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Previnm",
-   "direccion": "Local 611, Centro Comercial Tranvía",
+   "direccion": "Calle 49 # 40-11, Local 611, Centro Comercial Tranvía",
    "telefono": "604 444 9286",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -3636,13 +3677,14 @@
    "ciudad": "Barranquilla",
    "tipo": "IPS red SURA",
    "nombre": "Cruz Roja Colombiana",
-   "direccion": "Calle 30, Diagonal Al Colegio Imen de Soledad",
+   "direccion": "Calle 65 No.34-33, Calle 30, Diagonal Al Colegio Imen de Soledad",
    "telefono": "5455 - 605 374 3252 - 605 374 3368",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "Dirección vial tomada del REPS (corte mar-2026).",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -3870,7 +3912,7 @@
    "ciudad": "Cartagena",
    "tipo": "IPS red SURA",
    "nombre": "Gestión Integral del Cuidado",
-   "direccion": "Centro Médico Los Ejecutivos # 58-38, Consultorio 408",
+   "direccion": "Centro Médico los Ejecutivos # 58-38, Consultorio 408",
    "telefono": "605 671 9589",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
@@ -3883,13 +3925,14 @@
    "ciudad": "Cartagena",
    "tipo": "IPS red SURA",
    "nombre": "Hola Doctor",
-   "direccion": "Calle 9 C Sur # 50 Ff-116",
+   "direccion": "Calle 9 C Sur # 50 Ff-116, Oficina 505",
    "telefono": "605 444 1814",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -3922,13 +3965,14 @@
    "ciudad": "Cartagena",
    "tipo": "IPS red SURA",
    "nombre": "Servicios Fonoaudiológicos del Caribe",
-   "direccion": "Barrio Santa Lucía, Manzana F, Lote 18",
+   "direccion": "Cra 2 No 8-146 Centro Comercial Bocagrande Local 2-13, Manzana F, Lote 18",
    "telefono": "311 425 7416",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "Dirección vial tomada del REPS (corte mar-2026).",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -4026,13 +4070,14 @@
    "ciudad": "Popayán",
    "tipo": "IPS red SURA",
    "nombre": "Wound Clinic",
-   "direccion": "Carrera 7 # 9 Norte-12, Local 1, Condominio Venecia",
+   "direccion": "Carrera 7 # 9 Norte-12, Local 1, Condominio Venecia 320 633",
    "telefono": "320 577 8655",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -4130,13 +4175,14 @@
    "ciudad": "Manizales",
    "tipo": "IPS red SURA",
    "nombre": "Instituto Caldense de Medicina del Dolor",
-   "direccion": "Carrera 23 B # 70-70, Barrio la Camelia Esquina",
+   "direccion": "Carrera 23 B # 70-70, Barrio la Camelia Esquina 312 895",
    "telefono": "333 602 5391",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -4221,13 +4267,14 @@
    "ciudad": "Manizales",
    "tipo": "IPS red SURA",
    "nombre": "Unidad de Salud Femenina Vascular y Perinatal",
-   "direccion": "Carrera 23 # 65 A-41, 314 3401688 Consultorio",
+   "direccion": "Carrera 23 # 65 A-41, 314 3401688 Consultorio 605",
    "telefono": "- 606 881 6444, EXTENSIÓN 0605",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -4273,13 +4320,14 @@
    "ciudad": "Montería",
    "tipo": "IPS red SURA",
    "nombre": "Centro Oftalmológico del Sinú",
-   "direccion": "Calle 58 # 7-06 311",
+   "direccion": "Calle 58 # 7-06",
    "telefono": "580 1671 - 604 789 0162",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -4312,13 +4360,14 @@
    "ciudad": "Montería",
    "tipo": "IPS red SURA",
    "nombre": "M&H Salud",
-   "direccion": "Pisos 1 y 2",
+   "direccion": "Carrera 7 # 30-40, Pisos 1 y 2",
    "telefono": "315 623 6484",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -4390,13 +4439,14 @@
    "ciudad": "Bogotá",
    "tipo": "IPS red SURA",
    "nombre": "Boston Medical Care",
-   "direccion": "Calle 127 # 19 A-28, Casas Y",
+   "direccion": "Calle 127 # 19 A-28, Casas y 603",
    "telefono": "9424 - 601 274 9426 - 311 278 9694",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -4572,13 +4622,14 @@
    "ciudad": "Bogotá",
    "tipo": "IPS red SURA",
    "nombre": "Servicios Médicos Especializados Smear",
-   "direccion": "Carrera 23 # 45 C-31, Consultorio 310, 311, 510",
+   "direccion": "Carrera 23 # 45 C-31, Consultorio 310, 311, 510 y 511",
    "telefono": "601 328 8320",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -4728,13 +4779,14 @@
    "ciudad": "Armenia",
    "tipo": "IPS red SURA",
    "nombre": "Del Eje",
-   "direccion": "Local 1",
+   "direccion": "Avenida Bolívar # 1 A-118, Local 1",
    "telefono": "300 912 1606",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -4897,7 +4949,7 @@
    "ciudad": "Pereira",
    "tipo": "IPS red SURA",
    "nombre": "Cardiología",
-   "direccion": "Carrera 9 # 25-25, Torre A, Consultorios 416 y 417, Los Rosales",
+   "direccion": "Carrera 9 # 25-25, Torre A, Consultorios 416 y 417, los Rosales",
    "telefono": "345 5338 - 315 312 0044",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
@@ -4988,13 +5040,14 @@
    "ciudad": "Pereira",
    "tipo": "IPS red SURA",
    "nombre": "Hola Doctor",
-   "direccion": "Oficina 505",
+   "direccion": "Calle 9 C Sur # 50 Ff-116, Oficina 505",
    "telefono": "606 444 1814",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -5040,13 +5093,14 @@
    "ciudad": "Pereira",
    "tipo": "IPS red SURA",
    "nombre": "Wound Clinic",
-   "direccion": "Carrera 14 Bis # 10- 47, Edificio Alpess 10, Consultorio",
+   "direccion": "Carrera 14 Bis # 10- 47, Edificio Alpess 10, Consultorio 601",
    "telefono": "321 451 6326",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -5144,26 +5198,28 @@
    "ciudad": "Bucaramanga",
    "tipo": "IPS red SURA",
    "nombre": "Grupo de Especialistas Médico Quirúrgico",
-   "direccion": "Kilómetro 7, Autopista Bucaramanga- Piedecuesta, Consultorio",
+   "direccion": "Kilómetro 7, Autopista Bucaramanga- Piedecuesta, Consultorio 1004 N",
    "telefono": "302 323 4055",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
-   "confianza": "alta",
-   "nota": ""
+   "confianza": "baja",
+   "nota": "verificar",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Bucaramanga",
    "tipo": "IPS red SURA",
    "nombre": "Health & Life",
-   "direccion": "1004 N Carrera 36 # 51-33",
+   "direccion": "Carrera 36 # 51-33",
    "telefono": "311 594 2812",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -5287,13 +5343,14 @@
    "ciudad": "Santa Marta",
    "tipo": "IPS red SURA",
    "nombre": "Instituto Neuropsiquiátrico Nuestra Señora del Carmen",
-   "direccion": "Avenida Libertadores 301 549",
+   "direccion": "Avenida Libertadores 301 549 # 15-61",
    "telefono": "1293 - 310 262 4835",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -5456,13 +5513,14 @@
    "ciudad": "Cali",
    "tipo": "IPS red SURA",
    "nombre": "Asociados",
-   "direccion": "Consultorio 402",
+   "direccion": "Calle 9 C # 50-25, Piso 4, Consultorio 402",
    "telefono": "487 8043 - 602 513 7136",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -5963,13 +6021,14 @@
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Organización Santa Lucía",
-   "direccion": "Carrera 43A # 14-72, Avenida El Poblado",
+   "direccion": "Carrera 43A # 14-72",
    "telefono": "3260, OPCIONES 2 Y 3",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -6119,13 +6178,14 @@
    "ciudad": "Barranquilla",
    "tipo": "IPS red SURA",
    "nombre": "Clínica la Asunción",
-   "direccion": "Calle 70 B # 41-93 320",
+   "direccion": "Calle 70 B # 41-93",
    "telefono": "741 5311 - 318 225 2074",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -6202,8 +6262,9 @@
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
-   "confianza": "alta",
-   "nota": ""
+   "confianza": "baja",
+   "nota": "verificar",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -6249,13 +6310,14 @@
    "ciudad": "Barranquilla",
    "tipo": "IPS red SURA",
    "nombre": "Urocentro",
-   "direccion": "Carrera 49C # 80-39, Piso 1",
+   "direccion": "Carrera 49C # 80-39, Piso 1 322",
    "telefono": "1788 - 605 356 4820 - 378 3331 - 3187167460",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -6275,39 +6337,42 @@
    "ciudad": "Cartagena",
    "tipo": "IPS red SURA",
    "nombre": "Cemic",
-   "direccion": "Cabrero, Calle Real # 42-62",
+   "direccion": "Avenida Pedro de Heredia # 31-45, Locales 106, 107 y 108 Cabrero, Calle Real # 42-62 Manga, Avenida Lácides Segovia 16-60",
    "telefono": "664 5367 - 313 532 0705",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Cartagena",
    "tipo": "IPS red SURA",
    "nombre": "Centro Oftalmológico Ebenezer",
-   "direccion": "Manga, Avenida Lácides Segovia 16-60",
+   "direccion": "Barrio Manga, Avenida California Cra 17 # 26 - 73, Manga, Avenida Lácides Segovia 16-60",
    "telefono": "601 915 9200",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "Dirección vial tomada del REPS (corte mar-2026).",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Cartagena",
    "tipo": "IPS red SURA",
    "nombre": "Centro Radio Oncológico del Caribe",
-   "direccion": "Carrera 48 # 30-60 318",
+   "direccion": "Carrera 48 # 30-60",
    "telefono": "605 649 9070 - 897 4271 (WHATSAPP)",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -6405,13 +6470,14 @@
    "ciudad": "Cartagena",
    "tipo": "IPS red SURA",
    "nombre": "Dentistetic",
-   "direccion": "Villa Sandra, Manzana C 317 500 1, Lote 1 316 834",
+   "direccion": "Villa Sandra, Manzana C 317 500 1, Lote 1 316 834 333",
    "telefono": "5656 (WHATSAPP) - 0857 - 605 637 9554",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
-   "confianza": "alta",
-   "nota": ""
+   "confianza": "baja",
+   "nota": "verificar",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -6444,39 +6510,42 @@
    "ciudad": "Cartagena",
    "tipo": "IPS red SURA",
    "nombre": "Global Medcenter",
-   "direccion": "Carrera 3 # 8-177, 320 Barrio Bocagrande",
+   "direccion": "Carrera 3 # 8-177, 320 Barrio Bocagrande Pie de la Popa, Calle Nueva del Toril, Calle 33",
    "telefono": "535 0764 - 323 395 7516",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Cartagena",
    "tipo": "IPS red SURA",
    "nombre": "Hospital Local Cartagena de Indias",
-   "direccion": "Pie de la Popa, Calle Nueva del Toril, Calle 33",
+   "direccion": "Calle Nueva del Toril, Calle 33 No. 22-54, Pie de la Popa, Calle Nueva del Toril, Calle 33",
    "telefono": "605 650 5898",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "Dirección vial tomada del REPS (corte mar-2026).",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Cartagena",
    "tipo": "IPS red SURA",
    "nombre": "Medihealth Services Colombia",
-   "direccion": "Carrera 6 # 5-101, Bocagrande",
+   "direccion": "Carrera 6 # 5-101, Bocagrande Bosque, Transversal 54 # 21 A-75",
    "telefono": "605 693 9877",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -6535,13 +6604,14 @@
    "ciudad": "Cartagena",
    "tipo": "IPS red SURA",
    "nombre": "Sociedad N.S.D.R.",
-   "direccion": "Carrera 71 # 31-85, Sector Providencia",
+   "direccion": "Carrera 71 # 31-85",
    "telefono": "641 1180, OPCIÓN 1",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -6600,26 +6670,28 @@
    "ciudad": "Manizales",
    "tipo": "IPS red SURA",
    "nombre": "Avidanti",
-   "direccion": "Calle 10 # 2 C-10, Avenida Restrepo",
+   "direccion": "Calle 10 # 2 C-10",
    "telefono": "891 8385 - 601 432 1137",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Manizales",
    "tipo": "IPS red SURA",
    "nombre": "Caja de Compensación Familiar de Caldas, Confa",
-   "direccion": "Carrera 30 # 93-25, Avenida Alberto Mendoza",
+   "direccion": "Carrera 30 # 93-25",
    "telefono": "606 893 3380",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -6665,13 +6737,14 @@
    "ciudad": "Manizales",
    "tipo": "IPS red SURA",
    "nombre": "Clínica Psiquiátrica",
-   "direccion": "Calle 72 # 28-20",
+   "direccion": "Calle 72 # 28-20, San Cancio",
    "telefono": "893 3570 - 313 889 8660",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -6834,13 +6907,14 @@
    "ciudad": "Montería",
    "tipo": "IPS red SURA",
    "nombre": "Clínica Cumi",
-   "direccion": "Calle 42 # 14A-73 322",
+   "direccion": "Calle 42 # 14A-73",
    "telefono": "619 3983 - 604 797 6760",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -7523,26 +7597,28 @@
    "ciudad": "Santa Marta",
    "tipo": "IPS red SURA",
    "nombre": "Fundación Oftalmológica del Caribe",
-   "direccion": "Carrera 2 # 22-49, Burano Avenida Libertador 30-60",
+   "direccion": "Carrera 2 # 22-49, Burano",
    "telefono": "315 720 1273",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Santa Marta",
    "tipo": "IPS red SURA",
    "nombre": "Gestión Salud",
-   "direccion": "Calle 14 # 24-107, Avenida Libertador",
+   "direccion": "Calle 14 # 24-107",
    "telefono": "8304, EXTENSIÓN 222",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -7718,26 +7794,28 @@
    "ciudad": "Armenia",
    "tipo": "IPS red SURA",
    "nombre": "Oncólogos del Occidente",
-   "direccion": "Avenida Central Carrera 6 # 2-63",
+   "direccion": "Carrera 6 # 2-63",
    "telefono": "300 912 1518",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Armenia",
    "tipo": "IPS red SURA",
    "nombre": "Sociedad Comercializadora de Insumos y Servicios Médicos",
-   "direccion": "Calle 3 Norte # 15N-21, Urbanización la Cecilia",
+   "direccion": "Calle 3 Norte # 15N-21",
    "telefono": "606 311 5411",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -7887,13 +7965,14 @@
    "ciudad": "Pereira",
    "tipo": "IPS red SURA",
    "nombre": "Salud Pereira",
-   "direccion": "Carrera 7 # 40-40 150",
+   "direccion": "Carrera 7 # 40-40",
    "telefono": "5252, EXTENSIONES - 200 - 250 Y 503",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -7913,13 +7992,14 @@
    "ciudad": "Pereira",
    "tipo": "IPS red SURA",
    "nombre": "Unidad Oftalmológica Láser",
-   "direccion": "Avenida Circunvalar # 9-42 101",
+   "direccion": "Avenida Circunvalar # 9-42",
    "telefono": "3000, EXTENSIONES Y 102 - 320 680 3362",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -8199,7 +8279,7 @@
    "ciudad": "Ibagué",
    "tipo": "IPS red SURA",
    "nombre": "Sociedad N.S.D.R.",
-   "direccion": "Carrera 10 Sur Con Calle 66A # 70",
+   "direccion": "Carrera 10 Sur con Calle 66A # 70",
    "telefono": "318 678 8103",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
@@ -8394,13 +8474,14 @@
    "ciudad": "Cali",
    "tipo": "IPS red SURA",
    "nombre": "Fundación Valle del Lili",
-   "direccion": "Carrera 98 # 18-49, Autopista Simón Bolívar",
+   "direccion": "Carrera 98 # 18-49",
    "telefono": "331 9090 - 602 331 7499",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -8524,13 +8605,14 @@
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Protescol",
-   "direccion": "Carrera 48 # 19A-40, Consultorio 1428, Ciudad del Río",
+   "direccion": "Carrera 48 # 19A-40, Consultorio 1428, Ciudad del Río 318 351",
    "telefono": "604 366 4956",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -8745,13 +8827,14 @@
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Coopsana - Centro",
-   "direccion": "Carrera 45 # 54-54 318",
+   "direccion": "Carrera 45 # 54-54",
    "telefono": "444 4400 (WHATSAPP)",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -8771,26 +8854,28 @@
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Coopsana Calasanz",
-   "direccion": "Carrera 80 # 49-34 318",
+   "direccion": "Carrera 80 # 49-34",
    "telefono": "444 4400 (WHATSAPP)",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Coopsana Norte",
-   "direccion": "Carrera 65 # 97-05 318",
+   "direccion": "Carrera 65 # 97-05",
    "telefono": "444 4400 (WHATSAPP)",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -8810,7 +8895,7 @@
    "ciudad": "Medellín",
    "tipo": "IPS SURA (propia)",
    "nombre": "IPS SURA Los Molinos",
-   "direccion": "Carrera 82C # 30A-150, Piso 9, Centro Comercial Los Molinos",
+   "direccion": "Carrera 82C # 30A-150, Piso 9, Centro Comercial los Molinos",
    "telefono": "604 340 9090",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
@@ -8992,7 +9077,7 @@
    "ciudad": "Medellín",
    "tipo": "IPS SURA (propia)",
    "nombre": "IPS SURA Erc",
-   "direccion": "Carrera 82C # 30A-150, Piso 9, Centro Comercial Los Molinos",
+   "direccion": "Carrera 82C # 30A-150, Piso 9, Centro Comercial los Molinos",
    "telefono": "604 511 1166",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
@@ -9161,26 +9246,28 @@
    "ciudad": "Manizales",
    "tipo": "IPS red SURA",
    "nombre": "Interconsultas",
-   "direccion": "Calle 56 # 24-29 315",
+   "direccion": "Calle 56 # 24-29",
    "telefono": "606 893 0355 - 880 4589 (WHATSAPP)",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Manizales",
    "tipo": "IPS red SURA",
    "nombre": "Caja Compensación Familiar Caldas, Confa",
-   "direccion": "Carrera 30 # 93-25, Avenida Alberto Mendoza",
+   "direccion": "Carrera 30 N° 93-25",
    "telefono": "606 878 3111",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "Dirección vial tomada del REPS (corte mar-2026).",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -9200,13 +9287,14 @@
    "ciudad": "Popayán",
    "tipo": "IPS red SURA",
    "nombre": "Viva 1A",
-   "direccion": "Local 212J, Centro Comercial Campanario",
+   "direccion": "Carrera 9 # 24A-21, Local 212J, Centro Comercial Campanario",
    "telefono": "602 488 0144",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -9408,13 +9496,14 @@
    "ciudad": "Santa Marta",
    "tipo": "IPS red SURA",
    "nombre": "Viva 1A",
-   "direccion": "Carrera 12 # 20-35, Avenida Los Estudiantes",
+   "direccion": "Carrera 12 # 20-35",
    "telefono": "385 1736 - 605 436 5106",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -9434,13 +9523,14 @@
    "ciudad": "Armenia",
    "tipo": "IPS red SURA",
    "nombre": "Salud del Caribe Sede Sur",
-   "direccion": "Carrera 19 # 50-25, Sector Tres Esquinas",
+   "direccion": "Carrera 19 # 50-25",
    "telefono": "606 731 4460",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -9473,13 +9563,14 @@
    "ciudad": "Pereira",
    "tipo": "IPS red SURA",
    "nombre": "Ese Salud",
-   "direccion": "Carrera 7 Con Calle 40",
+   "direccion": "Carrera 7 # 40-40 Piso 1 Sala de Imagenologia, Carrera 7 con Calle 40",
    "telefono": "606 351 5353",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "Dirección vial tomada del REPS (corte mar-2026).",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -9733,13 +9824,14 @@
    "ciudad": "Cartagena",
    "tipo": "IPS red SURA",
    "nombre": "Lifestyle Medicine",
-   "direccion": "Barrio Villa Sandra, Extensiones Manzana C, Lote 16 321",
+   "direccion": "Manzana C, Lote 16 321",
    "telefono": "605 651 7342, 301 Y 302 - 326 4430 (WHATSAPP)",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
-   "confianza": "alta",
-   "nota": ""
+   "confianza": "baja",
+   "nota": "verificar",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -9811,13 +9903,14 @@
    "ciudad": "Santa Marta",
    "tipo": "IPS red SURA",
    "nombre": "Sies Salud",
-   "direccion": "Calle 14 # 25-99, Piso 1, Avenida del Libertador",
+   "direccion": "Calle 14 # 25-99, Piso 1",
    "telefono": "322 867 0569",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -9837,13 +9930,14 @@
    "ciudad": "Armenia",
    "tipo": "IPS red SURA",
    "nombre": "Art Médica",
-   "direccion": "Piso 5, Oficinas 515 y 517, Mocawa Plaza",
+   "direccion": "Carrera 14 # 9 Norte-16, Piso 5, Oficinas 515 y 517, Mocawa Plaza",
    "telefono": "300 912 0074",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -9902,13 +9996,14 @@
    "ciudad": "Cali",
    "tipo": "IPS red SURA",
    "nombre": "Cardioprevent",
-   "direccion": "Carrera 42 # 5C-107 IPS Odontológicas",
+   "direccion": "Carrera 42 # 5C-107",
    "telefono": "620 3877 - 301 554 6038",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -10071,13 +10166,14 @@
    "ciudad": "Cali",
    "tipo": "IPS red SURA",
    "nombre": "Grupo Oralhome",
-   "direccion": "Avenida 6A Bis # 35 Norte-100, Oficina",
+   "direccion": "Avenida 6A Bis # 35 Norte-100, Oficina 507, Edificio Centro Empresarial",
    "telefono": "315 333 0505",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -10175,13 +10271,14 @@
    "ciudad": "Bucaramanga",
    "tipo": "IPS red SURA",
    "nombre": "Neuromédica Cabecera",
-   "direccion": "Carrera 35A # 49-55, Local 101, Centro",
+   "direccion": "Carrera 35A # 49-55, Local 101, Centro Comercial Cabecera",
    "telefono": "300 910 8203",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -10331,7 +10428,7 @@
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Catalina Salazar Sanín",
-   "direccion": "Calle 2 Sur # 46-55, Consultorio 220, Clínica Las Vegas",
+   "direccion": "Calle 2 Sur # 46-55, Consultorio 220, Clínica las Vegas",
    "telefono": "604 408 8320",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
@@ -10383,13 +10480,14 @@
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Ketzzy Enith Jiménez Blanco",
-   "direccion": "Calle 19A # 44-25, Consultorio 1501",
+   "direccion": "Calle 19A # 44-25, Consultorio 1501, Salud y Servicios",
    "telefono": "604 479 6526",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -10656,13 +10754,14 @@
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Juan Carlos Velásquez Uribe",
-   "direccion": "Consultorio 423, Clínica Las Vegas Fase 1",
+   "direccion": "Calle 2 Sur # 46-55, Consultorio 423, Clínica las Vegas Fase 1",
    "telefono": "318 806 7401",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -10812,13 +10911,14 @@
    "ciudad": "Barranquilla",
    "tipo": "IPS red SURA",
    "nombre": "Carlos Alberto Auque Cuello",
-   "direccion": "Carrera 50 # 82-168, Consultorio 702",
+   "direccion": "Carrera 50 # 82-168, Consultorio 702 Clínica Portoazul, Consultorio 615",
    "telefono": "318 398 2886",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -10830,8 +10930,9 @@
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
-   "confianza": "alta",
-   "nota": ""
+   "confianza": "baja",
+   "nota": "verificar",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -10851,13 +10952,14 @@
    "ciudad": "Barranquilla",
    "tipo": "IPS red SURA",
    "nombre": "Benjamín Di Filipo Echeverry",
-   "direccion": "Calle 85 # 50-37, Torre Mar, Consultorio 305",
+   "direccion": "Calle 85 # 50-37, Torre 605 Mar, Consultorio 305",
    "telefono": "385 4867 - 315 739 8615",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -11189,39 +11291,42 @@
    "ciudad": "Barranquilla",
    "tipo": "IPS red SURA",
    "nombre": "Saulo Hernán Pineda Ovalle",
-   "direccion": "Carrera 47 # 80-45 300",
+   "direccion": "Carrera 47 # 80-45",
    "telefono": "579 4254 - 605 366 7134",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Barranquilla",
    "tipo": "IPS red SURA",
    "nombre": "Adolfo Álvarez",
-   "direccion": "Consultorio 205",
+   "direccion": "Carrera 51B # 94-334, Consultorio 205",
    "telefono": "605 318 3418",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Barranquilla",
    "tipo": "IPS red SURA",
    "nombre": "Walter Antonio Barceló Lara",
-   "direccion": "Carrera 28 # 1B-315, Complejo Portoazul, Kilómetro 2, Vía",
+   "direccion": "Carrera 28 # 1B-315, Complejo Portoazul",
    "telefono": "605 398 5144",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -11267,13 +11372,14 @@
    "ciudad": "Cartagena",
    "tipo": "IPS red SURA",
    "nombre": "Martín Rogelio Torres Zambrano",
-   "direccion": "Carrera 4 # 4-69, 315 Barrio Bocagrande, Piso 1",
+   "direccion": "Carrera 4 # 4-69, 315 Barrio Bocagrande, Piso 1 Centro Especialistas 315 Santo Domingo, Oficina 14",
    "telefono": "714 9111 - 605 692 4168",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -11285,21 +11391,23 @@
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
-   "confianza": "alta",
-   "nota": ""
+   "confianza": "baja",
+   "nota": "verificar",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Cartagena",
    "tipo": "IPS red SURA",
    "nombre": "Juan Carlos Carmona Valle",
-   "direccion": "Calle 5A # 6A-19, Consultorio",
+   "direccion": "Calle 5A # 6A-19, Consultorio 605",
    "telefono": "605 652 9171",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -11501,13 +11609,14 @@
    "ciudad": "Bogotá",
    "tipo": "IPS red SURA",
    "nombre": "Pedro José Penagos González",
-   "direccion": "Calle 83 # 19-36",
+   "direccion": "Calle 83 # 19-36, Consultorio 304",
    "telefono": "616 1632 - 601 616 1609",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -11592,13 +11701,14 @@
    "ciudad": "Armenia",
    "tipo": "IPS red SURA",
    "nombre": "Nora Estella Pérez Varón",
-   "direccion": "Consultorio 802, Edificio Medisalud",
+   "direccion": "Carrera 12 # 0 Norte-20, Consultorio 802, Edificio Medisalud",
    "telefono": "745 2476 - 312 885 8837",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -11696,26 +11806,28 @@
    "ciudad": "Bucaramanga",
    "tipo": "IPS red SURA",
    "nombre": "Mauricio Rueda Sánchez",
-   "direccion": "Calle 54 # 33-45, Consultorio",
+   "direccion": "Calle 54 # 33-45, Consultorio 601",
    "telefono": "305 301 6870",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Bucaramanga",
    "tipo": "IPS red SURA",
    "nombre": "Eduardo Javier Arias Quiróz",
-   "direccion": "Valencia # 55B-10, 318 Consultorio 301",
+   "direccion": "Avenida González Valencia # 55B-10, 318 Consultorio 301",
    "telefono": "359 2031 - 607 691 4057",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -11818,21 +11930,23 @@
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
-   "confianza": "alta",
-   "nota": ""
+   "confianza": "baja",
+   "nota": "verificar",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Cali",
    "tipo": "IPS red SURA",
    "nombre": "Omar Rivera Beltrán",
-   "direccion": "Avenida 5 Norte # 21-89 317",
+   "direccion": "Avenida 5 Norte # 21-89",
    "telefono": "518 0237 (WHATSAPP)",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -11904,7 +12018,7 @@
    "ciudad": "Cali",
    "tipo": "IPS red SURA",
    "nombre": "Gloria Amparo Viafara Torres",
-   "direccion": "Carrera 39 # 5D-106, Clínica Los Andes",
+   "direccion": "Carrera 39 # 5D-106, Clínica los Andes",
    "telefono": "602 553 5321",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
@@ -11917,13 +12031,14 @@
    "ciudad": "Cali",
    "tipo": "IPS red SURA",
    "nombre": "Adriana Milena Córdoba Castrillón",
-   "direccion": "Calle 9C # 50-25, 301 Consultorio",
+   "direccion": "Calle 9C # 50-25, 301 Consultorio 604",
    "telefono": "794 5994 (WHATSAPP)",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -11969,13 +12084,14 @@
    "ciudad": "Cali",
    "tipo": "IPS red SURA",
    "nombre": "Adolfo Didier González Quintero",
-   "direccion": "Calle 9C # 50-25, 301 Consultorio",
+   "direccion": "Calle 9C # 50-25, 301 Consultorio 604",
    "telefono": "794 5994 (WHATSAPP)",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -12034,13 +12150,14 @@
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Salud Visual Unicentro",
-   "direccion": "Local 91, Unicentro",
+   "direccion": "Diagonal 66B # 34A-76, Local 91, Unicentro",
    "telefono": "604 351 3637",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -12424,13 +12541,14 @@
    "ciudad": "Barranquilla",
    "tipo": "IPS red SURA",
    "nombre": "Grupo Centro de Neurorehabilitación y Aprendizaje",
-   "direccion": "Carrera 64B # 85-132 300",
+   "direccion": "Carrera 64B # 85-132",
    "telefono": "467 0737 - 301 241 4146",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -12541,13 +12659,14 @@
    "ciudad": "Bogotá",
    "tipo": "IPS red SURA",
    "nombre": "Goleman Servicio Integral",
-   "direccion": "Carrera 72L # 37C Sur-04",
+   "direccion": "Carrera 72L # 37C Sur-04, Pisos 1, 2 y 3",
    "telefono": "3222 - 601 756 8129 -",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -12564,16 +12683,17 @@
   },
   {
    "eps": "sura",
-   "ciudad": "Santa Marta",
+   "ciudad": "Cartagena",
    "tipo": "IPS red SURA",
    "nombre": "Fundación Grupo Íntegra",
-   "direccion": "Calle 70 # 12-181, Gaira, 300 912 Vía Troncal",
+   "direccion": "Carrera 21C # 29C-19, Barrio Pie de la Popa",
    "telefono": "8299 - 316 527 8190 - 316 478 3661",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -12603,16 +12723,17 @@
   },
   {
    "eps": "sura",
-   "ciudad": "Bucaramanga",
+   "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Avanza Salud",
-   "direccion": "Carrera 32 # 37-36 318 275",
+   "direccion": "Carrera 45 # 6-75, Patio Bonito",
    "telefono": "4287 - 318 457 0745",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -12736,13 +12857,14 @@
    "ciudad": "Medellín",
    "tipo": "IPS red SURA",
    "nombre": "Asociación de Transportadores Especiales",
-   "direccion": "Calle 33 # 76-82 311",
+   "direccion": "Calle 33 # 76-82",
    "telefono": "721 7997 (WHATSAPP)",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -12775,13 +12897,14 @@
    "ciudad": "Valledupar",
    "tipo": "IPS red SURA",
    "nombre": "Go Transport",
-   "direccion": "Urbanización Colombia, Manzana E4, Casa 3A",
+   "direccion": "Manzana E4, Casa 3A",
    "telefono": "317 405 1753",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
-   "confianza": "alta",
-   "nota": ""
+   "confianza": "baja",
+   "nota": "verificar",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -12814,13 +12937,14 @@
    "ciudad": "Cali",
    "tipo": "IPS red SURA",
    "nombre": "Falck Servicios Logísticos",
-   "direccion": "Carrera 53 # 75-87 Unidad Renal",
+   "direccion": "Carrera 53 # 75-87",
    "telefono": "602 610 2877",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -12931,13 +13055,14 @@
    "ciudad": "Manizales",
    "tipo": "IPS red SURA",
    "nombre": "Rts Sucursal Manizales",
-   "direccion": "Carrera 23 # 49-30, Piso 1, Consultorio 1",
+   "direccion": "Carrera 23 # 49-30, Piso 1, Consultorio 1, Unidad Renal",
    "telefono": "0100, EXTENSIÓN 2001",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -13022,13 +13147,14 @@
    "ciudad": "Bogotá",
    "tipo": "IPS red SURA",
    "nombre": "Davita Colombia Horizonte",
-   "direccion": "Calle 134 # 7B-83",
+   "direccion": "Calle 134 # 7B-83, Piso 2, Consultorio 218",
    "telefono": "601 648 0868",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -13100,13 +13226,14 @@
    "ciudad": "Armenia",
    "tipo": "IPS red SURA",
    "nombre": "Rts",
-   "direccion": "Carrera 6 # 3-180, Local 114, Centro 315 412",
+   "direccion": "Carrera 6 # 3-180, Local 114, Centro 315 412 Comercial Calima",
    "telefono": "8035 - 606 732 0100",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -13139,26 +13266,28 @@
    "ciudad": "Pereira",
    "tipo": "IPS red SURA",
    "nombre": "Davita Colombia",
-   "direccion": "Gutiérrez # 17-55, Piso 1, Edificio Ícono",
+   "direccion": "Avenida Juan Bautista Gutiérrez # 17-55, Piso 1, Edificio Ícono",
    "telefono": "606 331 2910",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Bucaramanga",
    "tipo": "IPS red SURA",
    "nombre": "Rts",
-   "direccion": "Transversal 93 # 34-99, Locales 10A, 10B, 10C",
+   "direccion": "Transversal 93 # 34-99, Locales 10A, 10B, 10C, 10D y 10E",
    "telefono": "607 691 0370",
    "horario": "",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -13217,13 +13346,14 @@
    "ciudad": "Medellín",
    "tipo": "Urgencias 24 h",
    "nombre": "IPS SURA Los Molinos",
-   "direccion": "Carrera 82C # 30A-150",
+   "direccion": "Carrera 82C # 30A-150, Piso 9, Centro Comercial los Molinos",
    "telefono": "604 340 9090",
    "horario": "24 Horas",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad bajo"
+   "nota": "Complejidad bajo",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -13256,13 +13386,14 @@
    "ciudad": "Medellín",
    "tipo": "Urgencias 24 h",
    "nombre": "Clínica El Rosario",
-   "direccion": "Carrera 41 # 62-05 Extensiones",
+   "direccion": "Cra 41 # 62-5",
    "telefono": "9205 - 604 295 9003, 5530 Y 5531",
    "horario": "24 Horas",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad alto"
+   "nota": "Complejidad alto Dirección vial tomada del REPS (corte mar-2026).",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -13399,13 +13530,14 @@
    "ciudad": "Medellín",
    "tipo": "Urgencias 24 h",
    "nombre": "Clínica Ces",
-   "direccion": "Calle 58 # 50C-02",
+   "direccion": "Calle 58 # 50 C-02",
    "telefono": "604 576 7272",
    "horario": "24 Horas",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad alto"
+   "nota": "Complejidad alto",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -13464,26 +13596,28 @@
    "ciudad": "Medellín",
    "tipo": "Urgencias 24 h",
    "nombre": "Fundación Hospitalaria San Vicente de Paúl",
-   "direccion": "Calle 64 # 51 D-38 Medellín",
+   "direccion": "Calle 64 # 51D-38",
    "telefono": "448 2626, OPCIONES 1 Y 2 RIONEGRO",
    "horario": "24 Horas",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad alto"
+   "nota": "Complejidad alto",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Medellín",
    "tipo": "Urgencias 24 h",
    "nombre": "Hospital Infantil Concejo de Medellín",
-   "direccion": "Calle 72A # 48A-20",
+   "direccion": "Calle 72A # 48 A-20",
    "telefono": "604 590 4484",
    "horario": "24 Horas",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad alto"
+   "nota": "Complejidad alto",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -13672,13 +13806,14 @@
    "ciudad": "Bogotá",
    "tipo": "Urgencias 24 h",
    "nombre": "Clínica Juan N Corpas",
-   "direccion": "Carrera 111 # 159A-61",
+   "direccion": "Carrera 111 # 159 A-61",
    "telefono": "601 686 5000",
    "horario": "24 Horas",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad alto"
+   "nota": "Complejidad alto",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -13724,13 +13859,14 @@
    "ciudad": "Bogotá",
    "tipo": "Urgencias 24 h",
    "nombre": "Hospital Universitario de la Samaritana",
-   "direccion": "Carrera 8 # 0-29 Sur",
+   "direccion": "Carrera 8 # 0 Sur-29",
    "telefono": "601 407 7075",
    "horario": "24 Horas",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -13789,26 +13925,28 @@
    "ciudad": "Bogotá",
    "tipo": "Urgencias 24 h",
    "nombre": "Clínica Odontológica Protección Oral",
-   "direccion": "Carrera 19 # 125-26, Piso 1",
+   "direccion": "Avenida Suba # 125-29",
    "telefono": "601 755 9251 7:00",
    "horario": "A. M. A 10:00 P. M.",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad bajo"
+   "nota": "Complejidad bajo",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
    "ciudad": "Bogotá",
    "tipo": "Urgencias 24 h",
    "nombre": "Clínica Odontológica Protección Oral",
-   "direccion": "Carrera 72 # 9-97, Avenida Consultorios De",
+   "direccion": "Avenida Suba # 125-29",
    "telefono": "601 703 2431 7:00 FÁCIL ACCESO",
    "horario": "A. M. A 10:00 P. M.",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad bajo"
+   "nota": "Complejidad bajo",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -13846,8 +13984,9 @@
    "horario": "A. M. A 8:00 P. M.",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
-   "confianza": "alta",
-   "nota": "Complejidad bajo"
+   "confianza": "baja",
+   "nota": "Complejidad bajo verificar",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -13867,13 +14006,14 @@
    "ciudad": "Pereira",
    "tipo": "Urgencias 24 h",
    "nombre": "Clínica Los Nevados",
-   "direccion": "Calle 20 # 5-70",
+   "direccion": "Carrera 6 # 20-04, 40",
    "telefono": "606 338 6767",
    "horario": "24 Horas",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -13932,13 +14072,14 @@
    "ciudad": "Barranquilla",
    "tipo": "Urgencias 24 h",
    "nombre": "IPS SURA Altos del Prado",
-   "direccion": "Carrera 49 C # 80-176",
+   "direccion": "Carrera 50 # 79-179",
    "telefono": "605 366 9710",
    "horario": "24 Horas",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad bajo"
+   "nota": "Complejidad bajo",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -13958,13 +14099,14 @@
    "ciudad": "Barranquilla",
    "tipo": "Urgencias 24 h",
    "nombre": "Clínica la Asunción",
-   "direccion": "Calle 70B # 41-93",
+   "direccion": "Calle 70 B # 41-93",
    "telefono": "605 368 1148",
    "horario": "24 Horas",
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": "Complejidad alto"
+   "nota": "Complejidad alto",
+   "corregido": "2026-12-17"
   },
   {
    "eps": "sura",
@@ -14017,6 +14159,20 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "Complejidad medio"
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Pereira",
+   "tipo": "Ayudas diagnósticas",
+   "nombre": "Ayudas Diagnósticas Colsubsidio",
+   "direccion": "Carrera 16 Bis # 8-24, Piso 4, Local 402, Barrio Pinares",
+   "telefono": "604 444 7428",
+   "horario": "",
+   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
+   "fecha_dato": "2026-01-01",
+   "confianza": "alta",
+   "nota": "Movido desde farmacias: no es punto de entrega.",
+   "corregido": "2026-12-17"
   }
  ],
  "reps": {
