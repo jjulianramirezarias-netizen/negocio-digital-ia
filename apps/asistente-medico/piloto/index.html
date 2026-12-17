@@ -236,9 +236,10 @@ function makeDictation(){const SR=window.SpeechRecognition||window.webkitSpeechR
 }
 /* iPhone (y navegadores sin reconocimiento): graba, detecta cuándo terminas de hablar y transcribe en el servidor.
    Rápido: a los 0,35 s de silencio ya manda lo grabado (sin parar de grabar); si sigues callado, esa respuesta vale; si vuelves a hablar, se descarta. */
-async function stt(blob){const t0=performance.now();
+async function stt(blob,again){const t0=performance.now();
   const r=await fetch('/api/voz?op=stt',{method:'POST',headers:{'content-type':(blob.type||'audio/mp4').split(';')[0],'x-clara-code':getCode()},body:blob});
-  const j=await r.json().catch(()=>({}));window.__claraSTTms=Math.round(performance.now()-t0);
+  if(r.status===401&&!again){askCode();return stt(blob,true)}             // sin código o código malo: lo pide y reintenta
+  const j=await r.json().catch(()=>({}));window.__claraSTTms=Math.round(performance.now()-t0);window.__claraSTTlast={status:r.status,j};
   const t=String(j.text||'').trim();return r.ok&&/[a-záéíóúñü0-9]/i.test(t)&&!/^\[?silencio\]?\.?$/i.test(t)?t:''}
 function makeRecorderDictation(){
   if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder)return null;
@@ -249,7 +250,8 @@ function makeRecorderDictation(){
   const blobNow=()=>new Blob(chunks,{type:(rec&&rec.mimeType)||mime||'audio/mp4'});
   function done(text){talking=false;spec=null;loud=quiet=0;const r=rec;rec=null;if(r){r.onstop=null;try{r.state!=='inactive'&&r.stop()}catch(e){}}
     if(text)emit('f',{text});else emit('p',{text:''})}
-  function full(){const r=rec;if(!r)return;r.onstop=async()=>{const b=blobNow();if(b.size<3000){done('');return}emit('p',{text:'(entendiendo…)'});try{done(await stt(b))}catch(e){done('')}};try{r.stop()}catch(e){done('')}}
+  function nada(){done('');emit('p',{text:'(no te entendí, repite por favor)'});setTimeout(()=>emit('p',{text:''}),2500)}
+  function full(){const r=rec;if(!r)return;r.onstop=async()=>{const b=blobNow();if(b.size<3000){done('');return}emit('p',{text:'(entendiendo…)'});try{const t=await stt(b);t?done(t):nada()}catch(e){nada()}};try{r.stop()}catch(e){done('')}}
   function speculate(){const my={id:++seq,live:true,res:undefined};spec=my;try{rec.requestData()}catch(e){}
     setTimeout(()=>{if(!my.live)return;const b=blobNow();if(b.size<3000){my.res='';return}emit('p',{text:'(entendiendo…)'});
       stt(b).then(t=>{my.res=t;if(my.live&&spec===my&&talking&&t)done(t)}).catch(()=>{my.res=''})},60)}
@@ -295,7 +297,10 @@ const TTSN={ok:true,q:[],playing:false,au:new Audio(),onidle:null,onstart:null,f
   unlock(){try{this.au.playsInline=true;this.au.src=SIL;this.au.play().catch(()=>{})}catch(e){}}};
 window.__claraTTS=TTSN;
 /* ¿está la voz natural? (sin clave responde 501 al instante) */
-TTSN.ok=false;fetch('/api/voz',{method:'POST',headers:{'content-type':'application/json','x-clara-code':getCode()},body:JSON.stringify({op:'tts',text:'.'})}).then(r=>{TTSN.ok=r.ok}).catch(()=>{});
+/* sin código guardado (p. ej. Chrome nuevo en el iPhone) el oído fallaba en silencio: se pide y se comprueba al abrir */
+async function ensureCode(){for(let i=0;i<3;i++){const r=await fetch('/api/voz',{method:'POST',headers:{'content-type':'application/json','x-clara-code':getCode()},body:JSON.stringify({op:'ping'})}).catch(()=>null);
+  if(!r||r.status!==401)return;askCode()}}
+TTSN.ok=false;ensureCode().then(()=>fetch('/api/voz',{method:'POST',headers:{'content-type':'application/json','x-clara-code':getCode()},body:JSON.stringify({op:'tts',text:'.'})})).then(r=>{TTSN.ok=r.ok}).catch(()=>{});
 /* el iPhone solo deja sonar la voz si se "desbloquea" en el primer toque */
 let voiceUnlocked=false;
 document.addEventListener('touchend',()=>{if(voiceUnlocked)return;voiceUnlocked=true;TTSN.unlock();try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}},{capture:true});

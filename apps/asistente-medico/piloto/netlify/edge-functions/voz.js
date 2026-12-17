@@ -12,6 +12,7 @@ export default async (req) => {
   const crudo = /^audio\//.test(ct);
   const body = crudo ? { op: new URL(req.url).searchParams.get("op") || "stt", mime: ct, audio: bytesToB64(new Uint8Array(await req.arrayBuffer())) } : await req.json();
   const { op, text, audio, mime = "audio/mp4" } = body;
+  if (op === "ping") return Response.json({ ok: true });
   const oBase = (env("OPENAI_BASE_URL") || "https://api.openai.com/v1").replace(/\/$/, "");
   const oKey = env("OPENAI_API_KEY");
 
@@ -48,7 +49,7 @@ export default async (req) => {
     const gBase = (env("GOOGLE_GEMINI_BASE_URL") || "https://generativelanguage.googleapis.com").replace(/\/$/, "");
     if (!gKey) return Response.json({ error: "stt_sin_clave" }, { status: 502 });
     const model = env("STT_MODEL") || "gemini-3-flash-preview";
-    const prompt = "Transcribe exactamente lo que dice la persona en español. Responde solo con el texto, sin comillas. Si no se oye una voz humana diciendo palabras (solo ruido, música o silencio), responde exactamente: [silencio]";
+    const prompt = "Transcribe literalmente las palabras habladas en este audio (casi siempre español de Colombia; si es otro idioma, transcríbelo en ese idioma). Responde solo con la transcripción, sin comillas ni comentarios. Si de verdad no hay ninguna palabra hablada, responde: [silencio]";
     const pedir = (extra, signal) => fetch(`${gBase}/v1beta/models/${model}:generateContent`, {
       method: "POST", signal,
       headers: { "x-goog-api-key": gKey, "content-type": "application/json" },
