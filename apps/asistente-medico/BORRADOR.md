@@ -1,4 +1,4 @@
-# Asistente médico (nombre provisional: "Asistente") — BORRADOR v1
+# Asistente médico (nombre provisional: "Asistente") — BORRADOR v2
 Fecha: 2026-12-17. Dictado por Julián; escrito por Claude.
 
 ## Idea en una línea
@@ -34,6 +34,36 @@ Nombre de archivo: `2026-12-17_Orden_Ortopedia.jpg`. Se guarda local y cifrado; 
 - Conocimiento de EPS: base `datos/eps.json` (canales, pasos, gestores farmacéuticos). Se actualiza sin publicar app nueva.
 - Reglas fijas: NO diagnostica, NO receta, NO cambia dosis. Ante síntomas de alarma ➜ "llama al 123 / ve a urgencias".
 - Habla como persona ("¿Te ayudo a pedir la cita?"), frases cortas, pensada para adultos mayores.
+
+
+## v2 (dictado 17-dic): perfil completo, oficina principal, todo entra por foto
+### Perfil con pestañas (todo lo que pasa cuando uno va al médico)
+| Pestaña | Qué guarda | Lo llena la IA desde la foto de… |
+|---|---|---|
+| Resumen | EPS, régimen, ciudad, IPS y oficina principal, alergias, enfermedades, contacto de emergencia | carné / certificado de afiliación |
+| Servicios | todo lo que usa: medicina general, especialistas, terapias, odontología, promoción y prevención | cualquier documento |
+| Citas | próximas y pasadas, sede, médico, qué llevar | papel o pantallazo de la cita |
+| Historial clínico | consultas, diagnósticos, epicrisis, hospitalizaciones, cirugías | historia clínica, epicrisis, resumen de atención |
+| Órdenes | órdenes de especialista, procedimientos, terapias (con código CUPS) | orden médica |
+| Autorizaciones | número, servicio, IPS, vencimiento, estado | autorización o SMS |
+| Medicamentos | dosis, horario, cuántos quedan, dónde reclamar (dirección exacta), pendientes | fórmula médica / MIPRES |
+| Exámenes | laboratorios e imágenes: orden ➜ cita ➜ resultado | orden y resultado |
+| Incapacidades | días, fechas, radicación | incapacidad |
+| Vacunas | esquema y refuerzos | carné de vacunas |
+| Pagos | cuotas moderadoras, copagos, recibos, reembolsos | recibos |
+| Mis médicos | nombre, especialidad, sede, registro (verificado en ReTHUS) | se arma solo con cada documento |
+
+### Mi oficina principal
+En el Resumen, la persona elige (o el asistente le propone según la ciudad y la EPS) su **IPS primaria**, su **oficina de atención al afiliado** y su **farmacia** de siempre. Se usan por defecto en las respuestas: "tu farmacia es Colsubsidio Calle 26, Calle 27 # 25-45". Base: `datos/directorio-atencion.json` y `datos/puntos-medicamentos.json`.
+
+### Cómo entra la información (regla de oro: todo por foto)
+1. Cada pestaña tiene **Tomar foto**, y también está la cámara general de la burbuja.
+2. Se pueden tomar varias hojas seguidas. El asistente las une en un solo documento.
+3. La IA lee la foto y decide qué es: fórmula, orden, autorización, resultado, historia, incapacidad, recibo o carné.
+4. La IA extrae los datos: fechas, médico, diagnóstico, medicamento y dosis, código, número de autorización y vencimiento.
+5. La envía a su pestaña y a su carpeta del celular. Crea recordatorios y actualiza "Mis médicos".
+6. Dice en voz alta lo que entendió: "Es una fórmula de losartán, 30 días. ¿Está bien?". Si la persona dice que no, la corrige y la IA aprende.
+7. Todo queda en la **memoria** del asistente: después se le puede preguntar "¿cuándo fue mi último examen de azúcar?" o "¿qué me recetó el cardiólogo?".
 
 ## Personas que prefieren hablar con alguien
 - Modo voz por defecto (la burbuja es el centro de la app).

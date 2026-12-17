@@ -1,0 +1,648 @@
+{
+ "verificado": "2026-12-17",
+ "aviso": "Confirmar en la red de atención oficial de cada EPS; mostrar fecha y confianza.",
+ "como_saber_mi_ips": {
+  "nueva-eps": "nuevaeps.com.co/red-atencion: régimen > departamento > municipio > IPS Primaria, o línea 01 8000 95 44 00",
+  "sanitas": "App EPS Sanitas o epssanitas.com > Red de atención",
+  "sura": "epssura.com > Afiliados, o la línea de tu ciudad"
+ },
+ "lineas_citas": {
+  "sanitas": {
+   "Bogotá": "(601) 375 9000",
+   "Medellín": "(604) 590 8383",
+   "Cali": "(602) 398 9340",
+   "Barranquilla": "(605) 322 6888",
+   "Bucaramanga": "(607) 685 2985",
+   "Nacional": "01 8000 940 304"
+  }
+ },
+ "profesionales": {
+  "realidad": "Ninguna EPS publica en abierto la lista de sus médicos por IPS. El plan básico asigna IPS primaria, no médico fijo.",
+  "fuentes": [
+   {
+    "nombre": "ReTHUS (Registro Único Nacional del Talento Humano en Salud)",
+    "uso": "Verificar que un médico existe y su profesión, con su nombre o cédula"
+   },
+   {
+    "nombre": "REPS (prestadores.minsalud.gov.co)",
+    "uso": "Todas las IPS y profesionales independientes habilitados, con sedes y servicios; ~19.877 sedes de IPS"
+   },
+   {
+    "nombre": "Directorio médico PAC Nueva EPS (PDF por ciudad)",
+    "uso": "Profesionales del plan complementario con especialidad e IPS"
+   },
+   {
+    "nombre": "App EPS Sanitas / Mis citas",
+    "uso": "Muestra el médico al agendar en Centros Médicos Sanitas"
+   }
+  ],
+  "en_la_app": "Cada foto de orden, fórmula o historia trae nombre y registro del médico: el asistente arma 'Mis médicos' solo, con especialidad, sede y teléfono, y lo verifica en ReTHUS."
+ },
+ "sedes": [
+  {
+   "eps": "sanitas",
+   "ciudad": "Bogotá",
+   "tipo": "Centro médico / urgencias",
+   "nombre": "Centro Médico Kennedy",
+   "direccion": "",
+   "telefono": "(601) 375 9000",
+   "fuente": "epssanitas.com instalaciones",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Bogotá",
+   "tipo": "Centro médico / urgencias",
+   "nombre": "Centro Médico Teusaquillo",
+   "direccion": "",
+   "telefono": "(601) 375 9000",
+   "fuente": "epssanitas.com instalaciones",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Bogotá",
+   "tipo": "Centro médico / urgencias",
+   "nombre": "Centro Médico Restrepo",
+   "direccion": "",
+   "telefono": "(601) 375 9000",
+   "fuente": "epssanitas.com instalaciones",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Bogotá",
+   "tipo": "Centro médico / urgencias",
+   "nombre": "Centro Médico Calle 80",
+   "direccion": "Calle 80 # 89A-40",
+   "telefono": "(601) 375 9000",
+   "fuente": "directorio de terceros",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Bogotá",
+   "tipo": "Centro médico / urgencias",
+   "nombre": "Centro Médico Calle 106",
+   "direccion": "Calle 106 # 45-76",
+   "telefono": "(601) 375 9000",
+   "fuente": "directorio de terceros",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Bogotá",
+   "tipo": "Centro médico / urgencias",
+   "nombre": "Centro Médico Cedritos",
+   "direccion": "Av. 19 # 148-22",
+   "telefono": "(601) 375 9000",
+   "fuente": "directorio de terceros",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Bogotá",
+   "tipo": "Centro médico / urgencias",
+   "nombre": "Unidad de Urgencias Norte",
+   "direccion": "Carrera 62 # 14-41",
+   "telefono": "(601) 375 9000",
+   "fuente": "EPS Sanitas PDF 2022",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Bogotá",
+   "tipo": "Centro médico / urgencias",
+   "nombre": "Sede 24 horas Calle 163A",
+   "direccion": "Calle 163A # 22-22",
+   "telefono": "(601) 375 9000",
+   "fuente": "EPS Sanitas PDF 2022",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Medellín",
+   "tipo": "Centro médico",
+   "nombre": "Centro Médico Medellín (C.C. Punto Clave)",
+   "direccion": "Carrera 46 # 27-35",
+   "telefono": "(604) 590 8383",
+   "fuente": "EPS Sanitas PDF 2022",
+   "confianza": "baja",
+   "nota": "Otra fuente: Calle 27 # 46-50"
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Cali",
+   "tipo": "Centro médico / urgencias",
+   "nombre": "Centro Médico Calle 5E",
+   "direccion": "Calle 5E # 42A-35",
+   "telefono": "(602) 398 9340",
+   "fuente": "PDF 2022 / directorio",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Cali",
+   "tipo": "Centro médico / urgencias",
+   "nombre": "Centro Médico Calle 20 Norte",
+   "direccion": "Calle 20 Norte # 5A-04",
+   "telefono": "(602) 398 9340",
+   "fuente": "PDF 2022 / directorio",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Cali",
+   "tipo": "Centro médico / urgencias",
+   "nombre": "Centro Médico Flora Industrial",
+   "direccion": "",
+   "telefono": "(602) 398 9340",
+   "fuente": "PDF 2022 / directorio",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Cali",
+   "tipo": "Centro médico / urgencias",
+   "nombre": "Unidad de Urgencias Tequendama",
+   "direccion": "Av. Roosevelt # 43-18",
+   "telefono": "(602) 398 9340",
+   "fuente": "PDF 2022 / directorio",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Barranquilla",
+   "tipo": "Centro médico",
+   "nombre": "Centro Médico Alto Prado",
+   "direccion": "Carrera 46 # 79-191",
+   "telefono": "(605) 322 6888",
+   "fuente": "PDF oficial / directorio",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Barranquilla",
+   "tipo": "Centro médico",
+   "nombre": "Centro Médico Nuevo Horizonte",
+   "direccion": "Carrera 47 # 84-72",
+   "telefono": "(605) 322 6888",
+   "fuente": "PDF oficial / directorio",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Barranquilla",
+   "tipo": "Centro médico",
+   "nombre": "Centro Médico Calle 82",
+   "direccion": "Calle 82 # 51B-37",
+   "telefono": "(605) 322 6888",
+   "fuente": "PDF oficial / directorio",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Barranquilla",
+   "tipo": "Centro médico",
+   "nombre": "Centro Médico Av. Murillo",
+   "direccion": "Av. Murillo # 19-162",
+   "telefono": "(605) 322 6888",
+   "fuente": "PDF oficial / directorio",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Soledad",
+   "tipo": "Centro médico",
+   "nombre": "Centro Médico Soledad",
+   "direccion": "Calle 30, km 7 Autopista Aeropuerto",
+   "telefono": "(605) 322 6888",
+   "fuente": "EPS Sanitas PDF 2022",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Bucaramanga",
+   "tipo": "Centro médico",
+   "nombre": "Centro Médico Bucaramanga",
+   "direccion": "Carrera 32 # 48-33",
+   "telefono": "(607) 685 2985",
+   "fuente": "directorio / PDF 2022",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Bucaramanga",
+   "tipo": "Centro médico",
+   "nombre": "Centro Médico Bolarquí",
+   "direccion": "Calle 54 # 28-10",
+   "telefono": "(607) 685 2985",
+   "fuente": "directorio / PDF 2022",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Bucaramanga",
+   "tipo": "Centro médico",
+   "nombre": "Centro Médico Calle 54",
+   "direccion": "Calle 54 # 31-151",
+   "telefono": "(607) 685 2985",
+   "fuente": "directorio / PDF 2022",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "sanitas",
+   "ciudad": "Bucaramanga",
+   "tipo": "Centro médico",
+   "nombre": "CUB Conucos",
+   "direccion": "Calle 58 # 32-09",
+   "telefono": "(607) 685 2985",
+   "fuente": "directorio / PDF 2022",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "tipo": "IPS / sede de salud",
+   "nombre": "IPS SURA Industriales (Salud SURA)",
+   "direccion": "Cra 48 # 26A-50, Av. Industriales",
+   "telefono": "604 448 61 15",
+   "fuente": "IPS SURA PDF sedes / sura.co",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "tipo": "IPS / sede de salud",
+   "nombre": "IPS SURA Centro",
+   "direccion": "Cra 43 # 50-58",
+   "telefono": "604 448 61 15",
+   "fuente": "IPS SURA PDF sedes / sura.co",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "tipo": "IPS / sede de salud",
+   "nombre": "IPS SURA Molinos",
+   "direccion": "Cra 82C # 30A-150, C.C. Los Molinos",
+   "telefono": "604 448 61 15",
+   "fuente": "IPS SURA PDF sedes / sura.co",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Medellín",
+   "tipo": "IPS / sede de salud",
+   "nombre": "Salud SURA El Tesoro / Poblado",
+   "direccion": "Cra 43A # 18 Sur-135, local 325",
+   "telefono": "604 448 61 15",
+   "fuente": "IPS SURA PDF sedes / sura.co",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "tipo": "IPS / sede de salud",
+   "nombre": "Salud SURA Usaquén",
+   "direccion": "Calle 100 # 19A-35",
+   "telefono": "601 489 79 41",
+   "fuente": "sura.co sedes",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "tipo": "Oficina de atención al afiliado",
+   "nombre": "Oficina EPS SURA Calle 31",
+   "direccion": "Calle 31 # 13A-51, locales 19 y 20",
+   "telefono": "601 489 79 41",
+   "fuente": "epssura.com oficinas",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bogotá",
+   "tipo": "Oficina de atención al afiliado",
+   "nombre": "Oficina EPS SURA Plaza Central",
+   "direccion": "Kr 65 # 11-50, local 2-48, C.C. Plaza Central",
+   "telefono": "601 489 79 41",
+   "fuente": "epssura.com",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Cali",
+   "tipo": "IPS / sede de salud",
+   "nombre": "Salud SURA Chipichape",
+   "direccion": "Av. 6A Bis # 35N-64",
+   "telefono": "602 380 89 21",
+   "fuente": "sura.co sedes",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Barranquilla",
+   "tipo": "IPS / urgencias",
+   "nombre": "IPS SURA Altos Barranquilla",
+   "direccion": "Cra 50 # 79-179",
+   "telefono": "605 319 79 01",
+   "fuente": "IPS SURA PDF / sura.co",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Barranquilla",
+   "tipo": "IPS / urgencias",
+   "nombre": "Urgencias SURA Barranquilla",
+   "direccion": "Cra 49C # 80-176",
+   "telefono": "605 319 79 01",
+   "fuente": "IPS SURA PDF / sura.co",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Barranquilla",
+   "tipo": "IPS / urgencias",
+   "nombre": "Sede SURA Portal de Genovés",
+   "direccion": "Cra 24 # 1A-104, Lote C1",
+   "telefono": "605 319 79 01",
+   "fuente": "IPS SURA PDF / sura.co",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Cartagena",
+   "tipo": "IPS / sede de salud",
+   "nombre": "Sede SURA Serena del Mar",
+   "direccion": "Edificio Centro Corporativo, km 8 vía al mar",
+   "telefono": "605 642 49 46",
+   "fuente": "sura.co sedes",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "sura",
+   "ciudad": "Bucaramanga",
+   "tipo": "IPS / sede de salud",
+   "nombre": "IPS SURA Bucaramanga",
+   "direccion": "Calle 52 # 29-123",
+   "telefono": "607 691 79 41",
+   "fuente": "IPS SURA PDF",
+   "confianza": "media",
+   "nota": "Página antigua: Calle 48 # 28-45"
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Bogotá",
+   "tipo": "IPS primaria",
+   "nombre": "Viva 1A IPS Santa María del Lago",
+   "direccion": "Calle 76 # 80A-30",
+   "telefono": "(601) 307 7022",
+   "fuente": "nuevaeps.com.co / directorios",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Bogotá",
+   "tipo": "IPS primaria",
+   "nombre": "Viva 1A IPS Alquería",
+   "direccion": "Av. Cra 68 # 39-15 Sur",
+   "telefono": "(601) 307 7022",
+   "fuente": "nuevaeps.com.co / directorios",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Bogotá",
+   "tipo": "IPS primaria",
+   "nombre": "Andar IPS 20 de Julio",
+   "direccion": "Carrera 6 # 24-20 Sur",
+   "telefono": "(601) 307 7022",
+   "fuente": "nuevaeps.com.co / directorios",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Bogotá",
+   "tipo": "IPS primaria",
+   "nombre": "Andar IPS Kennedy",
+   "direccion": "Calle 38 Sur # 78-40",
+   "telefono": "(601) 307 7022",
+   "fuente": "nuevaeps.com.co / directorios",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Bogotá",
+   "tipo": "IPS primaria",
+   "nombre": "Bienestar IPS Chapinero",
+   "direccion": "Carrera 14A # 68-31",
+   "telefono": "(601) 307 7022",
+   "fuente": "nuevaeps.com.co / directorios",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Bogotá",
+   "tipo": "IPS primaria",
+   "nombre": "Viva 1A IPS Kennedy",
+   "direccion": "",
+   "telefono": "(601) 307 7022",
+   "fuente": "nuevaeps.com.co / directorios",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Bogotá",
+   "tipo": "IPS primaria",
+   "nombre": "Viva 1A IPS Las Américas",
+   "direccion": "",
+   "telefono": "(601) 307 7022",
+   "fuente": "nuevaeps.com.co / directorios",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Bogotá",
+   "tipo": "IPS primaria",
+   "nombre": "Viva 1A IPS Marly",
+   "direccion": "",
+   "telefono": "(601) 307 7022",
+   "fuente": "nuevaeps.com.co / directorios",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Bogotá",
+   "tipo": "IPS primaria",
+   "nombre": "Viva 1A IPS Toberín",
+   "direccion": "",
+   "telefono": "(601) 307 7022",
+   "fuente": "nuevaeps.com.co / directorios",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Bogotá",
+   "tipo": "IPS primaria",
+   "nombre": "Bienestar IPS Fontibón",
+   "direccion": "",
+   "telefono": "(601) 307 7022",
+   "fuente": "nuevaeps.com.co / directorios",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Medellín",
+   "tipo": "Oficina de atención al afiliado",
+   "nombre": "Oficina Nueva EPS Medellín",
+   "direccion": "Carrera 46 # 47-66, local 3002",
+   "telefono": "01 8000 95 44 00",
+   "fuente": "Nueva EPS PDF oficinas oct-2025",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Medellín",
+   "tipo": "Oficina de atención al afiliado",
+   "nombre": "Dirección Regional Andina",
+   "direccion": "Edificio Hotel BH, Los Balsos",
+   "telefono": "01 8000 95 44 00",
+   "fuente": "nuevaeps.com.co canales",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Barranquilla",
+   "tipo": "Oficina de atención al afiliado",
+   "nombre": "Oficina Nueva EPS",
+   "direccion": "Carrera 53 # 72-96",
+   "telefono": "01 8000 95 44 00",
+   "fuente": "Nueva EPS PDF oficinas oct-2025",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Barranquilla",
+   "tipo": "Oficina de atención al afiliado",
+   "nombre": "Oficina Nueva EPS",
+   "direccion": "Calle 45 # 9F-48",
+   "telefono": "01 8000 95 44 00",
+   "fuente": "Nueva EPS PDF oficinas oct-2025",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Barranquilla",
+   "tipo": "Oficina de atención al afiliado",
+   "nombre": "Dirección Regional Norte",
+   "direccion": "Carrera 54 # 72-180",
+   "telefono": "01 8000 95 44 00",
+   "fuente": "nuevaeps.com.co canales",
+   "confianza": "media",
+   "nota": ""
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Cali",
+   "tipo": "Oficina de atención al afiliado",
+   "nombre": "Oficina Nueva EPS",
+   "direccion": "Av. 4 Norte # 24A-37",
+   "telefono": "01 8000 95 44 00",
+   "fuente": "Nueva EPS PDF oficinas oct-2025",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Cali",
+   "tipo": "Oficina de atención al afiliado",
+   "nombre": "Oficina Nueva EPS",
+   "direccion": "Carrera 43 # 9A-60",
+   "telefono": "01 8000 95 44 00",
+   "fuente": "Nueva EPS PDF oficinas oct-2025",
+   "confianza": "alta",
+   "nota": ""
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Bucaramanga",
+   "tipo": "Oficina de atención al afiliado",
+   "nombre": "Oficina Nueva EPS",
+   "direccion": "Carrera 35 # 52-91, Cabecera del Llano",
+   "telefono": "01 8000 95 44 00",
+   "fuente": "sitio no oficial",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Cúcuta",
+   "tipo": "Oficina de atención al afiliado",
+   "nombre": "Oficina Nueva EPS",
+   "direccion": "Av. 1E # 14A-17, Caobos",
+   "telefono": "01 8000 95 44 00",
+   "fuente": "sitio no oficial",
+   "confianza": "baja",
+   "nota": ""
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Cartagena",
+   "tipo": "Oficina de atención al afiliado",
+   "nombre": "Oficina Nueva EPS",
+   "direccion": "Av. Jiménez # 19-71, Manga",
+   "telefono": "01 8000 95 44 00",
+   "fuente": "sitio no oficial",
+   "confianza": "baja",
+   "nota": ""
+  }
+ ]
+}

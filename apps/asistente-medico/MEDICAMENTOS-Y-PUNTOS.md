@@ -52,3 +52,8 @@ Cada punto de la base dice su **confianza**:
 - Nueva EPS: nuevaeps.com.co/paso_a_paso_colsubsidio, La FM (feb-2026), El Tiempo, El País, El Heraldo (Propharmacy), Semana y El Espectador (Drogas La Rebaja).
 - Sura: Cruz Verde (plan de continuidad por ciudad), epssura.com (contingencia sismo, medicamentos, oficinas), Cartilla PBS EPS Sura ene-2026, ABC de entrega de medicamentos.
 - Medicamentos: INVIMA (desabastecimientos, vitales no disponibles), MinSalud (listado 2026), Farmatodo, Farmaccos, Ayudo.org.
+
+## Directorio de centros médicos, oficinas y profesionales (v2)
+- `datos/directorio-atencion.json`: 55 sedes (centros médicos Sanitas, IPS SURA, IPS primarias y oficinas de Nueva EPS) en Bogotá, Medellín, Cali, Barranquilla, Soledad, Bucaramanga, Cartagena y Cúcuta, más líneas de citas de Sanitas por ciudad.
+- **Profesionales:** ninguna EPS publica su lista de médicos. Fuentes: REPS (todas las IPS y profesionales independientes habilitados), ReTHUS (verificar a un médico) y el directorio PAC de Nueva EPS. La app arma "Mis médicos" sola, con cada foto de orden o fórmula.
+- **Siguiente para completarlo:** descargar el REPS completo (datos.gov.co / prestadores.minsalud.gov.co), filtrarlo por las ciudades principales y cruzarlo con la red de cada EPS. Esos dos sitios hay que agregarlos al entorno `negocio-digital-ia`.
