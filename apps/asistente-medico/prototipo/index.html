@@ -226,6 +226,7 @@ let TTS=null,DICT=null,AI=null;
 (async()=>{try{AI=await window.claude?.use?.('sample')}catch(e){}S.aiReady=true;aiStatus()})();
 setTimeout(()=>{if(!S.aiReady)aiStatus()},4000);
 (async()=>{try{S.P=await window.claude?.use?.('permissions')}catch(e){}})();
+if(!(navigator.userAgentData?.brands||[]).some(b=>/Chrom/i.test(b.brand))&&!/Chrome|CriOS|Edg\//.test(navigator.userAgent)){const n=document.createElement('div');n.textContent='Abre este prototipo en Google Chrome para que Clara te escuche y te hable.';n.style.cssText='background:#e5383b;color:#fff;font-weight:700;padding:10px 16px;text-align:center';document.body.prepend(n)}
 async function aiStatus(){const el=$('aist');if(!el)return;let st='';try{const P=await window.claude?.use?.('permissions');if(P)st=await P.state('sample')}catch(e){}
  if(AI&&st!=='denied'){el.textContent=st==='prompt'?'IA: toca la cruz para empezar':'IA: activa';el.className='aist on'}
  else{el.textContent=!window.claude?'IA: no disponible aquí (modo básico)':st==='denied'?'IA: permiso negado':'IA: no disponible aquí (modo básico)';el.className='aist off'}

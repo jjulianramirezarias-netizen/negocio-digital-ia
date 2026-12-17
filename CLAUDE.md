@@ -12,6 +12,7 @@
 - Leer solo los archivos necesarios (partes, no archivos enteros). Reutilizar lo ya hecho.
 - Preguntar solo si de verdad hay bloqueo; si hay un default razonable, usarlo y decirlo en una línea.
 - No verificar dos veces lo que ya funcionó.
+- Navegador: siempre Chrome (pruebas, prototipos y apps web). Nunca Safari.
 - Cumplir `agentes/PRESUPUESTO-TOKENS.md` (topes S/M/L). Medir: `python3 herramientas/tokens.py`.
 
 ## Continuidad entre sesiones (Code, Claude normal, Duet/Cowork)
