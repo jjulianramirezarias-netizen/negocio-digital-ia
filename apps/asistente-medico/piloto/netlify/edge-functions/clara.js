@@ -13,14 +13,17 @@ export default async (req) => {
   const baseURL = Netlify.env.get("ANTHROPIC_BASE_URL");
   if (!apiKey) return Response.json({ error: "falta_api_key" }, { status: 500 });
 
-  const { system, messages, tools = [], web = false, container } = await req.json();
+  const { system, messages, tools = [], web = false, container, model: pedido, voz = false } = await req.json();
+  const MODELOS = ["claude-opus-5-5", "claude-sonnet-5-5", "claude-haiku-5-5"];
+  const model = MODELOS.includes(pedido) ? pedido : (Netlify.env.get("CLARA_MODEL") || "claude-opus-5-5");
   const T = tools.map((t) => ({ name: t.name, description: t.description, input_schema: t.input_schema || { type: "object" } }));
   if (web) T.push({ type: "web_search_20260318", name: "web_search", max_uses: 3 });
 
   const client = new Anthropic({ apiKey, ...(baseURL ? { baseURL } : {}) });
   const params = {
-    model: "claude-opus-5-5",
-    max_tokens: 8000,
+    model,
+    max_tokens: voz ? 1500 : 8000,
+    ...(model === "claude-sonnet-5-5" ? { thinking: { type: "between_tools" } } : {}),
     output_config: { effort: "low" }, // conversación por voz: respuestas rápidas
     system,
     messages,

@@ -33,7 +33,7 @@ async function sample(input,opts={}){
   let text='',container,sources=[];
   for(let round=0;round<8;round++){
     let roundText='';
-    const m=await call({system,messages,tools,web:!!opts.webSearch,container},d=>{roundText+=d;opts.onText&&opts.onText({text:text+roundText,delta:d})},opts.signal);
+    const m=await call({system,messages,tools,web:!!opts.webSearch,container,voz:true},d=>{roundText+=d;opts.onText&&opts.onText({text:text+roundText,delta:d})},opts.signal);
     if(m.container?.id)container=m.container.id;
     for(const b of m.content||[]){if(b.type==='text')text+=b.text;if(b.type==='web_search_tool_result'&&Array.isArray(b.content))for(const s of b.content)if(s.url)sources.push({url:s.url,title:s.title})}
     if(m.stop_reason==='refusal'){text=text||'Prefiero no responder eso. Si es sobre tu salud, consúltalo con tu médico.';break}

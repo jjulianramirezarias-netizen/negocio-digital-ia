@@ -46,12 +46,15 @@ export default async (req) => {
     const gKey = env("GEMINI_API_KEY");
     const gBase = (env("GOOGLE_GEMINI_BASE_URL") || "https://generativelanguage.googleapis.com").replace(/\/$/, "");
     if (gKey) {
-      const r = await fetch(`${gBase}/v1beta/models/gemini-3-flash-preview:generateContent`, {
+      const pedir = (extra) => fetch(`${gBase}/v1beta/models/gemini-3-flash-preview:generateContent`, {
         method: "POST",
         headers: { "x-goog-api-key": gKey, "content-type": "application/json" },
-        body: JSON.stringify({ contents: [{ role: "user", parts: [{ text: "Transcribe exactamente lo que dice esta persona en español. Responde solo con el texto; si no hay voz, responde vacío." }, { inline_data: { mime_type: mime.split(";")[0], data: audio } }] }] }),
+        body: JSON.stringify({ contents: [{ role: "user", parts: [{ text: "Transcribe exactamente lo que dice esta persona en español. Responde solo con el texto; si no hay voz, responde vacío." }, { inline_data: { mime_type: mime.split(";")[0], data: audio } }] }], ...extra }),
       });
-      if (r.ok) { const j = await r.json(); return Response.json({ text: (j.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join("").trim(), via: "gemini" }); }
+      // sin "pensar": transcribir no lo necesita y así es mucho más rápido
+      let r = await pedir({ generationConfig: { thinkingConfig: { thinkingLevel: "minimal" } } });
+      if (r.status === 400) r = await pedir({});
+      if (r.ok) { const j = await r.json(); return Response.json({ text: (j.candidates?.[0]?.content?.parts || []).filter((p) => !p.thought).map((p) => p.text || "").join("").trim(), via: "gemini" }); }
       err += " | gemini_" + r.status + " " + (await r.text()).slice(0, 200);
     }
     return Response.json({ error: "stt_fallo", detalle: err }, { status: 502 });
