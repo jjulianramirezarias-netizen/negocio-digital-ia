@@ -124,7 +124,7 @@ input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
     <div id="portal" hidden></div>
     <button class="orb mini" id="mini" aria-label="Hablar con la asistente" hidden></button>
     <div class="dock">
-      <div class="sub" id="sub" aria-live="polite"><em>Clara:</em> Toca la burbuja y háblame. Yo me encargo.</div>
+      <div class="sub" id="sub" aria-live="polite"><em>Clara:</em> Toca la cruz y háblame. Yo me encargo.</div>
       <div class="row">
         <button class="side" id="cc" aria-pressed="true" aria-label="Subtítulos">CC</button>
         <button class="bubble" id="bubble" aria-label="Hablar con el asistente">
@@ -202,6 +202,7 @@ function render(){
  const e=EPS[S.eps];let h='';
  document.querySelector('.dock').classList.toggle('chat',S.tab==='chat');
  {const m=$('mini');if(!m.innerHTML)m.innerHTML=ORBSVG;const was=!m.hidden;m.hidden=S.tab==='chat';if(!m.hidden&&!was){m.classList.remove('fly');void m.offsetWidth;m.classList.add('fly')}}
+ $('sub').hidden=!S.cc||(S.tab==='chat'&&!S.portal);
  $('nb').textContent=S.notifs.filter(n=>!n.done).length;
  if(S.tab==='chat'){
   $('view').innerHTML=`${/negado/.test(S.aiNote||'')?'<button class="fix" id="fixai">Volver a dar permiso a Clara</button>':''}<div class="orbwrap"><button class="orb ${S.orb||''}" id="orb" aria-label="Hablar con la asistente">${ORBSVG}</button><div class="orbtxt" id="orbtxt">${esc(S.orbTxt||'Toca la cruz y háblame')}</div></div><div class="log">${S.log.map(m=>`<div class="msg ${m.r}">${m.r==='act'?'✓ ':''}${esc(m.t)}${m.src&&m.src.length?`<div style="font-size:13px;margin-top:6px">Fuentes: ${m.src.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a>`).join(' · ')}</div>`:''}</div>`).join('')}</div>${S.wa?waBox():''}`;
@@ -399,7 +400,7 @@ $('eps').value=S.eps;
 $('eps').onchange=e=>{S.eps=e.target.value;S.home={};render();speak(`Listo, ahora estás con ${EPS[S.eps].n}.`)};
 $('city').onchange=e=>{S.city=e.target.value;S.home={};render();speak(`Perfecto, ${S.city}. Elige tu oficina principal en Resumen.`)};
 render();
-setTimeout(()=>{const n=S.notifs.find(x=>x.hoy&&!x.done);if(n)show(`<em>Aviso de hoy:</em> ${esc(n.x)}`)},1200);
+setTimeout(()=>{const n=S.notifs.find(x=>x.hoy&&!x.done);if(n&&S.log.length<=1)show(`<em>Aviso de hoy:</em> ${esc(n.x)}`)},1200);
 }
 </script>
 
