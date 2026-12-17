@@ -1,0 +1,38 @@
+{
+  "verificado": "2026-12-17",
+  "nota": "Datos públicos; verificar en la web oficial antes de lanzar. El gestor farmacéutico depende del municipio.",
+  "eps": [
+    {
+      "id": "nueva-eps", "nombre": "Nueva EPS", "afiliados_aprox": 11400000,
+      "web": "https://www.nuevaeps.com.co",
+      "lineas": {"bogota": "(601) 307 7022", "nacional": "01 8000 95 44 00", "whatsapp": "321 445 9657"},
+      "app": "Nueva EPS (Android/iOS)",
+      "autorizaciones": ["Oficina Virtual web", "App", "WhatsApp", "Oficina de atención al afiliado"],
+      "citas": ["IPS básica asignada (medicina general)", "Especialista: con orden + número de autorización en la IPS indicada"],
+      "medicamentos": {"gestores_2026": ["Cafam", "Disfarma", "Colsubsidio", "Offimedicas", "Drogas La Rebaja (Ibagué, Girardot, Soacha)", "Propharmacy (Atlántico)"], "requisitos": ["Fórmula vigente", "Autorización si aplica", "Documento de identidad"]},
+      "alertas": ["Intervenida por Supersalud", "Cambios frecuentes de gestor farmacéutico"]
+    },
+    {
+      "id": "sanitas", "nombre": "EPS Sanitas", "afiliados_aprox": 5700000,
+      "web": "https://www.epssanitas.com",
+      "lineas": {"nacional": "01 8000 940 304"},
+      "app": "EPS Sanitas (Android/iOS)",
+      "autorizaciones": ["App EPS Sanitas", "Oficina Virtual web"],
+      "citas": ["App", "Línea telefónica", "Presencial en Centros Médicos Sanitas"],
+      "medicamentos": {"gestores_2026": ["Colsubsidio (Bogotá, 29 sedes desde 1-nov-2026)", "Otros según municipio: consultar Red de atención"], "requisitos": ["Fórmula vigente", "Autorización si aplica", "Documento de identidad"]},
+      "alertas": ["Cruz Verde dejó de dispensar en oct 2026", "Medida cautelar Supersalud nov 2026"]
+    },
+    {
+      "id": "sura", "nombre": "EPS Sura", "afiliados_aprox": 5000000,
+      "web": "https://www.epssura.com",
+      "lineas": {"nacional": "01 8000 519 519", "whatsapp": "317 518 0237"},
+      "app": "Seguros SURA (Android/iOS)",
+      "autorizaciones": ["epssura.com > Afiliados > Autorizaciones", "WhatsApp", "Tibot (asistente web)"],
+      "citas": ["epssura.com > Citas y turnos (pedir y cancelar)"],
+      "medicamentos": {"gestores_2026": ["Proveedor visible en epssura.com > Medicamentos", "Farmadomicilios (domicilio)"], "requisitos": ["Renovar fórmula cada mes en la web o WhatsApp", "Documento de identidad"]},
+      "alertas": ["Supersalud revisa alza de reclamos (2026)"]
+    }
+  ],
+  "pagos_2026": {"uvb": 12110, "cuota_moderadora": {"menos_2_smmlv": 5000, "2_a_5_smmlv": 20100, "mas_5_smmlv": 52800}, "subsidiado": "Sin cuota moderadora; copago máx 10% con tope anual"},
+  "emergencia": {"linea": "123", "regla": "Ante síntomas de alarma, urgencias o 123. El asistente no diagnostica."}
+}
