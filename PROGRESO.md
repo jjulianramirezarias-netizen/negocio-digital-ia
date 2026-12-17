@@ -27,3 +27,4 @@
 - 2026-12-17 (v9): un toque al círculo = conversación abierta continua (micrófono queda escuchando, ignora el eco mientras ella habla). La IA navega sola a la pantalla de lo pedido y el círculo vuela a la esquina (mini, sigue escuchando, subtítulos al lado). Otro toque cierra.
 - 2026-12-17 (v10): nombre de la asistente: CLARA (enfermera virtual, se presenta como IA). Herramienta buscar_en_web (sample webSearch, sin datos personales) con fuentes visibles en chat y subtítulos. Artifact v10 con capability sample.webSearch.
 - 2026-12-17: Clara = ASISTENTE de salud (no médica ni enfermera), modo charla, regla de veracidad (no inventa; busca en fuentes oficiales o dice que no está segura).
+- 2026-12-17: Julián aprobó el nombre CLARA (definitivo).
