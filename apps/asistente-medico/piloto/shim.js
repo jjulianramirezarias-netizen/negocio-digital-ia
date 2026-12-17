@@ -63,28 +63,42 @@ function makeDictation(){const SR=window.SpeechRecognition||window.webkitSpeechR
     stop(){on=false;try{rec&&rec.stop()}catch(e){}return Promise.resolve()},active(){return on},
     onPartial(f){H.p.push(f);return()=>{}},onFinal(f){H.f.push(f);return()=>{}},onState(f){H.s.push(f);return()=>{}}};
 }
-/* iPhone (y navegadores sin reconocimiento): graba, detecta cuándo terminas de hablar y transcribe en el servidor */
+/* iPhone (y navegadores sin reconocimiento): graba, detecta cuándo terminas de hablar y transcribe en el servidor.
+   Rápido: a los 0,35 s de silencio ya manda lo grabado (sin parar de grabar); si sigues callado, esa respuesta vale; si vuelves a hablar, se descarta. */
+async function stt(blob){const t0=performance.now();
+  const r=await fetch('/api/voz?op=stt',{method:'POST',headers:{'content-type':(blob.type||'audio/mp4').split(';')[0],'x-clara-code':getCode()},body:blob});
+  const j=await r.json().catch(()=>({}));window.__claraSTTms=Math.round(performance.now()-t0);
+  const t=String(j.text||'').trim();return r.ok&&/[a-záéíóúñü0-9]/i.test(t)&&!/^\[?silencio\]?\.?$/i.test(t)?t:''}
 function makeRecorderDictation(){
   if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder)return null;
-  let on=false,paused=false,stream=null,ctx=null,an=null,timer=null,rec=null,chunks=[],talking=false,loud=0,quiet=0;
+  const FR=40,SPEC=350,END=700,MAX=20000; // ms por cuadro, silencio para adelantar, silencio final, máximo
+  let on=false,paused=false,stream=null,ctx=null,an=null,timer=null,rec=null,chunks=[],talking=false,loud=0,quiet=0,spec=null,seq=0,tStart=0;
   const H={p:[],f:[],s:[]};const emit=(k,v)=>H[k].forEach(f=>{try{f(v)}catch(e){}});
   const mime=['audio/mp4','audio/webm;codecs=opus','audio/webm'].find(m=>MediaRecorder.isTypeSupported?.(m))||'';
+  const blobNow=()=>new Blob(chunks,{type:(rec&&rec.mimeType)||mime||'audio/mp4'});
+  function done(text){talking=false;spec=null;loud=quiet=0;const r=rec;rec=null;if(r){r.onstop=null;try{r.state!=='inactive'&&r.stop()}catch(e){}}
+    if(text)emit('f',{text});else emit('p',{text:''})}
+  function full(){const r=rec;if(!r)return;r.onstop=async()=>{const b=blobNow();if(b.size<3000){done('');return}emit('p',{text:'(entendiendo…)'});try{done(await stt(b))}catch(e){done('')}};try{r.stop()}catch(e){done('')}}
+  function speculate(){const my={id:++seq,live:true,res:undefined};spec=my;try{rec.requestData()}catch(e){}
+    setTimeout(()=>{if(!my.live)return;const b=blobNow();if(b.size<3000){my.res='';return}emit('p',{text:'(entendiendo…)'});
+      stt(b).then(t=>{my.res=t;if(my.live&&spec===my&&talking&&t)done(t)}).catch(()=>{my.res=''})},60)}
   async function openMic(){stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}});
     const src=ctx.createMediaStreamSource(stream);an=ctx.createAnalyser();an.fftSize=1024;src.connect(an);loud=quiet=0;talking=false;
     const buf=new Float32Array(an.fftSize);clearInterval(timer);
     timer=setInterval(()=>{if(!an||paused)return;an.getFloatTimeDomainData(buf);let e=0;for(const x of buf)e+=x*x;const rms=Math.sqrt(e/buf.length);
-      if(rms>0.025){loud++;quiet=0}else{quiet++;loud=0}
-      if(!talking&&loud>=3){talking=true;chunks=[];rec=new MediaRecorder(stream,mime?{mimeType:mime}:{});rec.ondataavailable=ev=>ev.data.size&&chunks.push(ev.data);rec.onstop=send;rec.start();emit('p',{text:'…'})}
-      if(talking&&(quiet>=14||(rec&&Date.now()-rec._t>20000))){talking=false;try{rec.stop()}catch(e){}}
-      if(rec&&!rec._t)rec._t=Date.now();
-    },50);
+      if(rms>0.022){loud++;quiet=0}else{quiet++;if(quiet>2)loud=0}
+      if(!talking&&loud>=2){talking=true;chunks=[];spec=null;tStart=Date.now();rec=new MediaRecorder(stream,mime?{mimeType:mime}:{});rec.ondataavailable=ev=>ev.data.size&&chunks.push(ev.data);rec.start(1000);emit('p',{text:'…'});return}
+      if(!talking)return;
+      if(loud>=2&&spec){spec.live=false;spec=null}                       // volvió a hablar: lo adelantado no vale
+      const sil=quiet*FR;
+      if(sil>=SPEC&&!spec)speculate();
+      if(sil>=END||Date.now()-tStart>MAX){
+        if(spec&&spec.res===undefined)return;                             // ya va en camino: esperar esa respuesta
+        if(spec&&spec.res){done(spec.res);return}
+        if(spec)spec.live=false;spec=null;talking=false;full()}         // sin respuesta útil: archivo completo
+    },FR);
     emit('s',{state:'listening'});}
-  function closeMic(){clearInterval(timer);timer=null;try{rec&&rec.state!=='inactive'&&rec.stop()}catch(e){}talking=false;stream&&stream.getTracks().forEach(t=>t.stop());stream=null;an=null}
-  async function send(){const blob=new Blob(chunks,{type:(rec&&rec.mimeType)||mime||'audio/mp4'});if(blob.size<4000)return;
-    emit('p',{text:'(entendiendo…)'});
-    try{const b64=await new Promise(ok=>{const fr=new FileReader();fr.onload=()=>ok(String(fr.result).split(',')[1]);fr.readAsDataURL(blob)});
-      const r=await fetch('/api/voz',{method:'POST',headers:{'content-type':'application/json','x-clara-code':getCode()},body:JSON.stringify({op:'stt',audio:b64,mime:blob.type})});
-      const j=await r.json();if(j.text&&j.text.trim())emit('f',{text:j.text.trim()});else emit('p',{text:''})}catch(e){emit('p',{text:''})}}
+  function closeMic(){clearInterval(timer);timer=null;if(spec)spec.live=false;spec=null;const r=rec;rec=null;if(r){r.onstop=null;try{r.state!=='inactive'&&r.stop()}catch(e){}}talking=false;stream&&stream.getTracks().forEach(t=>t.stop());stream=null;an=null}
   return {
     start(){on=true;paused=false;ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();ctx.resume?.();emit('s',{state:'starting'});
       return openMic().catch(e=>{on=false;emit('s',{state:'idle',reason:'not_granted'});throw {code:'not_granted'}})},
@@ -93,6 +107,7 @@ function makeRecorderDictation(){
     resume(){if(!on||!paused)return;paused=false;openMic().catch(()=>{})},
     onPartial(f){H.p.push(f);return()=>{}},onFinal(f){H.f.push(f);return()=>{}},onState(f){H.s.push(f);return()=>{}}};
 }
+window.__claraSTT=stt;
 const IOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const DICT=(!IOS&&makeDictation())||makeRecorderDictation();
 window.__claraMic=DICT;

@@ -2,6 +2,9 @@
 // La clave ANTHROPIC_API_KEY y el código CLARA_CODE viven en Netlify (variables de entorno).
 import Anthropic from "@anthropic-ai/sdk";
 
+// Recordamos qué forma de llamar funcionó, para no perder un viaje de ida y vuelta en cada turno.
+let modoOk = 0;
+
 export default async (req) => {
   if (req.method !== "POST") return new Response("Solo POST", { status: 405 });
   const code = Netlify.env.get("CLARA_CODE");
@@ -19,14 +22,25 @@ export default async (req) => {
   const T = tools.map((t) => ({ name: t.name, description: t.description, input_schema: t.input_schema || { type: "object" } }));
   if (web) T.push({ type: "web_search_20260318", name: "web_search", max_uses: 3 });
 
+  // Caché del prompt: la parte fija (instrucciones + herramientas) y la conversación se leen de caché en cada turno.
+  let sys = system;
+  if (typeof system === "string" && system.includes("\n§§\n")) {
+    const [fijo, vivo] = system.split("\n§§\n");
+    sys = [{ type: "text", text: fijo, cache_control: { type: "ephemeral" } }, { type: "text", text: vivo }];
+  } else if (typeof system === "string") sys = system.replace("\n§§", "");
+  const msgs = messages.map((m) => ({ ...m }));
+  const ult = msgs[msgs.length - 1];
+  if (ult && typeof ult.content === "string") ult.content = [{ type: "text", text: ult.content, cache_control: { type: "ephemeral" } }];
+  else if (ult && Array.isArray(ult.content) && ult.content.length) { ult.content = ult.content.map((b) => ({ ...b })); ult.content[ult.content.length - 1].cache_control = { type: "ephemeral" }; }
+
   const client = new Anthropic({ apiKey, ...(baseURL ? { baseURL } : {}) });
   const params = {
     model,
     max_tokens: voz ? 1500 : 8000,
     ...(model === "claude-sonnet-5-5" ? { thinking: { type: "between_tools" } } : {}),
     output_config: { effort: "low" }, // conversación por voz: respuestas rápidas
-    system,
-    messages,
+    system: sys,
+    messages: msgs,
     ...(T.length ? { tools: T } : {}),
     ...(container ? { container } : {}),
   };
@@ -36,19 +50,26 @@ export default async (req) => {
     async start(ctrl) {
       const send = (o) => ctrl.enqueue(enc.encode(JSON.stringify(o) + "\n"));
       try {
+        const t0 = Date.now();
+        const sinCache = { ...params, system: typeof system === "string" ? system.replace("\n§§\n", "\n") : system, messages };
         const sinWeb = { ...params, tools: (params.tools || []).filter((t) => !t.type) };
         if (!sinWeb.tools.length) delete sinWeb.tools;
         const intentos = [
           () => client.beta.messages.stream({ ...params, betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" }),
           () => client.messages.stream(params),
+          () => client.messages.stream(sinCache),
           () => client.messages.stream(sinWeb),
         ];
         let ultimo;
-        for (const crear of intentos) {
+        for (let i = modoOk; i < intentos.length; i++) {
+          let primera = 0;
           try {
-            const stream = crear();
-            stream.on("text", (d) => send({ t: "text", d }));
-            send({ t: "final", m: await stream.finalMessage() });
+            const stream = intentos[i]();
+            stream.on("text", (d) => { if (!primera) primera = Date.now() - t0; send({ t: "text", d }); });
+            const m = await stream.finalMessage();
+            m.clara = { modo: i, primera, total: Date.now() - t0 };
+            send({ t: "final", m });
+            modoOk = i;
             ultimo = null;
             break;
           } catch (e) {
