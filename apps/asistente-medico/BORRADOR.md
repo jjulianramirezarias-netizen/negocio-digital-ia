@@ -83,3 +83,12 @@ Flutter (Android/iOS) + almacenamiento local cifrado (SQLite/Isar) + Supabase op
 
 ## Siguiente
 Comentarios de Julián al prototipo ➜ nombre ➜ pantallas finales ➜ Flutter.
+
+## v3 (dictado 17-dic): una IA de asistencia médica a la que se le habla
+- **Todo por voz:** la persona toca la burbuja y habla. La IA entiende y **ejecuta**: agenda la cita, guarda el medicamento y su horario, fija la oficina, abre la pestaña, cambia la EPS o la ciudad. No da instrucciones para que la persona lo haga.
+- **Voz de mujer, natural:** cálida, de tú, frases cortas, en español de Colombia. Para la app real se recomienda **Azure Neural es-CO-SalomeNeural** (voz femenina colombiana). Alternativas: ElevenLabs, con una voz femenina latina clonada con permiso, o Google es-US Neural2-A. Ritmo 0,95 y pausas naturales.
+- **Escucha:** voz a texto en el celular (es-CO) y modo manos libres. Si la persona prefiere, también puede escribir.
+- **Conversación con memoria:** recuerda lo último que se habló y todo el perfil. Responde con los datos reales: "tu farmacia es Colsubsidio Calle 26".
+- **Fotos:** la IA lee la imagen, dice en voz alta qué es y qué sigue, y pide confirmación antes de guardarla.
+- **Límites fijos:** no diagnostica, no receta, no cambia dosis. Ante síntomas de alarma: 123 o urgencias.
+- **Prototipo v3** (mismo artifact): micrófono real, voz de Claude (con la voz femenina del navegador si la de Claude no está), IA con herramientas que hacen los cambios en la app, y lectura real de fotos.

@@ -64,7 +64,7 @@ input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
     <h1>Tu salud, en un solo lugar y por voz</h1>
     <p>Le tomas foto a la orden, la fórmula o el resultado. El asistente la lee, la guarda en la pestaña correcta y te dice dónde ir: tu IPS, tu oficina de la EPS y la farmacia con su dirección.</p>
     <p>Elige EPS y ciudad arriba del teléfono. En Resumen fijas tu oficina principal. Cada pestaña tiene su botón para tomar foto.</p>
-    <small>Prototipo v2. Las direcciones salen de la base investigada (dic-2026). Citas, fórmulas y médicos son de ejemplo. La lectura real de la foto va en la app.</small>
+    <small>Prototipo v3: toca la burbuja y habla (micrófono), ella te responde con voz de mujer y hace lo que pides; la foto la lee la IA. Las direcciones salen de la base investigada (dic-2026). Citas, fórmulas y médicos son de ejemplo. </small>
   </section>
 
   <div class="phone">
@@ -76,7 +76,7 @@ input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
     <nav class="tabs" id="tabs"></nav>
     <main id="view"></main>
     <div class="dock">
-      <div class="sub" id="sub" aria-live="polite"><em>Asistente:</em> Toca la burbuja y háblame, o tómale foto a un papel.</div>
+      <div class="sub" id="sub" aria-live="polite"><em>Asistente:</em> Toca la burbuja y háblame. Yo me encargo.</div>
       <div class="row">
         <button class="side" id="cc" aria-pressed="true" aria-label="Subtítulos">CC</button>
         <button class="bubble" id="bubble" aria-label="Hablar con el asistente">
@@ -100,7 +100,7 @@ const EPS={'nueva-eps':{n:'Nueva EPS',tel:'01 8000 95 44 00',wa:'321 445 9657'},
 const CITIES=["Bogotá", "Medellín", "Cali", "Barranquilla", "Cartagena", "Bucaramanga", "Cúcuta", "Pereira", "Manizales", "Ibagué", "Neiva", "Santa Marta", "Villavicencio", "Popayán", "Pasto", "Montería", "Valledupar", "Armenia", "Tunja"];
 const TABS=[['res','Resumen'],['serv','Servicios'],['citas','Citas'],['hist','Historial clínico'],['ord','Órdenes'],['aut','Autorizaciones'],['meds','Medicamentos'],['exa','Exámenes'],['inc','Incapacidades'],['vac','Vacunas'],['pag','Pagos'],['med','Mis médicos']];
 const KIND={meds:'Fórmula médica',ord:'Orden médica',aut:'Autorización',exa:'Resultado de examen',hist:'Historia clínica / epicrisis',inc:'Incapacidad',citas:'Cita',vac:'Carné de vacunas',pag:'Recibo de pago'};
-const S={tab:'res',eps:'sanitas',city:'Bogotá',cc:true,home:{},pend:null,
+const S={tab:'res',eps:'sanitas',city:'Bogotá',cc:true,home:{},pend:null,chat:[],
  items:{
   serv:[['Medicina general','IPS primaria · 4 veces este año'],['Ortopedia','Especialista · en trámite'],['Promoción y prevención','Control de hipertensión cada 3 meses']],
   citas:[['Medicina general','Mar 22 dic · 7:40 a. m.','Lleva cédula'],['Ortopedia','Lun 11 ene · 10:00 a. m.','Lleva la autorización 88231']],
@@ -116,14 +116,15 @@ const S={tab:'res',eps:'sanitas',city:'Bogotá',cc:true,home:{},pend:null,
  }};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const card=(x,i)=>`<div class="card${x[4]?' new':''}"><i class="${x[3]?'warn':''}"></i><div><b>${esc(x[0])}</b><span>${esc(x[1])}${x[2]?' · '+esc(x[2]):''}</span></div></div>`;
+const card=x=>`<div class="card${x[4]?' new':''}"><i class="${x[3]?'warn':''}"></i><div><b>${esc(x[0])}</b><span>${esc(x[1])}${x[2]?' · '+esc(x[2]):''}</span></div></div>`;
 const list=k=>(DIR[S.eps]?.[S.city]?.[k])||[];
-const pick=k=>{const L=list(k);return L[S.home[k]??0]};
+const pick=k=>list(k)[S.home[k]??0];
 const addr=p=>p?`${p.n}${p.d?', '+p.d:''}`:'sin dato todavía en esta ciudad';
+const tabName=k=>(TABS.find(t=>t[0]===k)||[,''])[1];
 $('eps').innerHTML=Object.entries(EPS).map(([k,v])=>`<option value="${k}">${v.n}</option>`).join('');
 $('city').innerHTML=CITIES.map(c=>`<option>${c}</option>`).join('');
 function homeBox(){
- const row=(k,l)=>{const L=list(k);return `<label for="h-${k}">${l}</label>`+(L.length?`<select id="h-${k}" data-h="${k}">${L.map((p,i)=>`<option value="${i}" ${(S.home[k]??0)==i?'selected':''}>${esc(p.n)}</option>`).join('')}</select><p>${esc(pick(k).d||'Dirección por confirmar')}${pick(k).t?' · '+esc(pick(k).t):''}</p>`:`<p>Sin dato todavía. Lo confirmo en la red oficial de ${EPS[S.eps].n}.</p>`)};
+ const row=(k,l)=>{const L=list(k),p=pick(k);return `<label for="h-${k}">${l}</label>`+(L.length?`<select id="h-${k}" data-h="${k}">${L.map((x,i)=>`<option value="${i}" ${(S.home[k]??0)==i?'selected':''}>${esc(x.n)}</option>`).join('')}</select><p>${esc(p.d||'Dirección por confirmar')}${p.t?' · '+esc(p.t):''}</p>`:`<p>Sin dato todavía. Lo confirmo en la red oficial de ${EPS[S.eps].n}.</p>`)};
  return `<div class="home"><b>Mi oficina principal</b>${row('ips','IPS / centro médico donde me atienden')}${row('of','Oficina de atención de la EPS')}${row('far','Farmacia donde reclamo')}</div>`;
 }
 function render(){
@@ -133,62 +134,97 @@ function render(){
   h=`<h2>${esc(e.n)} · ${esc(S.city)} · Contributivo</h2>${homeBox()}<h2>Lo próximo</h2>${card(S.items.citas[0])}${card(S.items.meds[0])}${card(S.items.aut[1])}<div class="home"><b>¿Prefieres hablar con una persona?</b><p>${esc(e.n)}: ${esc(e.tel)}${e.wa?' · WhatsApp '+esc(e.wa):''}. Urgencias: 123.</p></div>`;
  }else{
   const k=S.tab;
-  h=`<label class="snap">Tomar foto${KIND[k]?' de '+KIND[k].toLowerCase():''}<input type="file" accept="image/*" capture="environment" multiple data-up="${k}"></label>`;
-  h+=`<h2>${esc(TABS.find(t=>t[0]===k)[1])}</h2>`+(S.items[k]||[]).map(card).join('');
+  h=`<label class="snap">Tomar foto${KIND[k]?' de '+KIND[k].toLowerCase():''}<input type="file" accept="image/*" capture="environment" multiple data-up="${k}"></label><h2>${esc(tabName(k))}</h2>`+(S.items[k]||[]).map(card).join('');
   if(k==='meds'){const L=list('far');h+=`<h2>Dónde reclamar en ${esc(S.city)} (${esc(e.n)})</h2>`+(L.length?L.map(p=>card([p.n,p.d||'Dirección por confirmar',p.t])).join(''):`<p>Sin dirección confirmada aún. Línea ${esc(e.tel)}.</p>`)}
   if(k==='serv'){const L=list('ips');h+=`<h2>Centros médicos de ${esc(e.n)} en ${esc(S.city)}</h2>`+(L.length?L.map(p=>card([p.n,p.d||'Dirección por confirmar'])).join(''):'<p>Sin dato todavía.</p>')}
-  if(k==='med')h+='<p style="color:var(--mut);font-size:14px">Se llena solo con cada orden o fórmula que fotografías.</p>';
+  if(k==='med')h+='<p style="color:var(--mut);font-size:14px">Se llena sola con cada orden o fórmula que fotografías.</p>';
  }
  $('view').innerHTML=h;
 }
+/* ---------- Voz de mujer: Claude TTS si está, si no la voz femenina del navegador ---------- */
+let TTS=null,DICT=null,AI=null;
+(async()=>{try{TTS=await window.claude?.use?.('tts')}catch(e){}})();
+(async()=>{try{DICT=await window.claude?.use?.('dictation');if(DICT){DICT.onPartial(({text})=>show(`<em>Tú:</em> ${esc(text)}…`));DICT.onFinal(({text})=>{if(text.trim())ask(text.trim())});DICT.onState(({state})=>$('bubble').classList.toggle('on',state==='listening'||state==='starting'))}}catch(e){}})();
+(async()=>{try{AI=await window.claude?.use?.('sample')}catch(e){}})();
+const FEM=/paulina|m[oó]nica|helena|sabina|dalia|salome|elvira|laura|lucia|luc[ií]a|paloma|camila|female|mujer|google espa/i;
+function femaleVoice(){try{const v=speechSynthesis.getVoices().filter(v=>/^es/i.test(v.lang));return v.find(x=>/CO/.test(x.lang)&&FEM.test(x.name))||v.find(x=>FEM.test(x.name))||v[0]}catch(e){}}
+function show(html){$('sub').hidden=!S.cc;$('sub').innerHTML=html}
 function speak(t,extra=''){
- $('sub').hidden=!S.cc;$('sub').innerHTML=`<em>Asistente:</em> ${esc(t)}${extra}`;
- try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='es-CO';u.rate=.95;speechSynthesis.speak(u)}catch(e){}
+ show(`<em>Asistente:</em> ${esc(t)}${extra}`);
+ if(TTS){TTS.speak(t,{voice:'airy',language:'es-CO',rate:0.97}).catch(()=>browserSay(t));return}
+ browserSay(t);
+}
+function browserSay(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='es-CO';const v=femaleVoice();if(v)u.voice=v;u.rate=.96;u.pitch=1.08;speechSynthesis.speak(u)}catch(e){}}
+/* ---------- Cerebro: Claude con herramientas que ejecutan en la app ---------- */
+const today=()=>{const d=new Date(),p=n=>String(n).padStart(2,'0');return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`};
+const TOOLS=[
+ {name:'abrir_pestana',description:'Muestra una pestaña del perfil.',inputSchema:{type:'object',properties:{tab:{type:'string',enum:TABS.map(t=>t[0])}},required:['tab']},execute:({tab})=>{S.tab=tab;render();return 'ok'}},
+ {name:'agregar_registro',description:'Agrega algo al perfil: cita, medicamento, orden, autorización, examen, historial, incapacidad, vacuna, pago o médico.',inputSchema:{type:'object',properties:{tab:{type:'string',enum:TABS.map(t=>t[0]).filter(k=>k!=='res')},titulo:{type:'string'},detalle:{type:'string',description:'fecha, hora, lugar, dosis…'},nota:{type:'string'}},required:['tab','titulo','detalle']},execute:({tab,titulo,detalle,nota})=>{(S.items[tab]=S.items[tab]||[]).unshift([titulo,detalle,nota||'','',1]);S.tab=tab;render();return 'guardado'}},
+ {name:'elegir_oficina',description:'Fija la oficina principal: ips (centro médico), of (oficina EPS) o far (farmacia). indice = posición en la lista de su ciudad.',inputSchema:{type:'object',properties:{tipo:{type:'string',enum:['ips','of','far']},indice:{type:'integer'}},required:['tipo','indice']},execute:({tipo,indice})=>{if(!list(tipo)[indice])return 'no existe';S.home[tipo]=indice;S.tab='res';render();return addr(pick(tipo))}},
+ {name:'cambiar_eps_ciudad',description:'Cambia la EPS (nueva-eps, sanitas, sura) o la ciudad.',inputSchema:{type:'object',properties:{eps:{type:'string',enum:Object.keys(EPS)},ciudad:{type:'string',enum:CITIES}}},execute:({eps,ciudad})=>{if(eps)S.eps=eps;if(ciudad)S.city=ciudad;S.home={};$('eps').value=S.eps;$('city').value=S.city;render();return 'ok'}}
+];
+function context(){
+ const e=EPS[S.eps],lst=k=>list(k).map((p,i)=>`${i}. ${p.n}${p.d?' ('+p.d+')':''}${p.t?' ['+p.t+']':''}`).join('; ')||'sin datos';
+ return `Eres la asistente médica personal de Rosa, por voz, en Colombia. Hablas como una mujer cálida y paisa-neutra: frases cortas, naturales, de tú, sin listas ni símbolos, máximo 3 frases, en español colombiano. Haces las cosas con tus herramientas en vez de explicar cómo hacerlas. Nunca diagnosticas, recetas ni cambias dosis; ante síntomas de alarma dices que llame al 123 o vaya a urgencias. Si falta un dato para hacer algo, pregúntalo en una frase.
+Hoy: ${today()}. EPS: ${e.n} (línea ${e.tel}${e.wa?', WhatsApp '+e.wa:''}). Ciudad: ${S.city}.
+Oficina principal: IPS=${addr(pick('ips'))}; oficina EPS=${addr(pick('of'))}; farmacia=${addr(pick('far'))}.
+Centros médicos: ${lst('ips')}. Oficinas EPS: ${lst('of')}. Farmacias: ${lst('far')}.
+Perfil: ${Object.entries(S.items).map(([k,v])=>tabName(k)+': '+v.slice(0,4).map(x=>x.slice(0,3).filter(Boolean).join(' – ')).join(' | ')).join('. ')}`;
 }
 const R=[
- [/orden|especialista|autoriz/i,()=>{S.tab='aut';return `Tómale una foto a la orden y la guardo en Órdenes. Luego la mando a autorizar con ${EPS[S.eps].n}.`}],
- [/medic|pastilla|fórmula|formula|reclam|farmacia/i,()=>{S.tab='meds';return `Te quedan 6 tabletas de losartán. Tu farmacia es ${addr(pick('far'))}.`}],
- [/oficina|eps|trámite|tramite/i,()=>{S.tab='res';return `Tu oficina de ${EPS[S.eps].n} es ${addr(pick('of'))}.`}],
- [/cita/i,()=>{S.tab='citas';return `Tu próxima cita es el martes 22 de diciembre a las 7:40, en ${addr(pick('ips'))}.`}],
- [/examen|resultado|azúcar|azucar|glic/i,()=>{S.tab='exa';return 'Tu último examen de azúcar fue el 5 de diciembre: 98, normal.'}],
- [/pag|cuota|cuánto|cuanto/i,()=>{S.tab='pag';return 'Por cada cita pagas cerca de 20.100 pesos de cuota moderadora.'}],
- [/persona|asesor|llamar|humano/i,()=>{S.tab='res';const e=EPS[S.eps];return `Claro. Llama a ${e.n} al ${e.tel}${e.wa?' o escribe al WhatsApp '+e.wa:''}.`}],
- [/duele|dolor|pecho|respir|sangr|desmay/i,()=>'Eso puede ser una urgencia. Llama ya al 123 o ve a urgencias. Yo no doy diagnósticos.']
+ [/medic|pastilla|f[oó]rmula|reclam|farmacia/i,()=>{S.tab='meds';return `Te quedan 6 tabletas de losartán. Tu farmacia es ${addr(pick('far'))}.`}],
+ [/oficina|tr[aá]mite/i,()=>{S.tab='res';return `Tu oficina de ${EPS[S.eps].n} es ${addr(pick('of'))}.`}],
+ [/cita/i,()=>{S.tab='citas';return `Tu próxima cita es el martes 22 a las 7:40, en ${addr(pick('ips'))}.`}],
+ [/duele|dolor|pecho|respir|sangr|desmay/i,()=>'Eso puede ser una urgencia. Llama ya al 123 o ve a urgencias.']
 ];
-function ask(q){const r=R.find(([re])=>re.test(q));const t=r?r[1]():'Te ayudo con citas, medicamentos, autorizaciones, exámenes, pagos o a guardar un papel. ¿Qué necesitas?';render();speak(t)}
-const quick=['¿Dónde reclamo mis medicamentos?','¿Cuál es mi oficina?','¿Cuándo es mi cita?','¿Mi último examen de azúcar?','Me dieron una orden','Hablar con una persona'];
-$('chips').innerHTML=quick.map((q,i)=>`<button data-q="${i}">${q}</button>`).join('');
-const today=()=>{const d=new Date(),p=n=>String(n).padStart(2,'0');return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`};
-function saveDoc(k,files){
- const n=files.length;S.pend=null;
- const label=KIND[k]||'Documento';
- (S.items[k]=S.items[k]||[]).unshift([`${label} (${n} ${n>1?'hojas':'hoja'})`,`${today()} · guardado en tu carpeta`,'leído por la IA','',1]);
- if(k==='meds'||k==='ord')S.items.med.unshift(['Médico de la foto','Se agrega con nombre y registro al leerla','',0,1]);
- S.tab=k;render();
- speak(`Listo. Guardé ${label.toLowerCase()} en ${TABS.find(t=>t[0]===k)[1]} y creé el recordatorio.`);
+async function ask(q){
+ show(`<em>Tú:</em> ${esc(q)}`);
+ if(!AI){const r=R.find(([re])=>re.test(q));const t=r?r[1]():'Te ayudo con citas, medicamentos, autorizaciones, exámenes o a guardar un papel. ¿Qué necesitas?';render();speak(t);return}
+ S.chat.push({role:'user',content:q});S.chat=S.chat.slice(-8);
+ const msgs=[{role:'user',content:context()},{role:'assistant',content:'Listo, te escucho.'},...S.chat];
+ show(`<em>Asistente:</em> pensando…`);
+ try{const r=await AI(msgs,{tools:TOOLS,modelTier:'quick',cache:false});const t=(r.text||'').trim()||'Listo.';S.chat.push({role:'assistant',content:t});speak(t)}
+ catch(e){const r=R.find(([re])=>re.test(q));render();speak(r?r[1]():'Perdón, no te entendí bien. ¿Me lo repites?')}
 }
-function analyze(files,forced){
- if(forced){saveDoc(forced,files);return}
- const guess=['meds','ord','exa','aut'][Math.floor(Math.random()*4)];S.pend={files,guess};
- const opts=Object.entries(KIND).map(([k,v])=>`<option value="${k}" ${k===guess?'selected':''}>${v}</option>`).join('');
- speak(`Leí la foto. Parece una ${KIND[guess].toLowerCase()}. ¿La guardo ahí?`,`<div class="ok"><button id="yes">Sí, guardar</button><select id="fix" aria-label="Cambiar tipo">${opts}</select></div>`);
+/* ---------- Fotos: la IA lee y decide la pestaña ---------- */
+async function analyze(files,forced){
+ show('<em>Asistente:</em> Déjame leer el papel…');
+ let g={tipo:forced||'ord',titulo:KIND[forced]||'Documento',detalle:`${today()} · ${files.length} ${files.length>1?'hojas':'hoja'}`,medico:''};
+ if(AI){try{const lim=await AI.limits();if(lim.images){g=await AI.json(`Lee esta(s) foto(s) de un documento médico colombiano. Responde SOLO JSON: {"tipo": uno de ${JSON.stringify(Object.keys(KIND))} (meds=fórmula, ord=orden, aut=autorización, exa=resultado de examen, hist=historia o epicrisis, inc=incapacidad, citas=cita, vac=vacunas, pag=recibo), "titulo": corto (ej. "Losartán 50 mg" o "Orden de ortopedia"), "detalle": fecha, dosis, código o vencimiento en una línea, "medico": nombre del médico o "", "resumen": una frase cálida para decirle a la paciente qué es y qué sigue}. Si no es un documento médico, tipo "hist" y dilo en resumen.`,{images:files,modelTier:'quick'});if(forced)g.tipo=forced}}catch(e){}}
+ if(!KIND[g.tipo])g.tipo='hist';
+ S.pend={g};
+ const opts=Object.entries(KIND).map(([k,v])=>`<option value="${k}" ${k===g.tipo?'selected':''}>${v}</option>`).join('');
+ speak(g.resumen||`Es ${KIND[g.tipo].toLowerCase()}: ${g.titulo}. ¿La guardo en ${tabName(g.tipo)}?`,`<div class="ok"><button id="yes">Sí, guardar</button><select id="fix" aria-label="Cambiar tipo">${opts}</select></div>`);
 }
+function saveDoc(k){
+ const g=S.pend.g;S.pend=null;
+ (S.items[k]=S.items[k]||[]).unshift([g.titulo||KIND[k],g.detalle||today(),'guardado en tu carpeta','',1]);
+ if(g.medico)S.items.med.unshift([g.medico,'Agregado desde '+KIND[k].toLowerCase(),'Verificar en ReTHUS','',1]);
+ S.tab=k;render();speak(`Listo, quedó en ${tabName(k)}. Ya te puse el recordatorio.`);
+}
+/* ---------- Eventos ---------- */
 document.addEventListener('click',e=>{
  const t=e.target.closest('[data-t]');if(t){S.tab=t.dataset.t;render()}
  const q=e.target.closest('[data-q]');if(q)ask(quick[q.dataset.q]);
- if(e.target.id==='yes'&&S.pend)saveDoc($('fix').value,S.pend.files);
+ if(e.target.id==='yes'&&S.pend)saveDoc($('fix').value);
 });
 document.addEventListener('change',e=>{
- const h=e.target.dataset?.h;if(h){S.home[h]=+e.target.value;render();speak(`Guardé tu ${h==='far'?'farmacia':h==='of'?'oficina':'centro médico'} principal: ${addr(pick(h))}.`)}
+ const h=e.target.dataset?.h;if(h){S.home[h]=+e.target.value;render();speak(`Perfecto, guardé tu ${h==='far'?'farmacia':h==='of'?'oficina':'centro médico'}: ${addr(pick(h))}.`)}
  const up=e.target.dataset?.up;if(up&&e.target.files.length){analyze([...e.target.files],up);e.target.value=''}
 });
+const quick=['¿Dónde reclamo mis medicamentos?','Agéndame cardiología el 20 de enero a las 9','¿Cuál es mi oficina?','Me tomo el losartán a las 8','Hablar con una persona'];
+$('chips').innerHTML=quick.map((q,i)=>`<button data-q="${i}">${q}</button>`).join('');
 $('foto').onchange=e=>{if(e.target.files.length){analyze([...e.target.files]);e.target.value=''}};
-$('bubble').onclick=()=>{const b=$('bubble');b.classList.add('on');speak('Te escucho. ¿Qué necesitas?');setTimeout(()=>b.classList.remove('on'),2600)};
+$('bubble').onclick=()=>{
+ if(DICT){if(DICT.active()){DICT.stop().catch(()=>{});return}try{TTS?.stop?.()}catch(e){}DICT.start({language:'es-CO'}).catch(err=>{$('txt').focus();speak(err?.code==='not_granted'?'Sin micrófono también podemos: escríbeme abajo.':'No pude abrir el micrófono. Escríbeme abajo.')});show('<em>Asistente:</em> Te escucho…');return}
+ $('bubble').classList.add('on');setTimeout(()=>$('bubble').classList.remove('on'),1800);$('txt').focus();speak('Hola, Rosa. Cuéntame qué necesitas.');
+};
 $('cc').onclick=()=>{S.cc=!S.cc;$('cc').setAttribute('aria-pressed',S.cc);$('sub').hidden=!S.cc};
 $('say').onsubmit=e=>{e.preventDefault();const v=$('txt').value.trim();if(v){ask(v);$('txt').value=''}};
 $('eps').value=S.eps;
-$('eps').onchange=e=>{S.eps=e.target.value;S.home={};render();speak(`Cambié a ${EPS[S.eps].n}.`)};
-$('city').onchange=e=>{S.city=e.target.value;S.home={};render();speak(`Ciudad: ${S.city}. Elige tu oficina principal en Resumen.`)};
+$('eps').onchange=e=>{S.eps=e.target.value;S.home={};render();speak(`Listo, ahora estás con ${EPS[S.eps].n}.`)};
+$('city').onchange=e=>{S.city=e.target.value;S.home={};render();speak(`Perfecto, ${S.city}. Elige tu oficina principal en Resumen.`)};
 render();
 }
 </script>
+
