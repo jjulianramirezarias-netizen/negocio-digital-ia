@@ -104,6 +104,22 @@ button:focus-visible,select:focus-visible,label:focus-within{outline:3px solid #
 #portal .x{border:0;background:#ffffff22;color:#fff;border-radius:8px;min-height:40px;padding:0 12px;cursor:pointer}
 #portal .ok2{background:#e8f6ee;border:1px solid #9ad3b0;border-radius:10px;padding:12px;margin-top:10px}
 #portal .tag{display:inline-block;background:#fde68a;color:#5a4300;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:700}
+.hbtn{display:flex;gap:6px}
+.phone .sel,.phone .tabs{display:none}.phone.menu .sel,.phone.menu .tabs{display:flex}
+.phone .dock .say,.phone .dock .chips{display:none}.phone.kb .dock .say{display:flex}
+.phone .dock .bubble{display:none}
+.phone.voice .orb:not(.mini){width:220px;height:220px}.phone.voice .orb:not(.mini) svg.cross{width:68px!important;height:68px!important}
+.phone.voice main{display:flex;flex-direction:column;justify-content:center;padding-bottom:150px}
+.phone.voice .orbwrap{position:static;background:none;box-shadow:none}
+.cap{text-align:center;padding:8px 6px 0;min-height:120px}
+.cap .cu{color:var(--mut);font-size:16px;margin-bottom:8px;min-height:22px}
+.cap .ca{font-size:21px;line-height:1.35;font-weight:600;color:var(--ink)}
+.hint{display:block;margin:14px auto 0;border:0;background:none;color:var(--teal);font-size:15px;cursor:pointer;text-align:center;min-height:40px}
+.vlog{display:block;margin:6px auto 0;border:0;background:none;color:var(--mut);font-size:14px;text-decoration:underline;cursor:pointer;min-height:36px}
+.back{display:inline-flex;align-items:center;gap:6px;border:0;background:var(--teal);color:#fff;border-radius:999px;padding:8px 14px;font-weight:700;min-height:40px;cursor:pointer;margin:4px 0 8px}
+.phone:not(.voice) main>*{animation:subir .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes subir{from{transform:translateY(24px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.phone:not(.voice) main>*{animation:none}}
 .log{display:flex;flex-direction:column;gap:8px}.msg{max-width:86%;padding:10px 14px;border-radius:18px;line-height:1.45;white-space:pre-wrap}.msg.u{align-self:flex-end;background:var(--teal);color:#fff;border-bottom-right-radius:6px}.msg.a{align-self:flex-start;background:var(--soft);border-bottom-left-radius:6px}.msg.act{align-self:center;background:transparent;border:1px dashed var(--teal);color:var(--teal);font-size:14px;padding:6px 12px}
 .wa{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;background:#25d366;color:#0a1413;font-weight:800;text-decoration:none}
 input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
@@ -111,15 +127,15 @@ input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
 
 <div class="wrap">
   <section class="intro">
-    <h1>Clara, tu asistente de salud</h1>
-    <p>Le tomas foto a la orden, la fórmula o el resultado. El asistente la lee, la guarda en la pestaña correcta y te dice dónde ir: tu IPS, tu oficina de la EPS y la farmacia con su dirección.</p>
-    <p>Elige EPS y ciudad arriba del teléfono. En Resumen fijas tu oficina principal. Cada pestaña tiene su botón para tomar foto.</p>
+    <h1>Habla con Clara</h1>
+    <p>Toca la cruz y conversa con Clara como con una persona. Ella te escucha, te responde en voz alta y te muestra lo que necesitas: tu farmacia, tus citas, tus exámenes y tus trámites.</p>
+    <p>Todo lo demás está en "Mi salud". Para escribir, toca "Aa". Para guardar un papel, toca la cámara.</p>
     <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:700">Diagnóstico (si Clara no responde, mándame una foto de esto)</summary><div id="diag" style="font-size:13px;margin-top:6px;line-height:1.5"></div></details>
     <small>Prototipo v13: un toque a la cruz activa todo (IA, micrófono y voz) y deja la conversación abierta; otro toque la cierra. Funciona completo en Chrome o en la app de escritorio de Claude. Voz en español latino neutro. v11: Clara pide autorizaciones y citas en el portal de la EPS contigo (simulación). Clara es una IA; si algo no está en la app, lo busca en la web y te muestra las fuentes. Toca una vez el círculo con la cruz roja y la conversación queda abierta: le hablas, ella lleva la app a lo que pediste y el círculo se va a la esquina, escuchando. Tócalo otra vez para cerrar. Conversación abierta como un chat (escribe o habla); toca la burbuja y habla (micrófono), ella te responde con voz de mujer y hace lo que pides; la foto (o el pantallazo de WhatsApp de la EPS) la lee la IA, cada foto crea sus avisos y una charla que te explica todo, y los trámites por WhatsApp te los deja listos para un toque. Las direcciones salen de la base investigada (dic-2026). Citas, fórmulas y médicos son de ejemplo. </small>
   </section>
 
   <div class="phone">
-    <header><b>Hola, Rosa <span id="aist" class="aist">IA: revisando…</span></b><button class="bell" data-t="avi" id="bell" aria-label="Avisos">Avisos <b id="nb">0</b></button></header>
+    <header><b>Hola, Rosa <span id="aist" class="aist">IA: revisando…</span></b><span class="hbtn"><button class="bell" id="menu" aria-label="Mi salud">Mi salud</button><button class="bell" data-t="avi" id="bell" aria-label="Avisos">Avisos <b id="nb">0</b></button></span></header>
     <div class="sel">
       <select id="eps" aria-label="Tu EPS"></select>
       <select id="city" aria-label="Tu ciudad"></select>
@@ -135,6 +151,7 @@ input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
         <button class="bubble" id="bubble" aria-label="Hablar con el asistente">
           <svg viewBox="0 0 44 44"><rect x="15" y="4" width="14" height="36" rx="3" fill="#e5383b"/><rect x="4" y="15" width="36" height="14" rx="3" fill="#e5383b"/></svg>
         </button>
+        <button class="side" id="kbd" aria-label="Escribir">Aa</button>
         <label class="side" aria-label="Tomar foto de un documento">
           <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
           <input type="file" id="foto" accept="image/*" capture="environment" multiple>
@@ -327,15 +344,17 @@ function homeBox(){
  const row=(k,l)=>{const L=list(k),p=pick(k);return `<label for="h-${k}">${l}</label>`+(L.length?`<select id="h-${k}" data-h="${k}">${L.map((x,i)=>`<option value="${i}" ${(S.home[k]??0)==i?'selected':''}>${esc(x.n)}</option>`).join('')}</select><p>${esc(p.d||'Dirección por confirmar')}${p.t?' · '+esc(p.t):''}</p>`:`<p>Sin dato todavía. Lo confirmo en la red oficial de ${EPS[S.eps].n}.</p>`)};
  return `<div class="home"><b>Mi oficina principal</b>${row('ips','IPS / centro médico donde me atienden')}${row('of','Oficina de atención de la EPS')}${row('far','Farmacia donde reclamo')}</div>`;
 }
+function LOGHTML(){return `<div class="log">${S.log.map(m=>`<div class="msg ${m.r}">${m.r==='act'?'✓ ':''}${esc(m.t)}${m.src&&m.src.length?`<div style="font-size:13px;margin-top:6px">Fuentes: ${m.src.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a>`).join(' · ')}</div>`:''}</div>`).join('')}</div>`}
 function render(){
  $('tabs').innerHTML=TABS.map(([k,l])=>`<button aria-pressed="${S.tab===k}" data-t="${k}">${l}</button>`).join('');
  const e=EPS[S.eps];let h='';
  document.querySelector('.dock').classList.toggle('chat',S.tab==='chat');
+ {const ph=document.querySelector('.phone');ph.classList.toggle('voice',S.tab==='chat');if(S.tab==='chat')ph.classList.remove('menu')}
  {const m=$('mini');if(!m.innerHTML)m.innerHTML=ORBSVG;const was=!m.hidden;m.hidden=S.tab==='chat';if(!m.hidden&&!was){m.classList.remove('fly');void m.offsetWidth;m.classList.add('fly')}}
  $('sub').hidden=!S.cc||(S.tab==='chat'&&!S.portal);
  $('nb').textContent=S.notifs.filter(n=>!n.done).length;
  if(S.tab==='chat'){
-  $('view').innerHTML=`${/negado/.test(S.aiNote||'')?'<button class="fix" id="fixai">Volver a dar permiso a Clara</button>':''}<div class="orbwrap"><button class="orb ${S.orb||''}" id="orb" aria-label="Hablar con la asistente">${ORBSVG}</button><div class="orbtxt" id="orbtxt">${esc(S.orbTxt||'Toca la cruz y háblame')}</div></div><div class="log">${S.log.map(m=>`<div class="msg ${m.r}">${m.r==='act'?'✓ ':''}${esc(m.t)}${m.src&&m.src.length?`<div style="font-size:13px;margin-top:6px">Fuentes: ${m.src.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a>`).join(' · ')}</div>`:''}</div>`).join('')}</div>${S.wa?waBox():''}`;
+  $('view').innerHTML=`${/negado/.test(S.aiNote||'')?'<button class="fix" id="fixai">Volver a dar permiso a Clara</button>':''}<div class="orbwrap"><button class="orb ${S.orb||''}" id="orb" aria-label="Hablar con la asistente">${ORBSVG}</button><div class="orbtxt" id="orbtxt">${esc(S.orbTxt||'Toca la cruz y háblame')}</div></div><div class="cap"><div class="cu" id="capu">${esc(S.lastU?('Tú: '+S.lastU):'')}</div><div class="ca" id="capa">${esc(S.lastA||'Hola, Rosa. Toca la cruz y cuéntame qué necesitas.')}</div></div>${S.wa?waBox():''}${!S.live&&!S.lastU?`<button class="hint" data-q="${S.hintI||0}">Prueba decir: «${esc(quick[S.hintI||0])}»</button>`:''}<button class="vlog" id="vlog">${S.showLog?'Ocultar':'Ver'} conversación escrita</button>${S.showLog?LOGHTML():''}`;
   const v=$('view');v.scrollTop=v.scrollHeight;return;
  }
  if(S.tab==='avi'){
@@ -353,7 +372,7 @@ function render(){
   if(k==='aut'||k==='ord')h+=`<div class="ok" style="margin-top:10px"><button data-portal="autorizacion">Pedir autorización en el portal con Clara</button><button data-portal="cita">Pedir cita en el portal</button></div>`;
   if(k==='med')h+='<p style="color:var(--mut);font-size:14px">Se llena sola con cada orden o fórmula que fotografías.</p>';
  }
- $('view').innerHTML=h;
+ $('view').innerHTML=(S.tab!=='chat'?'<button class="back" data-t="chat">← Volver a hablar con Clara</button>':'')+h;
 }
 /* ---------- Voz de mujer: Claude TTS si está, si no la voz femenina del navegador ---------- */
 let TTS=null,DICT=null,AI=null;
@@ -430,15 +449,15 @@ const R=[
 ];
 async function ask(q){
  const inChat=S.tab==='chat',before=S.tab;S.wa=null;S.src=null;
- S.log.push({r:'u',t:q});if(inChat)render();
+ S.log.push({r:'u',t:q});S.lastU=q;S.lastA='…';if(inChat)render();
  show(`<em>Tú:</em> ${esc(q)}`);
- const done=t=>{S.log.push({r:'a',t,src:S.src});if(inChat&&S.tab===before)S.tab='chat';render();setOrb('');if(!TTS&&S.said>0){show(`<em>Clara:</em> ${esc(t)}${waBox()}`);sayQueue(t.slice(S.said));S.said=0}else{S.said=0;speak(t,waBox())}};
+ const done=t=>{S.log.push({r:'a',t,src:S.src});S.lastA=t;if(inChat&&S.tab===before)S.tab='chat';render();setOrb('');if(!TTS&&S.said>0){show(`<em>Clara:</em> ${esc(t)}${waBox()}`);sayQueue(t.slice(S.said));S.said=0}else{S.said=0;speak(t,waBox())}};
  if(!AI){const r=R.find(([re])=>re.test(q));const t=r?r[1]():'Te escucho. Cuéntame más: puedo ayudarte con citas, medicamentos, exámenes, autorizaciones o explicarte lo que te dijo el médico.';done(t);return}
  S.chat.push({role:'user',content:q});S.chat=S.chat.slice(-20);
  const msgs=[{role:'user',content:context()},{role:'assistant',content:'Listo, te escucho.'},...S.chat];
  S.said=0;if(!TTS){try{speechSynthesis.cancel();window.__claraTTS?.cancel()}catch(e){}}setOrb('think');const live={r:'a',t:'…'};S.log.push(live);if(inChat)render();
  const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),45000);
- try{const r=await AI(msgs,{signal:ctl.signal,tools:TOOLS,modelTier:'default',cache:false,onText:({text})=>{live.t=text;if(!TTS&&text.length>S.said){const rest=text.slice(S.said);const m=rest.match(/^[\s\S]*?[.!?…:](\s|$)/);if(m&&m[0].trim().length>12){S.said+=m[0].length;sayQueue(m[0])}}if(S.tab==='chat'||inChat){const m=document.querySelectorAll('.msg.a');if(m.length)m[m.length-1].textContent=text}}});
+ try{const r=await AI(msgs,{signal:ctl.signal,tools:TOOLS,modelTier:'default',cache:false,onText:({text})=>{live.t=text;S.lastA=text;{const ca=document.getElementById('capa');if(ca)ca.textContent=text}if(!TTS&&text.length>S.said){const rest=text.slice(S.said);const m=rest.match(/^[\s\S]*?[.!?…:](\s|$)/);if(m&&m[0].trim().length>12){S.said+=m[0].length;sayQueue(m[0])}}if(S.tab==='chat'||inChat){const m=document.querySelectorAll('.msg.a');if(m.length)m[m.length-1].textContent=text}}});
   clearTimeout(to);dg('ultimo','IA respondió OK');const t=(r.text||'').trim()||'Listo.';S.log.splice(S.log.indexOf(live),1);S.chat.push({role:'assistant',content:t});done(t)}
  catch(e){dg('ultimo','IA error: '+(e?.code||'')+' '+(e?.message||''));clearTimeout(to);S.log.splice(S.log.indexOf(live),1);const c=e?.code;const why=c==='not_granted'?'No tengo permiso para usar la IA: toca "Activar la IA".':c==='rate_limited'?'Estoy recibiendo muchas preguntas, intenta en un minuto.':ctl.signal.aborted?'La IA se demoró demasiado.':'';const r=R.find(([re])=>re.test(q));setOrb('');done((why?why+' ':'')+(r?r[1]():'Mientras tanto te ayudo en modo básico: pregúntame por tus citas, medicamentos o avisos.'))}
 }
@@ -499,10 +518,13 @@ function portalStep(p){
 /* ---------- Eventos ---------- */
 document.addEventListener('click',e=>{
  if(e.target.id==='fixai'){activarIA();return}
+ if(e.target.closest('#menu')){document.querySelector('.phone').classList.toggle('menu');return}
+ if(e.target.closest('#kbd')){const ph=document.querySelector('.phone');ph.classList.toggle('kb');if(ph.classList.contains('kb'))$('txt').focus();return}
+ if(e.target.id==='vlog'){S.showLog=!S.showLog;render();return}
  const pp=e.target.closest('[data-p]');if(pp){portalStep(pp.dataset.p);return}
  const op=e.target.closest('[data-portal]');if(op){openPortal(op.dataset.portal);return}
  if(e.target.closest('#orb,#mini')){$('bubble').onclick();return}
- const t=e.target.closest('[data-t]');if(t){S.tab=t.dataset.t;render()}
+ const t=e.target.closest('[data-t]');if(t){S.tab=t.dataset.t;document.querySelector('.phone').classList.remove('menu');render()}
  const q=e.target.closest('[data-q]');if(q)ask(quick[q.dataset.q]);
  if(e.target.id==='yes'&&S.pend)saveDoc($('fix').value);
  const dn=e.target.dataset?.done;if(dn!==undefined){S.notifs[+dn].done=1;render();speak('Muy bien. Lo marqué como hecho.')}
