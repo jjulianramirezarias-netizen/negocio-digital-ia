@@ -74,7 +74,15 @@ button:focus-visible,select:focus-visible,label:focus-within{outline:3px solid #
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes pulse{50%{transform:scale(1.08)}}
 @media(prefers-reduced-motion:reduce){.orb .r1,.orb .r2,.orb .r3,.orb .core{animation:none!important}}
-.dock.chat .bubble{visibility:hidden}
+.dock .bubble{visibility:hidden}
+.orb.mini{position:absolute;right:12px;bottom:205px;width:76px;height:76px;z-index:5}
+.orb.mini::before{inset:8px}
+.phone:has(#mini:not([hidden])) .sub{margin-right:84px}
+.orb.mini svg.cross{width:26px!important;height:26px!important}
+.orb.mini.fly{animation:fly .6s cubic-bezier(.2,.8,.2,1)}
+@keyframes fly{from{transform:translate(-120px,-330px) scale(2.2)}}
+.orb.live::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid #2ad4c4;opacity:.7}
+@media(prefers-reduced-motion:reduce){.orb.mini.fly{animation:none}}
 .log{display:flex;flex-direction:column;gap:8px}.msg{max-width:86%;padding:10px 14px;border-radius:18px;line-height:1.45;white-space:pre-wrap}.msg.u{align-self:flex-end;background:var(--teal);color:#fff;border-bottom-right-radius:6px}.msg.a{align-self:flex-start;background:var(--soft);border-bottom-left-radius:6px}.msg.act{align-self:center;background:transparent;border:1px dashed var(--teal);color:var(--teal);font-size:14px;padding:6px 12px}
 .wa{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;background:#25d366;color:#0a1413;font-weight:800;text-decoration:none}
 input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
@@ -85,7 +93,7 @@ input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
     <h1>Tu salud, en un solo lugar y por voz</h1>
     <p>Le tomas foto a la orden, la fórmula o el resultado. El asistente la lee, la guarda en la pestaña correcta y te dice dónde ir: tu IPS, tu oficina de la EPS y la farmacia con su dirección.</p>
     <p>Elige EPS y ciudad arriba del teléfono. En Resumen fijas tu oficina principal. Cada pestaña tiene su botón para tomar foto.</p>
-    <small>Prototipo v8: en la conversación, el círculo central con la cruz roja es al que le hablas; gira distinto cuando te escucha y cuando habla. Conversación abierta como un chat (escribe o habla); toca la burbuja y habla (micrófono), ella te responde con voz de mujer y hace lo que pides; la foto (o el pantallazo de WhatsApp de la EPS) la lee la IA, cada foto crea sus avisos y una charla que te explica todo, y los trámites por WhatsApp te los deja listos para un toque. Las direcciones salen de la base investigada (dic-2026). Citas, fórmulas y médicos son de ejemplo. </small>
+    <small>Prototipo v9: toca una vez el círculo con la cruz roja y la conversación queda abierta: le hablas, ella lleva la app a lo que pediste y el círculo se va a la esquina, escuchando. Tócalo otra vez para cerrar. Conversación abierta como un chat (escribe o habla); toca la burbuja y habla (micrófono), ella te responde con voz de mujer y hace lo que pides; la foto (o el pantallazo de WhatsApp de la EPS) la lee la IA, cada foto crea sus avisos y una charla que te explica todo, y los trámites por WhatsApp te los deja listos para un toque. Las direcciones salen de la base investigada (dic-2026). Citas, fórmulas y médicos son de ejemplo. </small>
   </section>
 
   <div class="phone">
@@ -96,6 +104,7 @@ input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
     </div>
     <nav class="tabs" id="tabs"></nav>
     <main id="view"></main>
+    <button class="orb mini" id="mini" aria-label="Hablar con la asistente" hidden></button>
     <div class="dock">
       <div class="sub" id="sub" aria-live="polite"><em>Asistente:</em> Toca la burbuja y háblame. Yo me encargo.</div>
       <div class="row">
@@ -170,9 +179,10 @@ function render(){
  $('tabs').innerHTML=TABS.map(([k,l])=>`<button aria-pressed="${S.tab===k}" data-t="${k}">${l}</button>`).join('');
  const e=EPS[S.eps];let h='';
  document.querySelector('.dock').classList.toggle('chat',S.tab==='chat');
+ {const m=$('mini');if(!m.innerHTML)m.innerHTML=ORBSVG;const was=!m.hidden;m.hidden=S.tab==='chat';if(!m.hidden&&!was){m.classList.remove('fly');void m.offsetWidth;m.classList.add('fly')}}
  $('nb').textContent=S.notifs.filter(n=>!n.done).length;
  if(S.tab==='chat'){
-  $('view').innerHTML=`<div class="orbwrap"><button class="orb ${S.orb||''}" id="orb" aria-label="Hablar con la asistente"><svg viewBox="0 0 168 168"><g class="r3" fill="none" stroke="#0d6b66" stroke-opacity=".35" stroke-width="1.5"><circle cx="84" cy="84" r="81" stroke-dasharray="2 6"/></g><g class="r1" fill="none" stroke="#14a89a" stroke-width="4" stroke-linecap="round"><circle cx="84" cy="84" r="72" stroke-dasharray="70 40 20 40 110 60"/></g><g class="r2" fill="none" stroke="#0d6b66" stroke-width="2.5"><circle cx="84" cy="84" r="62" stroke-dasharray="30 14 8 14"/></g><g class="core"><circle cx="84" cy="84" r="50" fill="none" stroke="#2ad4c4" stroke-opacity=".6" stroke-width="1.5"/></g></svg><svg class="cross" viewBox="0 0 44 44" style="position:relative;width:54px;height:54px;inset:auto"><rect x="15" y="4" width="14" height="36" rx="3" fill="#e5383b"/><rect x="4" y="15" width="36" height="14" rx="3" fill="#e5383b"/></svg></button><div class="orbtxt" id="orbtxt">${esc(S.orbTxt||'Tócame y háblame')}</div></div><div class="log">${S.log.map(m=>`<div class="msg ${m.r}">${m.r==='act'?'✓ ':''}${esc(m.t)}</div>`).join('')}</div>${S.wa?waBox():''}`;
+  $('view').innerHTML=`<div class="orbwrap"><button class="orb ${S.orb||''}" id="orb" aria-label="Hablar con la asistente">${ORBSVG}</button><div class="orbtxt" id="orbtxt">${esc(S.orbTxt||'Tócame y háblame')}</div></div><div class="log">${S.log.map(m=>`<div class="msg ${m.r}">${m.r==='act'?'✓ ':''}${esc(m.t)}</div>`).join('')}</div>${S.wa?waBox():''}`;
   const v=$('view');v.scrollTop=v.scrollHeight;return;
  }
  if(S.tab==='avi'){
@@ -193,20 +203,22 @@ function render(){
 }
 /* ---------- Voz de mujer: Claude TTS si está, si no la voz femenina del navegador ---------- */
 let TTS=null,DICT=null,AI=null;
-(async()=>{try{TTS=await window.claude?.use?.('tts');TTS?.onState?.(({state})=>setOrb(state==='speaking'?'speak':''))}catch(e){}})();
-(async()=>{try{DICT=await window.claude?.use?.('dictation');if(DICT){DICT.onPartial(({text})=>show(`<em>Tú:</em> ${esc(text)}…`));DICT.onFinal(({text})=>{if(text.trim())ask(text.trim())});DICT.onState(({state})=>{const on=state==='listening'||state==='starting';$('bubble').classList.toggle('on',on);setOrb(on?'listen':'')})}}catch(e){}})();
+(async()=>{try{TTS=await window.claude?.use?.('tts');TTS?.onState?.(({state})=>{if(state==='speaking')setOrb('speak');else{S.speaking=0;setOrb('')}})}catch(e){}})();
+(async()=>{try{DICT=await window.claude?.use?.('dictation');if(DICT){DICT.onPartial(({text})=>show(`<em>Tú:</em> ${esc(text)}…`));DICT.onFinal(({text})=>{if(S.speaking)return;if(text.trim())ask(text.trim())});DICT.onState(({state})=>{const on=state==='listening'||state==='starting';S.live=on;$('bubble').classList.toggle('on',on);setOrb(S.speaking?'speak':'')})}}catch(e){}})();
 (async()=>{try{AI=await window.claude?.use?.('sample')}catch(e){}})();
 const FEM=/paulina|m[oó]nica|helena|sabina|dalia|salome|elvira|laura|lucia|luc[ií]a|paloma|camila|female|mujer|google espa/i;
 function femaleVoice(){try{const v=speechSynthesis.getVoices().filter(v=>/^es/i.test(v.lang));return v.find(x=>/CO/.test(x.lang)&&FEM.test(x.name))||v.find(x=>FEM.test(x.name))||v[0]}catch(e){}}
 function waBox(){if(!S.wa)return '';return `<div class="ok"><a class="wa" href="${esc(S.wa.u)}" target="_blank" rel="noopener">Abrir WhatsApp con el mensaje listo</a></div><div style="font-size:14px;opacity:.85;margin-top:6px">Mensaje: ${esc(S.wa.m)}</div>`}
-function setOrb(st){S.orb=st;S.orbTxt={listen:'Te escucho…',speak:'Hablando…',think:'Pensando…'}[st]||'Tócame y háblame';const o=$('orb');if(o){o.className='orb '+(st==='think'?'listen':st||'');$('orbtxt').textContent=S.orbTxt}}
+const ORBSVG=`<svg viewBox="0 0 168 168"><g class="r3" fill="none" stroke="#0d6b66" stroke-opacity=".35" stroke-width="1.5"><circle cx="84" cy="84" r="81" stroke-dasharray="2 6"/></g><g class="r1" fill="none" stroke="#14a89a" stroke-width="4" stroke-linecap="round"><circle cx="84" cy="84" r="72" stroke-dasharray="70 40 20 40 110 60"/></g><g class="r2" fill="none" stroke="#0d6b66" stroke-width="2.5"><circle cx="84" cy="84" r="62" stroke-dasharray="30 14 8 14"/></g><g class="core"><circle cx="84" cy="84" r="50" fill="none" stroke="#2ad4c4" stroke-opacity=".6" stroke-width="1.5"/></g></svg><svg class="cross" viewBox="0 0 44 44" style="position:relative;width:54px;height:54px;inset:auto"><rect x="15" y="4" width="14" height="36" rx="3" fill="#e5383b"/><rect x="4" y="15" width="36" height="14" rx="3" fill="#e5383b"/></svg>`;
+function setOrb(st){S.orb=st;S.orbTxt={listen:'Te escucho…',speak:'Hablando…',think:'Pensando…'}[st]||'Tócame y háblame';document.querySelectorAll('.orb').forEach(o=>{o.className='orb'+(o.id==='mini'?' mini':'')+' '+(st==='think'?'listen':st||'')+(S.live?' live':'')});const ot=$('orbtxt');if(ot)ot.textContent=S.live&&!st?'Conversación abierta: háblame cuando quieras':S.orbTxt}
 function show(html){$('sub').hidden=!S.cc||S.tab==='chat';$('sub').innerHTML=html}
 function speak(t,extra=''){
+ S.speaking=1;clearTimeout(S.spT);S.spT=setTimeout(()=>{S.speaking=0;setOrb('')},Math.min(20000,1500+t.length*70));
  show(`<em>Asistente:</em> ${esc(t)}${extra}`);
  if(TTS){TTS.speak(t,{voice:'airy',language:'es-CO',rate:0.97}).catch(()=>browserSay(t));return}
  browserSay(t);
 }
-function browserSay(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='es-CO';const v=femaleVoice();if(v)u.voice=v;u.onstart=()=>setOrb('speak');u.onend=()=>setOrb('');u.rate=.96;u.pitch=1.08;speechSynthesis.speak(u)}catch(e){}}
+function browserSay(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='es-CO';const v=femaleVoice();if(v)u.voice=v;u.onstart=()=>setOrb('speak');u.onend=()=>{S.speaking=0;setOrb('')};u.rate=.96;u.pitch=1.08;speechSynthesis.speak(u)}catch(e){}}
 /* ---------- Cerebro: Claude con herramientas que ejecutan en la app ---------- */
 const today=()=>{const d=new Date(),p=n=>String(n).padStart(2,'0');return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`};
 const ACT={abrir_pestana:i=>'Abrí '+tabName(i.tab),agregar_registro:i=>'Guardé en '+tabName(i.tab)+': '+i.titulo,elegir_oficina:i=>'Fijé tu '+({ips:'centro médico',of:'oficina',far:'farmacia'})[i.tipo],cambiar_eps_ciudad:i=>'Cambié '+[i.eps&&EPS[i.eps]?.n,i.ciudad].filter(Boolean).join(' · '),donde_ir:i=>'Busqué a dónde ir: '+(RT[i.tipo]||i.tipo),crear_aviso:i=>'Creé un aviso: '+i.cuando,preparar_whatsapp:i=>'Dejé listo el WhatsApp: '+i.tramite};
@@ -239,10 +251,10 @@ const R=[
  [/duele|dolor|pecho|respir|sangr|desmay/i,()=>'Eso puede ser una urgencia. Llama ya al 123 o ve a urgencias.']
 ];
 async function ask(q){
- const inChat=S.tab==='chat';S.wa=null;
+ const inChat=S.tab==='chat',before=S.tab;S.wa=null;
  S.log.push({r:'u',t:q});if(inChat)render();
  show(`<em>Tú:</em> ${esc(q)}`);
- const done=t=>{S.log.push({r:'a',t});if(inChat){S.tab='chat'}render();speak(t,waBox())};
+ const done=t=>{S.log.push({r:'a',t});if(inChat&&S.tab===before)S.tab='chat';render();setOrb('');speak(t,waBox())};
  if(!AI){const r=R.find(([re])=>re.test(q));const t=r?r[1]():'Te escucho. Cuéntame más: puedo ayudarte con citas, medicamentos, exámenes, autorizaciones o explicarte lo que te dijo el médico.';done(t);return}
  S.chat.push({role:'user',content:q});S.chat=S.chat.slice(-20);
  const msgs=[{role:'user',content:context()},{role:'assistant',content:'Listo, te escucho.'},...S.chat];
@@ -273,7 +285,7 @@ function saveDoc(k){
 }
 /* ---------- Eventos ---------- */
 document.addEventListener('click',e=>{
- if(e.target.closest('#orb')){$('bubble').onclick();return}
+ if(e.target.closest('#orb,#mini')){$('bubble').onclick();return}
  const t=e.target.closest('[data-t]');if(t){S.tab=t.dataset.t;render()}
  const q=e.target.closest('[data-q]');if(q)ask(quick[q.dataset.q]);
  if(e.target.id==='yes'&&S.pend)saveDoc($('fix').value);
@@ -289,8 +301,8 @@ const quick=['Conversemos: me siento cansada últimamente','¿Qué tengo pendien
 $('chips').innerHTML=quick.map((q,i)=>`<button data-q="${i}">${q}</button>`).join('');
 $('foto').onchange=e=>{if(e.target.files.length){analyze([...e.target.files]);e.target.value=''}};
 $('bubble').onclick=()=>{
- if(DICT){if(DICT.active()){DICT.stop().catch(()=>{});return}try{TTS?.stop?.()}catch(e){}DICT.start({language:'es-CO'}).catch(err=>{$('txt').focus();speak(err?.code==='not_granted'?'Sin micrófono también podemos: escríbeme abajo.':'No pude abrir el micrófono. Escríbeme abajo.')});show('<em>Asistente:</em> Te escucho…');return}
- $('bubble').classList.add('on');setTimeout(()=>$('bubble').classList.remove('on'),1800);$('txt').focus();speak('Hola, Rosa. Cuéntame qué necesitas.');
+ if(DICT){if(DICT.active()){DICT.stop().catch(()=>{});S.live=false;setOrb('');show('<em>Asistente:</em> Cerré la conversación. Tócame cuando me necesites.');return}try{TTS?.stop?.()}catch(e){}DICT.start({language:'es-CO'}).catch(err=>{$('txt').focus();speak(err?.code==='not_granted'?'Sin micrófono también podemos: escríbeme abajo.':'No pude abrir el micrófono. Escríbeme abajo.')});show('<em>Asistente:</em> Te escucho…');return}
+ $('bubble').classList.add('on');setTimeout(()=>$('bubble').classList.remove('on'),1800);$('txt').focus();S.live=!S.live;setOrb('');speak(S.live?'Hola, Rosa. Aquí estoy, cuéntame qué necesitas.':'Listo, aquí estaré.');
 };
 $('cc').onclick=()=>{S.cc=!S.cc;$('cc').setAttribute('aria-pressed',S.cc);$('sub').hidden=!S.cc};
 $('say').onsubmit=e=>{e.preventDefault();const v=$('txt').value.trim();if(v){ask(v);$('txt').value=''}};
