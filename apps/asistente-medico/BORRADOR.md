@@ -1,4 +1,4 @@
-# Asistente médico (nombre provisional: "Asistente") — BORRADOR v2
+# Clara, enfermera virtual (antes "Asistente") — BORRADOR v2
 Fecha: 2026-12-17. Dictado por Julián; escrito por Claude.
 
 ## Idea en una línea
@@ -120,3 +120,8 @@ Comentarios de Julián al prototipo ➜ nombre ➜ pantallas finales ➜ Flutter
 
 ### En el prototipo v6
 Botón **Avisos** con contador; pestaña Avisos con **Hecho** y **Escuchar**; sección **Charlas para ti**; cada foto crea de 1 a 4 avisos y una charla (la IA los genera; sin IA usa reglas por tipo); aviso de hoy al abrir; la IA crea avisos por voz ("recuérdame…").
+
+## v10 (dictado 17-dic): nombre y búsqueda en la web
+- **Nombre: Clara.** Es nombre de enfermera cuidadosa, cálida y clara al explicar. Se presenta así: "Soy Clara, tu enfermera virtual, una inteligencia artificial". Nunca se hace pasar por persona ni por médico.
+- **Si no está en la app, busca en la web:** normas, qué es un medicamento o examen, cambios de la EPS, trámites. Busca con una pregunta general, sin nombre, cédula ni datos de la persona. Responde en palabras simples y **muestra las fuentes** como enlaces.
+- En la app real: búsqueda con fuentes confiables primero (MinSalud, Supersalud, INVIMA, la página de cada EPS) y aviso cuando la información pueda estar desactualizada.
