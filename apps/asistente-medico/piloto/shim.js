@@ -108,6 +108,8 @@ const TTSN={ok:true,q:[],playing:false,au:new Audio(),onidle:null,onstart:null,f
   cancel(){this.q=[];try{this.au.pause()}catch(e){}this.playing=false},
   unlock(){try{this.au.playsInline=true;this.au.src=SIL;this.au.play().catch(()=>{})}catch(e){}}};
 window.__claraTTS=TTSN;
+/* ¿está la voz natural? (sin clave responde 501 al instante) */
+TTSN.ok=false;fetch('/api/voz',{method:'POST',headers:{'content-type':'application/json','x-clara-code':getCode()},body:JSON.stringify({op:'tts',text:'.'})}).then(r=>{TTSN.ok=r.ok}).catch(()=>{});
 /* el iPhone solo deja sonar la voz si se "desbloquea" en el primer toque */
 let voiceUnlocked=false;
 document.addEventListener('touchend',()=>{if(voiceUnlocked)return;voiceUnlocked=true;TTSN.unlock();try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}},{capture:true});

@@ -262,7 +262,7 @@ function speak(t,extra=''){
 function sayQueue(t){if(!t||!t.trim())return;if(window.__claraTTS?.ok){S.speaking=1;micPause();clearTimeout(S.spT);window.__claraTTS.say(t);return}try{const u=new SpeechSynthesisUtterance(t.trim());const v=femaleVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang='es-MX';u.rate=1.02;u.pitch=1;
  S.speaking=1;micPause();clearTimeout(S.spT);u.onstart=()=>setOrb('speak');
  u.onend=()=>{if(!speechSynthesis.speaking&&!speechSynthesis.pending){S.speaking=0;setOrb('');setTimeout(micResume,250)}};
- S.spT=setTimeout(()=>{if(!speechSynthesis.speaking){S.speaking=0;setOrb('');micResume()}},30000);speechSynthesis.speak(u)}catch(e){}}
+ S.spT=setTimeout(()=>{if(!speechSynthesis.speaking){S.speaking=0;setOrb('');micResume()}},Math.min(15000,2000+t.length*90));speechSynthesis.speak(u)}catch(e){}}
 function browserSay(t){if(window.__claraTTS?.ok){sayQueue(t);return}try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=(femaleVoice()||{}).lang||'es-MX';const v=femaleVoice();if(v)u.voice=v;u.onstart=()=>setOrb('speak');u.onend=()=>{clearTimeout(S.spT);S.speaking=0;setOrb('');setTimeout(micResume,300)};u.onerror=ev=>dg('voz','voz de Chrome error: '+ev.error);u.rate=1.02;u.pitch=1;speechSynthesis.speak(u);dg('voz','voz de Chrome: '+((v&&v.name)||'por defecto'))}catch(e){dg('voz','sin voz: '+e.message)}}
 /* ---------- Cerebro: Claude con herramientas que ejecutan en la app ---------- */
 const today=()=>{const d=new Date(),p=n=>String(n).padStart(2,'0');return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`};
