@@ -56,6 +56,7 @@ button:focus-visible,select:focus-visible,label:focus-within{outline:3px solid #
 .ok{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
 .ok button,.ok select{border:0;border-radius:10px;padding:6px 12px;min-height:40px;font-weight:600;cursor:pointer;flex:none}
 .ok button{background:#8fe3dc;color:#0a1413}
+.wa{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;background:#25d366;color:#0a1413;font-weight:800;text-decoration:none}
 input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
 </style>
 
@@ -64,7 +65,7 @@ input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
     <h1>Tu salud, en un solo lugar y por voz</h1>
     <p>Le tomas foto a la orden, la fórmula o el resultado. El asistente la lee, la guarda en la pestaña correcta y te dice dónde ir: tu IPS, tu oficina de la EPS y la farmacia con su dirección.</p>
     <p>Elige EPS y ciudad arriba del teléfono. En Resumen fijas tu oficina principal. Cada pestaña tiene su botón para tomar foto.</p>
-    <small>Prototipo v3: toca la burbuja y habla (micrófono), ella te responde con voz de mujer y hace lo que pides; la foto la lee la IA. Las direcciones salen de la base investigada (dic-2026). Citas, fórmulas y médicos son de ejemplo. </small>
+    <small>Prototipo v4: toca la burbuja y habla (micrófono), ella te responde con voz de mujer y hace lo que pides; la foto (o el pantallazo de WhatsApp de la EPS) la lee la IA, y los trámites por WhatsApp te los deja listos para un toque. Las direcciones salen de la base investigada (dic-2026). Citas, fórmulas y médicos son de ejemplo. </small>
   </section>
 
   <div class="phone">
@@ -148,6 +149,7 @@ let TTS=null,DICT=null,AI=null;
 (async()=>{try{AI=await window.claude?.use?.('sample')}catch(e){}})();
 const FEM=/paulina|m[oó]nica|helena|sabina|dalia|salome|elvira|laura|lucia|luc[ií]a|paloma|camila|female|mujer|google espa/i;
 function femaleVoice(){try{const v=speechSynthesis.getVoices().filter(v=>/^es/i.test(v.lang));return v.find(x=>/CO/.test(x.lang)&&FEM.test(x.name))||v.find(x=>FEM.test(x.name))||v[0]}catch(e){}}
+function waBox(){if(!S.wa)return '';return `<div class="ok"><a class="wa" href="${esc(S.wa.u)}" target="_blank" rel="noopener">Abrir WhatsApp con el mensaje listo</a></div><div style="font-size:14px;opacity:.85;margin-top:6px">Mensaje: ${esc(S.wa.m)}</div>`}
 function show(html){$('sub').hidden=!S.cc;$('sub').innerHTML=html}
 function speak(t,extra=''){
  show(`<em>Asistente:</em> ${esc(t)}${extra}`);
@@ -161,17 +163,19 @@ const TOOLS=[
  {name:'abrir_pestana',description:'Muestra una pestaña del perfil.',inputSchema:{type:'object',properties:{tab:{type:'string',enum:TABS.map(t=>t[0])}},required:['tab']},execute:({tab})=>{S.tab=tab;render();return 'ok'}},
  {name:'agregar_registro',description:'Agrega algo al perfil: cita, medicamento, orden, autorización, examen, historial, incapacidad, vacuna, pago o médico.',inputSchema:{type:'object',properties:{tab:{type:'string',enum:TABS.map(t=>t[0]).filter(k=>k!=='res')},titulo:{type:'string'},detalle:{type:'string',description:'fecha, hora, lugar, dosis…'},nota:{type:'string'}},required:['tab','titulo','detalle']},execute:({tab,titulo,detalle,nota})=>{(S.items[tab]=S.items[tab]||[]).unshift([titulo,detalle,nota||'','',1]);S.tab=tab;render();return 'guardado'}},
  {name:'elegir_oficina',description:'Fija la oficina principal: ips (centro médico), of (oficina EPS) o far (farmacia). indice = posición en la lista de su ciudad.',inputSchema:{type:'object',properties:{tipo:{type:'string',enum:['ips','of','far']},indice:{type:'integer'}},required:['tipo','indice']},execute:({tipo,indice})=>{if(!list(tipo)[indice])return 'no existe';S.home[tipo]=indice;S.tab='res';render();return addr(pick(tipo))}},
+ {name:'preparar_whatsapp',description:'Prepara el mensaje para el WhatsApp oficial de la EPS (autorizaciones, renovar fórmula, citas, pendientes de medicamentos) y muestra el botón para abrirlo listo. La persona solo toca Enviar.',inputSchema:{type:'object',properties:{tramite:{type:'string'},mensaje:{type:'string',description:'Texto exacto a enviar al bot, corto, con cédula si aplica: usa "CC 52.xxx.xxx" de ejemplo'}},required:['tramite','mensaje']},execute:({tramite,mensaje})=>{const e=EPS[S.eps];if(!e.wa)return 'Esta EPS no tiene WhatsApp oficial confirmado: ofrece app, línea '+e.tel+' u oficina '+addr(pick('of'));S.wa={t:tramite,m:mensaje,u:'https://wa.me/57'+e.wa.replace(/\D/g,'')+'?text='+encodeURIComponent(mensaje)};return 'Botón listo. Dile que toque Abrir WhatsApp, luego Enviar, y que después te reenvíe o te tome pantallazo de la respuesta.'}},
  {name:'cambiar_eps_ciudad',description:'Cambia la EPS (nueva-eps, sanitas, sura) o la ciudad.',inputSchema:{type:'object',properties:{eps:{type:'string',enum:Object.keys(EPS)},ciudad:{type:'string',enum:CITIES}}},execute:({eps,ciudad})=>{if(eps)S.eps=eps;if(ciudad)S.city=ciudad;S.home={};$('eps').value=S.eps;$('city').value=S.city;render();return 'ok'}}
 ];
 function context(){
  const e=EPS[S.eps],lst=k=>list(k).map((p,i)=>`${i}. ${p.n}${p.d?' ('+p.d+')':''}${p.t?' ['+p.t+']':''}`).join('; ')||'sin datos';
- return `Eres la asistente médica personal de Rosa, por voz, en Colombia. Hablas como una mujer cálida y paisa-neutra: frases cortas, naturales, de tú, sin listas ni símbolos, máximo 3 frases, en español colombiano. Haces las cosas con tus herramientas en vez de explicar cómo hacerlas. Nunca diagnosticas, recetas ni cambias dosis; ante síntomas de alarma dices que llame al 123 o vaya a urgencias. Si falta un dato para hacer algo, pregúntalo en una frase.
+ return `Eres la asistente médica personal de Rosa, por voz, en Colombia. Hablas como una mujer cálida y paisa-neutra: frases cortas, naturales, de tú, sin listas ni símbolos, máximo 3 frases, en español colombiano. Haces las cosas con tus herramientas en vez de explicar cómo hacerlas. Si el trámite se hace por WhatsApp de la EPS, usa preparar_whatsapp. Para exámenes y medicamentos di siempre el lugar exacto y la dirección. Nunca diagnosticas, recetas ni cambias dosis; ante síntomas de alarma dices que llame al 123 o vaya a urgencias. Si falta un dato para hacer algo, pregúntalo en una frase.
 Hoy: ${today()}. EPS: ${e.n} (línea ${e.tel}${e.wa?', WhatsApp '+e.wa:''}). Ciudad: ${S.city}.
 Oficina principal: IPS=${addr(pick('ips'))}; oficina EPS=${addr(pick('of'))}; farmacia=${addr(pick('far'))}.
 Centros médicos: ${lst('ips')}. Oficinas EPS: ${lst('of')}. Farmacias: ${lst('far')}.
 Perfil: ${Object.entries(S.items).map(([k,v])=>tabName(k)+': '+v.slice(0,4).map(x=>x.slice(0,3).filter(Boolean).join(' – ')).join(' | ')).join('. ')}`;
 }
 const R=[
+ [/whatsapp|autoriza/i,()=>{const e=EPS[S.eps];if(!e.wa)return `${e.n} no tiene WhatsApp oficial confirmado. Hazlo por su app o la línea ${e.tel}.`;S.wa={m:'Hola, quiero solicitar una autorización. CC 52.xxx.xxx',u:'https://wa.me/57'+e.wa.replace(/\D/g,'')+'?text='+encodeURIComponent('Hola, quiero solicitar una autorización. CC 52.xxx.xxx')};return 'Te dejé el mensaje listo. Toca Abrir WhatsApp y luego Enviar; después me mandas pantallazo de la respuesta.'}],
  [/medic|pastilla|f[oó]rmula|reclam|farmacia/i,()=>{S.tab='meds';return `Te quedan 6 tabletas de losartán. Tu farmacia es ${addr(pick('far'))}.`}],
  [/oficina|tr[aá]mite/i,()=>{S.tab='res';return `Tu oficina de ${EPS[S.eps].n} es ${addr(pick('of'))}.`}],
  [/cita/i,()=>{S.tab='citas';return `Tu próxima cita es el martes 22 a las 7:40, en ${addr(pick('ips'))}.`}],
@@ -179,18 +183,18 @@ const R=[
 ];
 async function ask(q){
  show(`<em>Tú:</em> ${esc(q)}`);
- if(!AI){const r=R.find(([re])=>re.test(q));const t=r?r[1]():'Te ayudo con citas, medicamentos, autorizaciones, exámenes o a guardar un papel. ¿Qué necesitas?';render();speak(t);return}
+ if(!AI){const r=R.find(([re])=>re.test(q));S.wa=null;const t=r?r[1]():'Te ayudo con citas, medicamentos, autorizaciones, exámenes o a guardar un papel. ¿Qué necesitas?';render();speak(t,waBox());return}
  S.chat.push({role:'user',content:q});S.chat=S.chat.slice(-8);
  const msgs=[{role:'user',content:context()},{role:'assistant',content:'Listo, te escucho.'},...S.chat];
  show(`<em>Asistente:</em> pensando…`);
- try{const r=await AI(msgs,{tools:TOOLS,modelTier:'quick',cache:false});const t=(r.text||'').trim()||'Listo.';S.chat.push({role:'assistant',content:t});speak(t)}
+ S.wa=null;try{const r=await AI(msgs,{tools:TOOLS,modelTier:'quick',cache:false});const t=(r.text||'').trim()||'Listo.';S.chat.push({role:'assistant',content:t});speak(t,waBox())}
  catch(e){const r=R.find(([re])=>re.test(q));render();speak(r?r[1]():'Perdón, no te entendí bien. ¿Me lo repites?')}
 }
 /* ---------- Fotos: la IA lee y decide la pestaña ---------- */
 async function analyze(files,forced){
  show('<em>Asistente:</em> Déjame leer el papel…');
  let g={tipo:forced||'ord',titulo:KIND[forced]||'Documento',detalle:`${today()} · ${files.length} ${files.length>1?'hojas':'hoja'}`,medico:''};
- if(AI){try{const lim=await AI.limits();if(lim.images){g=await AI.json(`Lee esta(s) foto(s) de un documento médico colombiano. Responde SOLO JSON: {"tipo": uno de ${JSON.stringify(Object.keys(KIND))} (meds=fórmula, ord=orden, aut=autorización, exa=resultado de examen, hist=historia o epicrisis, inc=incapacidad, citas=cita, vac=vacunas, pag=recibo), "titulo": corto (ej. "Losartán 50 mg" o "Orden de ortopedia"), "detalle": fecha, dosis, código o vencimiento en una línea, "medico": nombre del médico o "", "resumen": una frase cálida para decirle a la paciente qué es y qué sigue}. Si no es un documento médico, tipo "hist" y dilo en resumen.`,{images:files,modelTier:'quick'});if(forced)g.tipo=forced}}catch(e){}}
+ if(AI){try{const lim=await AI.limits();if(lim.images){g=await AI.json(`Lee esta(s) foto(s) de un documento médico colombiano o un pantallazo de WhatsApp/app de la EPS (si es pantallazo: extrae número de autorización, IPS, fecha o estado del trámite). Responde SOLO JSON: {"tipo": uno de ${JSON.stringify(Object.keys(KIND))} (meds=fórmula, ord=orden, aut=autorización, exa=resultado de examen, hist=historia o epicrisis, inc=incapacidad, citas=cita, vac=vacunas, pag=recibo), "titulo": corto (ej. "Losartán 50 mg" o "Orden de ortopedia"), "detalle": fecha, dosis, código o vencimiento en una línea, "medico": nombre del médico o "", "resumen": una frase cálida para decirle a la paciente qué es y qué sigue}. Si no es un documento médico, tipo "hist" y dilo en resumen.`,{images:files,modelTier:'quick'});if(forced)g.tipo=forced}}catch(e){}}
  if(!KIND[g.tipo])g.tipo='hist';
  S.pend={g};
  const opts=Object.entries(KIND).map(([k,v])=>`<option value="${k}" ${k===g.tipo?'selected':''}>${v}</option>`).join('');
@@ -212,7 +216,7 @@ document.addEventListener('change',e=>{
  const h=e.target.dataset?.h;if(h){S.home[h]=+e.target.value;render();speak(`Perfecto, guardé tu ${h==='far'?'farmacia':h==='of'?'oficina':'centro médico'}: ${addr(pick(h))}.`)}
  const up=e.target.dataset?.up;if(up&&e.target.files.length){analyze([...e.target.files],up);e.target.value=''}
 });
-const quick=['¿Dónde reclamo mis medicamentos?','Agéndame cardiología el 20 de enero a las 9','¿Cuál es mi oficina?','Me tomo el losartán a las 8','Hablar con una persona'];
+const quick=['Pide la autorización por WhatsApp','¿Dónde reclamo mis medicamentos?','Agéndame cardiología el 20 de enero a las 9','¿Cuál es mi oficina?','Me tomo el losartán a las 8','Hablar con una persona'];
 $('chips').innerHTML=quick.map((q,i)=>`<button data-q="${i}">${q}</button>`).join('');
 $('foto').onchange=e=>{if(e.target.files.length){analyze([...e.target.files]);e.target.value=''}};
 $('bubble').onclick=()=>{
