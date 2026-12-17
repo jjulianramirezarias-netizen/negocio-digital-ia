@@ -28,3 +28,4 @@
 - 2026-12-17 (v10): nombre de la asistente: CLARA (enfermera virtual, se presenta como IA). Herramienta buscar_en_web (sample webSearch, sin datos personales) con fuentes visibles en chat y subtítulos. Artifact v10 con capability sample.webSearch.
 - 2026-12-17: Clara = ASISTENTE de salud (no médica ni enfermera), modo charla, regla de veracidad (no inventa; busca en fuentes oficiales o dice que no está segura).
 - 2026-12-17: Julián aprobó el nombre CLARA (definitivo).
+- 2026-12-17: PORTALES-EPS.md: cómo Clara pide citas/autorizaciones en los portales. Recomendado v1: copiloto en navegador dentro de la app (la persona inicia sesión y confirma; Clara llena y adjunta; no se guardan claves en servidor). v1.5 gestión con autorización firmada; v2 API por alianza con EPS; NO robot con clave guardada. Pendiente: simulación en prototipo si Julián aprueba.
