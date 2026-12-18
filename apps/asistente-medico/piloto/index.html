@@ -129,6 +129,9 @@ button:focus-visible,select:focus-visible,label:focus-within{outline:3px solid #
 .ruta{padding-left:22px;margin:6px 0 12px}.ruta li{margin:6px 0;line-height:1.4}
 .phone.menu .sel{display:none}.phone.menu.selon .sel{display:flex}
 .hint{display:block;margin:14px auto 0;border:0;background:none;color:var(--teal);font-size:15px;cursor:pointer;text-align:center;min-height:40px}
+#trbtn{font-size:22px}#trbtn[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
+#tr{position:absolute;left:10px;right:10px;bottom:96px;max-height:46%;z-index:8;background:var(--app);border:1px solid var(--line);border-radius:20px;box-shadow:0 12px 30px #0003;display:flex;flex-direction:column;overflow:hidden}
+#tr[hidden]{display:none}#tr .trh{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);font-weight:700}#tr .trh button{border:0;background:var(--soft);border-radius:999px;padding:8px 14px;font-weight:700;cursor:pointer;min-height:40px}#tr .trb{overflow-y:auto;padding:12px}#tr .trl{color:var(--mut);font-size:15px;padding:0 14px 10px}
 .vlog{display:block;margin:6px auto 0;border:0;background:none;color:var(--mut);font-size:14px;text-decoration:underline;cursor:pointer;min-height:36px}
 .back{display:inline-flex;align-items:center;gap:6px;border:0;background:var(--teal);color:#fff;border-radius:999px;padding:8px 14px;font-weight:700;min-height:40px;cursor:pointer;margin:4px 0 8px}
 .phone:not(.voice) main>*{animation:subir .35s cubic-bezier(.2,.8,.2,1)}
@@ -158,10 +161,11 @@ input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
     <main id="view"></main>
     <div id="portal" hidden></div>
     <button class="orb mini" id="mini" aria-label="Hablar con la asistente" hidden></button>
+    <div id="tr" hidden role="dialog" aria-label="Transcripción"><div class="trh"><span>Lo que hemos hablado</span><button id="trx" aria-label="Cerrar transcripción">Cerrar ✕</button></div><div class="trb" id="trb"></div><div class="trl" id="trl"></div></div>
     <div class="dock">
       <div class="sub" id="sub" aria-live="polite"><em>Clara:</em> Toca la cruz y háblame. Yo me encargo.</div>
       <div class="row">
-        <button class="side" id="cc" aria-pressed="true" aria-label="Subtítulos">CC</button>
+        <button class="side" id="trbtn" aria-pressed="false" aria-label="Ver la transcripción de la conversación" title="Transcripción">💬</button>
         <button class="bubble" id="bubble" aria-label="Hablar con el asistente">
           <svg viewBox="0 0 44 44"><rect x="15" y="4" width="14" height="36" rx="3" fill="#e5383b"/><rect x="4" y="15" width="36" height="14" rx="3" fill="#e5383b"/></svg>
         </button>
@@ -381,7 +385,7 @@ const S={log:[{r:'a',t:'Hola, Rosa. Soy Clara, tu asistente de salud: una inteli
   {t:'Medicamentos del plan y medicamentos aparte (MIPRES)',x:'Los del plan los entrega tu farmacia de siempre. Los que el médico pide aparte, por MIPRES, a veces solo los dan en algunas sedes. Yo te digo cuál te toca.'},
   {t:'Tu presión y el losartán',x:'El losartán ayuda a mantener la presión controlada. Funciona si lo tomas todos los días a la misma hora, aunque te sientas bien. No lo suspendas sin hablar con tu médico.'}
  ],
- rate:(()=>{try{return +localStorage.getItem('clara_rate')||1.1}catch(e){return 1.1}})(),tab:'chat',eps:'sanitas',city:'Bogotá',cc:true,home:{},pend:null,chat:[],
+ rate:(()=>{try{return +localStorage.getItem('clara_rate')||1.1}catch(e){return 1.1}})(),tab:'chat',eps:'sanitas',city:'Bogotá',cc:false,home:{},pend:null,chat:[],
  items:{
   serv:[['Medicina general','IPS primaria · 4 veces este año'],['Ortopedia','Especialista · en trámite'],['Promoción y prevención','Control de hipertensión cada 3 meses']],
   citas:[['Medicina general','Mar 22 dic · 7:40 a. m.','Lleva cédula'],['Ortopedia','Lun 11 ene · 10:00 a. m.','Lleva la autorización 88231']],
@@ -440,8 +444,8 @@ function render(){
  $('sub').hidden=!S.cc||(S.tab==='chat'&&!S.portal);
  $('nb').textContent=S.notifs.filter(n=>!n.done).length;
  if(S.tab==='chat'){
-  $('view').innerHTML=`${/negado/.test(S.aiNote||'')?'<button class="fix" id="fixai">Volver a dar permiso a Clara</button>':''}<div class="orbwrap"><button class="orb ${S.orb||''}" id="orb" aria-label="Hablar con la asistente">${ORBSVG}</button><div class="orbtxt" id="orbtxt">${esc(S.orbTxt||'Toca la cruz y háblame')}</div></div><div class="cap"><div class="cu" id="capu">${esc(S.lastU?('Tú: '+S.lastU):'')}</div><div class="ca" id="capa">${esc(S.lastA||'Hola, Rosa. Toca la cruz y cuéntame qué necesitas.')}</div></div>${S.foto?`<label class="snap big">📷 Tomar foto de ${esc(S.foto.t)}<input type="file" accept="image/*" capture="environment" multiple data-up="${S.foto.k||'auto'}"></label>`:''}${S.wa?waBox():''}${pasosHTML()}${S.paso?'':homeGrid()}<button class="vlog" id="vlog">${S.showLog?'Ocultar':'Ver'} conversación escrita</button>${S.showLog?LOGHTML():''}`;
-  const v=$('view');v.scrollTop=S.showLog?v.scrollHeight:0;return;
+  $('view').innerHTML=`${/negado/.test(S.aiNote||'')?'<button class="fix" id="fixai">Volver a dar permiso a Clara</button>':''}<div class="orbwrap"><button class="orb ${S.orb||''}" id="orb" aria-label="Hablar con la asistente">${ORBSVG}</button><div class="orbtxt" id="orbtxt">${esc(S.orbTxt||'Toca la cruz y háblame')}</div></div>${S.foto?`<label class="snap big">📷 Tomar foto de ${esc(S.foto.t)}<input type="file" accept="image/*" capture="environment" multiple data-up="${S.foto.k||'auto'}"></label>`:''}${S.wa?waBox():''}${pasosHTML()}${S.paso?'':homeGrid()}`;trRender();
+  $('view').scrollTop=0;return;
  }
  if(S.tab==='mapa'){$('view').innerHTML=backBtn()+mapaHTML();return}
  if(S.tab==='avi'){
@@ -485,7 +489,9 @@ const ORBSVG=`<svg viewBox="0 0 168 168"><g class="r3" fill="none" stroke="#0d6b
 const ORBTXT={listen:'Te escucho… háblame',hear:'Te estoy oyendo…',speak:'Hablando · toca para interrumpirme',think:'Pensando · toca para cancelar',fix:'Reconectando el micrófono…',dead:'No te oigo · toca la cruz para seguir'};
 const trace=(e,x)=>{try{window.__claraT?.(e,x)}catch(_){}try{const P=window.__claraPrueba;if(P&&/^(respuesta|rescate|habla_vigilante|interrumpe|micro_dead|oido_final)$/.test(e)){P.log=(P.log||[]).concat(e==='respuesta'?`Turno ${P.turnos.length}: respondió en ${(x/1000).toFixed(1)} s`:`${e} ${x||''}`);let d=document.getElementById('pruebares');if(!d){d=document.createElement('div');d.id='pruebares';d.style.cssText='position:fixed;left:4px;bottom:4px;z-index:99;background:#fff;color:#000;font:12px monospace;padding:4px;max-width:300px;white-space:pre-line';document.body.appendChild(d)}d.textContent=P.log.filter(l=>!/^oido_final/.test(l)).join('\n')}}catch(_){}};
 function setOrb(st){S.orb=st;S.orbTxt=ORBTXT[st]||(S.live?(S.micDead?ORBTXT.dead:ORBTXT.listen):'Toca la cruz y háblame');const cls=st==='speak'?'speak':(st==='think'||st==='hear'||st==='fix')?'listen':'';document.querySelectorAll('.orb').forEach(o=>{o.className='orb'+(o.id==='mini'?' mini':'')+' '+cls+(S.live?' live':'')});const ot=$('orbtxt');if(ot)ot.textContent=S.orbTxt}
-function show(html){$('sub').hidden=!S.cc||(S.tab==='chat'&&!S.portal);$('sub').innerHTML=html}
+function show(html){$('sub').hidden=!S.cc||(S.tab==='chat'&&!S.portal);$('sub').innerHTML=html;if(S.trOpen){$('trl').innerHTML=html;trRender()}}
+function trRender(){if(!S.trOpen)return;const b=$('trb');const k=S.log.length+'|'+(S.log.length?S.log[S.log.length-1].t:'');if(b.dataset.k===k)return;b.dataset.k=k;b.innerHTML=S.log.length?LOGHTML():'<div class="msg act">Aquí verás lo que hablemos.</div>';b.scrollTop=b.scrollHeight}
+function trSet(on){S.trOpen=on;$('tr').hidden=!on;$('trbtn').setAttribute('aria-pressed',on);if(on){$('trb').dataset.k='';$('trl').innerHTML=$('sub').innerHTML;trRender()}}
 const SPK={n:0,id:0,done:new Set(),until:0,keep:[],idleT:null};
 function micPause(){try{window.__claraMic?.pause?.()}catch(e){}}
 function micResume(){if(!S.live||S.speaking)return;try{window.__claraMic?.resume?.()}catch(e){}}
@@ -527,8 +533,8 @@ const TOOLS=[
  {name:'preparar_whatsapp',description:'Prepara el mensaje para el WhatsApp oficial de la EPS (autorizaciones, renovar fórmula, citas, pendientes de medicamentos) y muestra el botón para abrirlo listo. La persona solo toca Enviar.',inputSchema:{type:'object',properties:{tramite:{type:'string'},mensaje:{type:'string',description:'Texto exacto a enviar al bot, corto, con cédula si aplica: usa "CC 52.xxx.xxx" de ejemplo'}},required:['tramite','mensaje']},execute:({tramite,mensaje})=>{const e=EPS[S.eps];if(!e.wa)return 'Esta EPS no tiene WhatsApp oficial confirmado: ofrece app, línea '+e.tel+' u oficina '+addr(pick('of'));S.wa={t:tramite,m:mensaje,u:'https://wa.me/57'+e.wa.replace(/\D/g,'')+'?text='+encodeURIComponent(mensaje)};return 'Botón listo. Dile que toque Abrir WhatsApp, luego Enviar, y que después te reenvíe o te tome pantallazo de la respuesta.'}},
  {name:'manejar_app',description:'Mueve los menús y controles de la app: abrir_menu (Mi salud con EPS, ciudad y pestañas), cerrar_menu, mostrar_teclado, ocultar_teclado, subtitulos_si, subtitulos_no, ver_conversacion_escrita, ocultar_conversacion_escrita, volver_a_conversacion (pantalla de voz), cerrar_portal, quitar_whatsapp, cerrar_conversacion (deja de escuchar).',inputSchema:{type:'object',properties:{accion:{type:'string',enum:['abrir_menu','cerrar_menu','mostrar_teclado','ocultar_teclado','subtitulos_si','subtitulos_no','ver_conversacion_escrita','ocultar_conversacion_escrita','volver_a_conversacion','cerrar_portal','quitar_whatsapp','cerrar_conversacion']}},required:['accion']},execute:({accion})=>{const ph=document.querySelector('.phone');
   ({abrir_menu:()=>{S.tab=S.tab==='chat'?'res':S.tab;render()},cerrar_menu:()=>{S.tab='chat';render()},mostrar_teclado:()=>ph.classList.add('kb'),ocultar_teclado:()=>ph.classList.remove('kb'),
-   subtitulos_si:()=>{S.cc=true;$('cc').setAttribute('aria-pressed',true);$('sub').hidden=false},subtitulos_no:()=>{S.cc=false;$('cc').setAttribute('aria-pressed',false);$('sub').hidden=true},
-   ver_conversacion_escrita:()=>{S.showLog=true;S.tab='chat';render()},ocultar_conversacion_escrita:()=>{S.showLog=false;render()},volver_a_conversacion:()=>{S.tab='chat';ph.classList.remove('menu');render()},
+   subtitulos_si:()=>{S.cc=true;$('sub').hidden=false},subtitulos_no:()=>{S.cc=false;$('sub').hidden=true;trSet(false)},
+   ver_conversacion_escrita:()=>trSet(true),ocultar_conversacion_escrita:()=>trSet(false),volver_a_conversacion:()=>{S.tab='chat';ph.classList.remove('menu');render()},
    cerrar_portal:()=>closePortal(),quitar_whatsapp:()=>{S.wa=null;render()},cerrar_conversacion:()=>{if(S.live)setTimeout(()=>$('bubble').onclick(),2500)}}[accion]||(()=>{}))();return 'hecho'}},
  {name:'manejar_aviso',description:'Marca un aviso como hecho, lo borra o lo vuelve a poner pendiente. indice = número del aviso en la lista de avisos.',inputSchema:{type:'object',properties:{accion:{type:'string',enum:['hecho','borrar','pendiente']},indice:{type:'integer'}},required:['accion','indice']},execute:({accion,indice})=>{const n=S.notifs[indice];if(!n)return 'no existe ese aviso';if(accion==='borrar')S.notifs.splice(indice,1);else n.done=accion==='hecho'?1:0;S.tab='avi';render();return 'listo: '+n.x}},
  {name:'cambiar_registro',description:'Corrige o borra un registro del perfil (cita, medicamento, orden, etc.). tab = clave de la pestaña, indice = número del registro en esa pestaña.',inputSchema:{type:'object',properties:{tab:{type:'string',enum:TABS.map(t=>t[0]).filter(k=>!['chat','res','avi'].includes(k))},indice:{type:'integer'},borrar:{type:'boolean'},titulo:{type:'string'},detalle:{type:'string'},nota:{type:'string'}},required:['tab','indice']},execute:({tab,indice,borrar,titulo,detalle,nota})=>{const L=S.items[tab]||[],x=L[indice];if(!x)return 'no existe';if(borrar)L.splice(indice,1);else{if(titulo)x[0]=titulo;if(detalle)x[1]=detalle;if(nota!==undefined)x[2]=nota}S.tab=tab;render();return borrar?'borrado':'corregido'}},
@@ -570,7 +576,7 @@ async function ask(q){
  const msgs=[{role:'user',content:context()},{role:'assistant',content:'Listo, te escucho.'},...S.chat];
  S.said=0;setOrb('think');const live={r:'a',t:'…'};S.log.push(live);if(inChat)render();
  const to=setTimeout(()=>ctl.abort(),30000);
- try{const r=await AI(msgs,{signal:ctl.signal,tools:TOOLS,quick:QUICK,quickSay:(n,i)=>n==='pedir_foto'?'Toca el botón de la cámara y tómale foto al papel con buena luz.':(ACT[n]?ACT[n](i)+'.':''),modelTier:'default',cache:false,onText:({text})=>{live.t=text;S.lastA=text;{const ca=document.getElementById('capa');if(ca)ca.textContent=text}if(!TTS&&text.length>S.said){const rest=text.slice(S.said);const m=rest.match(/^[\s\S]*?[.!?…:](\s|$)/)||(rest.length>45&&rest.match(/^[\s\S]{25,}?[,;](\s)/));if(m&&m[0].trim().length>4){S.said+=m[0].length;sayQueue(m[0])}}if(S.tab==='chat'||inChat){const m=document.querySelectorAll('.msg.a');if(m.length)m[m.length-1].textContent=text}}});
+ try{const r=await AI(msgs,{signal:ctl.signal,tools:TOOLS,quick:QUICK,quickSay:(n,i)=>n==='pedir_foto'?'Toca el botón de la cámara y tómale foto al papel con buena luz.':(ACT[n]?ACT[n](i)+'.':''),modelTier:'default',cache:false,onText:({text})=>{live.t=text;S.lastA=text;trRender();if(!TTS&&text.length>S.said){const rest=text.slice(S.said);const m=rest.match(/^[\s\S]*?[.!?…:](\s|$)/)||(rest.length>45&&rest.match(/^[\s\S]{25,}?[,;](\s)/));if(m&&m[0].trim().length>4){S.said+=m[0].length;sayQueue(m[0])}}if(S.tab==='chat'||inChat){const m=document.querySelectorAll('.msg.a');if(m.length)m[m.length-1].textContent=text}}});
   clearTimeout(to);if(S.ctl!==ctl){const k=S.log.indexOf(live);if(k>=0)S.log.splice(k,1);return}dg('ultimo','IA respondió OK');if(r.actions?.length)S.hechos=(S.hechos||[]).concat(r.actions).slice(-10);const t=(r.text||'').trim()||'Listo.';S.log.splice(S.log.indexOf(live),1);S.chat.push({role:'assistant',content:t});done(t)}
  catch(e){if(S.ctl!==ctl){clearTimeout(to);const k=S.log.indexOf(live);if(k>=0)S.log.splice(k,1);return}dg('ultimo','IA error: '+(e?.code||'')+' '+(e?.message||''));clearTimeout(to);S.log.splice(S.log.indexOf(live),1);const c=e?.code;const why=c==='not_granted'?'No tengo permiso para usar la IA: toca "Activar la IA".':c==='rate_limited'?'Estoy recibiendo muchas preguntas, intenta en un minuto.':ctl.signal.aborted?'La IA se demoró demasiado.':'';const r=R.find(([re])=>re.test(q));setOrb('');done((why?why+' ':'')+(r?r[1]():'Mientras tanto te ayudo en modo básico: pregúntame por tus citas, medicamentos o avisos.'))}
 }
@@ -691,7 +697,7 @@ setInterval(()=>{if(!S.live)return;const now=Date.now();
  if(S.speaking&&SPK.until&&now>SPK.until+12000){trace('rescate','voz_larga');stopTalking()}
  if(!S.speaking&&!S.micDead&&window.__claraMic?.isPaused?.()){trace('rescate','micro');micResume()}
 },1000);
-$('cc').onclick=()=>{S.cc=!S.cc;$('cc').setAttribute('aria-pressed',S.cc);$('sub').hidden=!S.cc};
+$('trbtn').onclick=()=>trSet(!S.trOpen);$('trx').onclick=()=>trSet(false);
 $('say').onsubmit=e=>{e.preventDefault();const v=$('txt').value.trim();if(v){ask(v);$('txt').value=''}};
 $('eps').value=S.eps;
 $('eps').onchange=e=>{S.eps=e.target.value;S.home={};render();speak(`Listo, ahora estás con ${EPS[S.eps].n}.`)};
