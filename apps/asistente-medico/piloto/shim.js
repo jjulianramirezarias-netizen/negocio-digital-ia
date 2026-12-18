@@ -43,25 +43,25 @@ async function sample(input,opts={}){
   if(opts.images){const files=[...(opts.images.length!==undefined?opts.images:[opts.images])];const blocks=[];for(const f of files)blocks.push({type:'image',source:{type:'base64',media_type:'image/jpeg',data:await shrink(f)}});
     const last=messages[messages.length-1];last.content=[...blocks,{type:'text',text:String(last.content)}]}
   const tools=(opts.tools||[]).map(t=>({name:t.name,description:t.description,input_schema:t.inputSchema||{type:'object'}}));
-  let text='',container,sources=[];
+  let text='',container,sources=[],acts=[];
   for(let round=0;round<8;round++){
-    let roundText='';
-    const m=await call({system,messages,tools,web:!!opts.webSearch,container,voz:true},d=>{roundText+=d;opts.onText&&opts.onText({text:text+roundText,delta:d})},opts.signal);
+    let roundText='';const pre=()=>text&&!/\s$/.test(text)?' ':'';  // separa las frases de una vuelta y la siguiente
+    const m=await call({system,messages,tools,web:!!opts.webSearch,container,voz:true},d=>{roundText+=d;opts.onText&&opts.onText({text:text+pre()+roundText,delta:d})},opts.signal);
     if(m.container?.id)container=m.container.id;
-    for(const b of m.content||[]){if(b.type==='text')text+=b.text;if(b.type==='web_search_tool_result'&&Array.isArray(b.content))for(const s of b.content)if(s.url)sources.push({url:s.url,title:s.title})}
+    for(const b of m.content||[]){if(b.type==='text'&&b.text)text+=pre()+b.text;if(b.type==='web_search_tool_result'&&Array.isArray(b.content))for(const s of b.content)if(s.url)sources.push({url:s.url,title:s.title})}
     if(m.stop_reason==='refusal'){text=text||'Prefiero no responder eso. Si es sobre tu salud, consúltalo con tu médico.';break}
     messages.push({role:'assistant',content:m.content});
     if(m.stop_reason==='pause_turn')continue;
     if(m.stop_reason!=='tool_use')break;
     const calls=(m.content||[]).filter(b=>b.type==='tool_use'),quick=opts.quick&&calls.length&&calls.every(b=>opts.quick.includes(b.name));
     const results=[];
-    for(const b of m.content)if(b.type==='tool_use'){const t=(opts.tools||[]).find(x=>x.name===b.name);let out,err=false;
+    for(const b of m.content)if(b.type==='tool_use'){const t=(opts.tools||[]).find(x=>x.name===b.name);let out,err=false;acts.push(b.name+' '+JSON.stringify(b.input||{}).slice(0,100));
       try{out=t?await t.execute(b.input||{},{signal:opts.signal}):'herramienta no existe';}catch(e){out=String(e?.message||e);err=true}
       results.push({type:'tool_result',tool_use_id:b.id,content:typeof out==='string'?out:JSON.stringify(out??'ok'),...(err?{is_error:true}:{})})}
     messages.push({role:'user',content:results});
     if(quick){if(!roundText.trim()){const s=calls.map(b=>opts.quickSay?.(b.name,b.input||{})).filter(Boolean).join(' ');if(s){text+=(text?' ':'')+s;opts.onText&&opts.onText({text,delta:s})}}break}
   }
-  return {text,sources:sources.slice(0,5)};
+  return {text,sources:sources.slice(0,5),actions:acts};
 }
 sample.limits=async()=>({images:true,webSearch:true});
 sample.json=async(prompt,opts={})=>{const r=await sample(prompt+'\nResponde SOLO con el JSON, sin texto antes ni después.',opts);const s=r.text.indexOf('{'),e=r.text.lastIndexOf('}');return JSON.parse(r.text.slice(s,e+1))};
