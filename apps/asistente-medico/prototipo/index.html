@@ -282,7 +282,7 @@ function render(){
 /* ---------- Voz de mujer: Claude TTS si está, si no la voz femenina del navegador ---------- */
 let TTS=null,DICT=null,AI=null;
 (async()=>{if(!window.claude)dg('tts','no hay window.claude (no está dentro de claude.ai)');try{TTS=await window.claude?.use?.('tts');dg('tts',TTS?'disponible':'NO disponible (null)');try{const ls=await TTS?.languages?.();if(ls&&ls.includes('es'))S.lang='es-MX'}catch(e){}TTS?.onState?.(({state})=>{if(state==='speaking')setOrb('speak');else{S.speaking=0;setOrb('')}})}catch(e){}})();
-(async()=>{try{DICT=await window.claude?.use?.('dictation');dg('dictation',DICT?'disponible':'NO disponible (null) → uso el micrófono de Chrome');if(DICT){DICT.onPartial(({text})=>show(`<em>Tú:</em> ${esc(text)}…`));DICT.onFinal(({text})=>{if(S.speaking)return;if(text.trim())ask(text.trim())});DICT.onState(({state})=>{const on=state==='listening'||state==='starting';S.live=on;$('bubble').classList.toggle('on',on);setOrb(S.speaking?'speak':'')})}}catch(e){}})();
+(async()=>{try{DICT=await window.claude?.use?.('dictation');dg('dictation',DICT?'disponible':'NO disponible (null) → uso el micrófono de Chrome');if(DICT){DICT.onPartial(({text})=>{if(text)show(`<em>Tú:</em> ${esc(text)}${/…$/.test(text)?'':'…'}`)});DICT.onFinal(({text})=>{trace('oido_final',text.length);if(S.speaking)return;if(text.trim())ask(text.trim())});DICT.onState(({state,reason})=>{trace('micro_'+state,reason);if(state==='idle'){S.live=false;$('bubble').classList.remove('on');setOrb('');return}$('bubble').classList.add('on');if(state==='listening'||state==='starting'){S.micDead=false;setOrb(S.speaking?'speak':S.thinking?'think':'');if(state==='listening'&&window.__claraHabla&&!S.speaking&&!S.thinking){clearTimeout(S.hT);S.hT=setTimeout(()=>{if(!S.speaking&&!S.thinking)window.__claraHabla()},1500)}}else if(state==='hearing'){if(!S.speaking)setOrb('hear')}else if(state==='reconnecting'){setOrb('fix')}else if(state==='dead'){if(!S.micDead){S.micDead=true;setOrb('dead');show('<em>Clara:</em> Dejé de oírte. Toca la cruz y seguimos hablando.')}}})}}catch(e){}})();
 (async()=>{try{AI=await window.claude?.use?.('sample');dg('sample',AI?'disponible':'NO disponible (null)')}catch(e){dg('sample','error '+(e?.code||e?.message))}S.aiReady=true;aiStatus()})();
 setTimeout(()=>{if(!S.aiReady)aiStatus()},4000);
 (async()=>{try{S.P=await window.claude?.use?.('permissions')}catch(e){}})();
@@ -300,24 +300,35 @@ function femaleVoice(){try{const all=VOCES.length?VOCES:speechSynthesis.getVoice
 function srcBox(){if(!S.src||!S.src.length)return '';return `<div style="font-size:13px;margin-top:6px">Fuentes: ${S.src.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener" style="color:#8fe3dc">${esc(s.title||s.url)}</a>`).join(' · ')}</div>`}
 function waBox(){if(!S.wa)return srcBox();return srcBox()+`<div class="ok"><a class="wa" href="${esc(S.wa.u)}" target="_blank" rel="noopener">Abrir WhatsApp con el mensaje listo</a></div><div style="font-size:14px;opacity:.85;margin-top:6px">Mensaje: ${esc(S.wa.m)}</div>`}
 const ORBSVG=`<svg viewBox="0 0 168 168"><g class="r3" fill="none" stroke="#0d6b66" stroke-opacity=".35" stroke-width="1.5"><circle cx="84" cy="84" r="81" stroke-dasharray="2 6"/></g><g class="r1" fill="none" stroke="#14a89a" stroke-width="4" stroke-linecap="round"><circle cx="84" cy="84" r="72" stroke-dasharray="70 40 20 40 110 60"/></g><g class="r2" fill="none" stroke="#0d6b66" stroke-width="2.5"><circle cx="84" cy="84" r="62" stroke-dasharray="30 14 8 14"/></g><g class="core"><circle cx="84" cy="84" r="50" fill="none" stroke="#2ad4c4" stroke-opacity=".6" stroke-width="1.5"/></g></svg><svg class="cross" viewBox="0 0 44 44" style="position:relative;width:54px;height:54px;inset:auto"><rect x="15" y="4" width="14" height="36" rx="3" fill="#e5383b"/><rect x="4" y="15" width="36" height="14" rx="3" fill="#e5383b"/></svg>`;
-function setOrb(st){S.orb=st;S.orbTxt={listen:'Te escucho…',speak:'Hablando…',think:'Pensando…'}[st]||(S.live?'Conversación abierta: háblame cuando quieras':'Toca la cruz y háblame');document.querySelectorAll('.orb').forEach(o=>{o.className='orb'+(o.id==='mini'?' mini':'')+' '+(st==='think'?'listen':st||'')+(S.live?' live':'')});const ot=$('orbtxt');if(ot)ot.textContent=S.live&&!st?'Conversación abierta: háblame cuando quieras':S.orbTxt}
+const ORBTXT={listen:'Te escucho… háblame',hear:'Te estoy oyendo…',speak:'Hablando · toca para interrumpirme',think:'Pensando · toca para cancelar',fix:'Reconectando el micrófono…',dead:'No te oigo · toca la cruz para seguir'};
+const trace=(e,x)=>{try{window.__claraT?.(e,x)}catch(_){}try{const P=window.__claraPrueba;if(P&&/^(respuesta|rescate|habla_vigilante|interrumpe|micro_dead|oido_final)$/.test(e)){P.log=(P.log||[]).concat(e==='respuesta'?`Turno ${P.turnos.length}: respondió en ${(x/1000).toFixed(1)} s`:`${e} ${x||''}`);let d=document.getElementById('pruebares');if(!d){d=document.createElement('div');d.id='pruebares';d.style.cssText='position:fixed;left:4px;bottom:4px;z-index:99;background:#fff;color:#000;font:12px monospace;padding:4px;max-width:300px;white-space:pre-line';document.body.appendChild(d)}d.textContent=P.log.filter(l=>!/^oido_final/.test(l)).join('\n')}}catch(_){}};
+function setOrb(st){S.orb=st;S.orbTxt=ORBTXT[st]||(S.live?(S.micDead?ORBTXT.dead:ORBTXT.listen):'Toca la cruz y háblame');const cls=st==='speak'?'speak':(st==='think'||st==='hear'||st==='fix')?'listen':'';document.querySelectorAll('.orb').forEach(o=>{o.className='orb'+(o.id==='mini'?' mini':'')+' '+cls+(S.live?' live':'')});const ot=$('orbtxt');if(ot)ot.textContent=S.orbTxt}
 function show(html){$('sub').hidden=!S.cc||(S.tab==='chat'&&!S.portal);$('sub').innerHTML=html}
-if(window.__claraTTS){window.__claraTTS.onstart=()=>setOrb('speak');window.__claraTTS.onidle=()=>{S.speaking=0;setOrb('');setTimeout(micResume,60)};window.__claraTTS.fallback=t=>{window.__claraTTS.ok=false;sayQueue(t)}}
+const SPK={n:0,id:0,done:new Set(),until:0,keep:[],idleT:null};
 function micPause(){try{window.__claraMic?.pause?.()}catch(e){}}
-function micResume(){try{window.__claraMic?.resume?.()}catch(e){}}
+function micResume(){if(!S.live||S.speaking)return;try{window.__claraMic?.resume?.()}catch(e){}}
+function spkIdle(){clearTimeout(SPK.idleT);if(SPK.n>0)return;
+ let busy=false;try{busy=!window.__claraTTS?.ok&&speechSynthesis.speaking}catch(e){}
+ if(busy&&Date.now()<SPK.until+2500){SPK.idleT=setTimeout(spkIdle,300);return}            // espera corta y con tope: nunca se queda pegada
+ if(S.speaking)trace('habla_fin');S.speaking=0;setOrb(S.thinking?'think':'');setTimeout(micResume,80)}
+function spkEnd(id){if(SPK.done.has(id))return;SPK.done.add(id);SPK.n=Math.max(0,SPK.n-1);if(!SPK.n){clearTimeout(SPK.idleT);SPK.idleT=setTimeout(spkIdle,250)}}
+function stopTalking(){SPK.n=0;SPK.until=0;try{speechSynthesis.cancel()}catch(e){}try{window.__claraTTS?.cancel()}catch(e){}try{TTS?.stop?.()}catch(e){}spkIdle()}
+function utter(t){t=(t||'').trim();if(!t)return;const id=++SPK.id;SPK.n++;clearTimeout(SPK.idleT);if(!S.speaking){S.speaking=1;trace('habla')}micPause();setOrb('speak');
+ const est=1400+t.length*75/(S.rate||1);SPK.until=Math.max(SPK.until,Date.now())+est;
+ const wd=setTimeout(()=>{trace('habla_vigilante');spkEnd(id)},SPK.until-Date.now()+est*0.6+1500);const fin=()=>{clearTimeout(wd);spkEnd(id)};
+ if(window.__claraTTS?.ok){window.__claraTTS.say(t);SPK.keep.push(fin);return}
+ try{const u=new SpeechSynthesisUtterance(t);const v=femaleVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang='es-MX';u.rate=S.rate;u.pitch=1;
+  u.onstart=()=>setOrb('speak');u.onend=fin;u.onerror=fin;SPK.keep=SPK.keep.filter(x=>typeof x!=='function').concat(u).slice(-10);speechSynthesis.speak(u)}catch(e){fin()}}
+if(window.__claraTTS){window.__claraTTS.onstart=()=>setOrb('speak');window.__claraTTS.onidle=()=>{const f=SPK.keep.filter(x=>typeof x==='function');SPK.keep=[];f.forEach(x=>x())};window.__claraTTS.fallback=t=>{window.__claraTTS.ok=false;const f=SPK.keep.filter(x=>typeof x==='function');SPK.keep=[];utter(t);f.forEach(x=>x())}}
 function speak(t,extra=''){
- S.speaking=1;micPause();clearTimeout(S.spT);S.spT=setTimeout(()=>{S.speaking=0;setOrb('');micResume()},Math.min(25000,2500+t.length*75));
  show(`<em>Clara:</em> ${esc(t)}${extra}`);
- if(TTS&&!S.ttsBad){let started=false;const off=TTS.onState?.(({state})=>{if(state==='speaking')started=true});
-  const fb=setTimeout(()=>{if(!started){S.ttsBad=true;dg('voz','la voz de Claude no arrancó → uso la voz de Chrome');try{TTS.stop?.()}catch(e){}browserSay(t)}},2500);
-  TTS.speak(t,{voice:'airy',language:S.lang||'es-MX',rate:0.97}).then(()=>{dg('voz','voz de Claude OK')}).catch(e=>{clearTimeout(fb);dg('voz','voz de Claude: '+(e?.code||'error')+' → voz de Chrome');browserSay(t)}).finally(()=>{try{off&&off()}catch(e){}});return}
- browserSay(t);
+ if(TTS&&!S.ttsBad){const id=++SPK.id;SPK.n++;S.speaking=1;micPause();let started=false;const fin=()=>spkEnd(id);const off=TTS.onState?.(({state})=>{if(state==='speaking')started=true});
+  const fb=setTimeout(()=>{if(!started){S.ttsBad=true;dg('voz','la voz de Claude no arrancó → uso la voz de Chrome');try{TTS.stop?.()}catch(e){}utter(t);fin()}},2500);
+  TTS.speak(t,{voice:'airy',language:S.lang||'es-MX',rate:0.97}).then(()=>{dg('voz','voz de Claude OK')}).catch(e=>{clearTimeout(fb);dg('voz','voz de Claude: '+(e?.code||'error')+' → voz de Chrome');utter(t)}).finally(()=>{try{off&&off()}catch(e){}fin()});return}
+ utter(t);
 }
-function sayQueue(t){if(!t||!t.trim())return;if(window.__claraTTS?.ok){S.speaking=1;micPause();clearTimeout(S.spT);window.__claraTTS.say(t);return}try{const u=new SpeechSynthesisUtterance(t.trim());const v=femaleVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang='es-MX';u.rate=S.rate;u.pitch=1;
- S.speaking=1;micPause();clearTimeout(S.spT);u.onstart=()=>setOrb('speak');
- u.onend=()=>{if(!speechSynthesis.speaking&&!speechSynthesis.pending){S.speaking=0;setOrb('');setTimeout(micResume,60)}};
- S.spT=setTimeout(()=>{if(!speechSynthesis.speaking){S.speaking=0;setOrb('');micResume()}},Math.min(15000,2000+t.length*90));speechSynthesis.speak(u)}catch(e){}}
-function browserSay(t){if(window.__claraTTS?.ok){sayQueue(t);return}try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=(femaleVoice()||{}).lang||'es-MX';const v=femaleVoice();if(v)u.voice=v;u.onstart=()=>setOrb('speak');u.onend=()=>{clearTimeout(S.spT);S.speaking=0;setOrb('');setTimeout(micResume,60)};u.onerror=ev=>dg('voz','voz de Chrome error: '+ev.error);u.rate=S.rate;u.pitch=1;speechSynthesis.speak(u);dg('voz','voz de Chrome: '+((v&&v.name)||'por defecto'))}catch(e){dg('voz','sin voz: '+e.message)}}
+function sayQueue(t){utter(t)}
+function browserSay(t){utter(t)}
 /* ---------- Cerebro: Claude con herramientas que ejecutan en la app ---------- */
 const today=()=>{const d=new Date(),p=n=>String(n).padStart(2,'0');return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`};
 const ACT={abrir_pestana:i=>'Abrí '+tabName(i.tab),agregar_registro:i=>'Guardé en '+tabName(i.tab)+': '+i.titulo,elegir_oficina:i=>'Fijé tu '+({ips:'centro médico',of:'oficina',far:'farmacia'})[i.tipo],cambiar_eps_ciudad:i=>'Cambié '+[i.eps&&EPS[i.eps]?.n,i.ciudad].filter(Boolean).join(' · '),donde_ir:i=>'Busqué a dónde ir: '+(RT[i.tipo]||i.tipo),crear_aviso:i=>'Creé un aviso: '+i.cuando,preparar_whatsapp:i=>'Dejé listo el WhatsApp: '+i.tramite,buscar_en_web:i=>'Busqué en la web: '+i.pregunta,tramite_portal:i=>'Abrí el portal de la EPS: '+(i.tipo==='cita'?'cita':'autorización'),manejar_app:i=>'Moví la app: '+i.accion.replace(/_/g,' '),manejar_aviso:i=>'Aviso '+i.indice+': '+i.accion,cambiar_registro:i=>(i.borrar?'Borré':'Corregí')+' un registro de '+tabName(i.tab),velocidad_voz:i=>'Voz '+i.cambio.replace(/_/g,' '),pedir_foto:i=>'Pedí foto de '+(i.que||KIND[i.tipo]||'un documento')};
@@ -364,18 +375,19 @@ const R=[
  [/duele|dolor|pecho|respir|sangr|desmay/i,()=>'Eso puede ser una urgencia. Llama ya al 123 o ve a urgencias.']
 ];
 async function ask(q){
+ try{S.ctl&&S.ctl.abort()}catch(e){}if(S.speaking)stopTalking();const ctl=new AbortController();S.ctl=ctl;S.thinking=1;const tAsk=Date.now();trace('pregunta',q.length);
  const inChat=S.tab==='chat',before=S.tab;S.wa=null;S.src=null;
  S.log.push({r:'u',t:q});S.lastU=q;S.lastA='…';if(inChat)render();
  show(`<em>Tú:</em> ${esc(q)}`);
- const done=t=>{S.log.push({r:'a',t,src:S.src});S.lastA=t;if(inChat&&S.tab===before)S.tab='chat';render();setOrb('');if(!TTS&&S.said>0){show(`<em>Clara:</em> ${esc(t)}${waBox()}`);sayQueue(t.slice(S.said));S.said=0}else{S.said=0;speak(t,waBox())}};
+ const done=t=>{S.thinking=0;trace('respuesta',Date.now()-tAsk);if(S.ctl===ctl)S.ctl=null;S.log.push({r:'a',t,src:S.src});S.lastA=t;if(inChat&&S.tab===before)S.tab='chat';render();setOrb('');if(!TTS&&S.said>0){show(`<em>Clara:</em> ${esc(t)}${waBox()}`);sayQueue(t.slice(S.said));S.said=0}else{S.said=0;speak(t,waBox())}};
  if(!AI){const r=R.find(([re])=>re.test(q));const t=r?r[1]():'Te escucho. Cuéntame más: puedo ayudarte con citas, medicamentos, exámenes, autorizaciones o explicarte lo que te dijo el médico.';done(t);return}
  S.chat.push({role:'user',content:q});S.chat=S.chat.slice(-20);
  const msgs=[{role:'user',content:context()},{role:'assistant',content:'Listo, te escucho.'},...S.chat];
- S.said=0;if(!TTS){try{speechSynthesis.cancel();window.__claraTTS?.cancel()}catch(e){}}setOrb('think');const live={r:'a',t:'…'};S.log.push(live);if(inChat)render();
- const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),45000);
+ S.said=0;setOrb('think');const live={r:'a',t:'…'};S.log.push(live);if(inChat)render();
+ const to=setTimeout(()=>ctl.abort(),30000);
  try{const r=await AI(msgs,{signal:ctl.signal,tools:TOOLS,quick:QUICK,quickSay:(n,i)=>n==='pedir_foto'?'Toca el botón de la cámara y tómale foto al papel con buena luz.':(ACT[n]?ACT[n](i)+'.':''),modelTier:'default',cache:false,onText:({text})=>{live.t=text;S.lastA=text;{const ca=document.getElementById('capa');if(ca)ca.textContent=text}if(!TTS&&text.length>S.said){const rest=text.slice(S.said);const m=rest.match(/^[\s\S]*?[.!?…:](\s|$)/)||(rest.length>45&&rest.match(/^[\s\S]{25,}?[,;](\s)/));if(m&&m[0].trim().length>4){S.said+=m[0].length;sayQueue(m[0])}}if(S.tab==='chat'||inChat){const m=document.querySelectorAll('.msg.a');if(m.length)m[m.length-1].textContent=text}}});
-  clearTimeout(to);dg('ultimo','IA respondió OK');const t=(r.text||'').trim()||'Listo.';S.log.splice(S.log.indexOf(live),1);S.chat.push({role:'assistant',content:t});done(t)}
- catch(e){dg('ultimo','IA error: '+(e?.code||'')+' '+(e?.message||''));clearTimeout(to);S.log.splice(S.log.indexOf(live),1);const c=e?.code;const why=c==='not_granted'?'No tengo permiso para usar la IA: toca "Activar la IA".':c==='rate_limited'?'Estoy recibiendo muchas preguntas, intenta en un minuto.':ctl.signal.aborted?'La IA se demoró demasiado.':'';const r=R.find(([re])=>re.test(q));setOrb('');done((why?why+' ':'')+(r?r[1]():'Mientras tanto te ayudo en modo básico: pregúntame por tus citas, medicamentos o avisos.'))}
+  clearTimeout(to);if(S.ctl!==ctl){const k=S.log.indexOf(live);if(k>=0)S.log.splice(k,1);return}dg('ultimo','IA respondió OK');const t=(r.text||'').trim()||'Listo.';S.log.splice(S.log.indexOf(live),1);S.chat.push({role:'assistant',content:t});done(t)}
+ catch(e){if(S.ctl!==ctl){clearTimeout(to);const k=S.log.indexOf(live);if(k>=0)S.log.splice(k,1);return}dg('ultimo','IA error: '+(e?.code||'')+' '+(e?.message||''));clearTimeout(to);S.log.splice(S.log.indexOf(live),1);const c=e?.code;const why=c==='not_granted'?'No tengo permiso para usar la IA: toca "Activar la IA".':c==='rate_limited'?'Estoy recibiendo muchas preguntas, intenta en un minuto.':ctl.signal.aborted?'La IA se demoró demasiado.':'';const r=R.find(([re])=>re.test(q));setOrb('');done((why?why+' ':'')+(r?r[1]():'Mientras tanto te ayudo en modo básico: pregúntame por tus citas, medicamentos o avisos.'))}
 }
 /* ---------- Fotos: la IA lee y decide la pestaña ---------- */
 async function analyze(files,forced){
@@ -478,6 +490,8 @@ function webMic(){const SR=window.SpeechRecognition||window.webkitSpeechRecognit
   r.onstart=()=>dg('mic','micrófono de Chrome escuchando');
   S.web=r;r.start();return true}catch(e){dg('mic','error: '+e.message);return false}}
 $('bubble').onclick=()=>{
+ if(S.live&&(S.speaking||S.thinking)){trace('interrumpe');try{S.ctl&&S.ctl.abort()}catch(e){}S.ctl=null;S.thinking=0;const k=S.log.findIndex(m=>m.r==='a'&&m.t==='…');if(k>=0)S.log.splice(k,1);stopTalking();show('<em>Clara:</em> Te escucho.');setOrb('');return}
+ if(S.live&&S.micDead&&DICT){trace('reabre_toque');S.micDead=false;setOrb('fix');DICT.stop().catch(()=>{}).then(()=>DICT.start({language:'es-CO'})).then(()=>setOrb('')).catch(()=>{S.micDead=true;setOrb('dead')});return}
  if(S.live){S.live=false;try{DICT?.active()&&DICT.stop().catch(()=>{})}catch(e){}try{S.web&&S.web.stop();S.web=null}catch(e){}setOrb('');show('<em>Clara:</em> Cerré la conversación. Toca la cruz cuando me necesites.');return}
  let mic=false;
  if(DICT){try{try{TTS?.stop?.()}catch(e){}DICT.start({language:'es-CO'}).then(()=>dg('mic','micrófono de Claude escuchando')).catch(err=>{dg('mic','micrófono de Claude: '+(err?.code||'error')+' → pruebo el de Chrome');if(!webMic()){$('txt').focus()}});mic=true}catch(e){dg('mic','error al abrir: '+e.message)}}
@@ -487,6 +501,11 @@ $('bubble').onclick=()=>{
  if(!mic)$('txt').focus();
  speak(mic?'Hola, Rosa. Soy Clara. Te escucho, cuéntame qué necesitas.':'Hola, Rosa. Soy Clara. Aquí no puedo escucharte, pero escríbeme abajo y yo me encargo.');
 };
+setInterval(()=>{if(!S.live)return;const now=Date.now();
+ if(S.speaking&&!SPK.n&&now>SPK.until+4000){trace('rescate','voz');S.speaking=0;spkIdle()}
+ if(S.speaking&&SPK.until&&now>SPK.until+12000){trace('rescate','voz_larga');stopTalking()}
+ if(!S.speaking&&!S.micDead&&window.__claraMic?.isPaused?.()){trace('rescate','micro');micResume()}
+},1000);
 $('cc').onclick=()=>{S.cc=!S.cc;$('cc').setAttribute('aria-pressed',S.cc);$('sub').hidden=!S.cc};
 $('say').onsubmit=e=>{e.preventDefault();const v=$('txt').value.trim();if(v){ask(v);$('txt').value=''}};
 $('eps').value=S.eps;

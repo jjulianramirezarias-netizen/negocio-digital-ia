@@ -14,6 +14,8 @@ export default async (req) => {
   const body = crudo ? { op: new URL(req.url).searchParams.get("op") || "stt", mime: ct, audio: bytesToB64(new Uint8Array(await req.arrayBuffer())) } : await req.json();
   const { op, text, audio, mime = "audio/mp4" } = body;
   if (op === "ping") return Response.json({ ok: true });
+  // eventos del celular para diagnosticar trabas (solo estados y tiempos, nunca lo que la persona dice)
+  if (op === "log") { const ev = Array.isArray(body.ev) ? body.ev.slice(0, 80) : []; console.log("CLARA_LOG " + JSON.stringify({ sid: String(body.sid || "").slice(0, 8), ua: String(body.ua || "").slice(0, 40), ev })); return Response.json({ ok: true }); }
   const oBase = (env("OPENAI_BASE_URL") || "https://api.openai.com/v1").replace(/\/$/, "");
   const oKey = env("OPENAI_API_KEY");
 

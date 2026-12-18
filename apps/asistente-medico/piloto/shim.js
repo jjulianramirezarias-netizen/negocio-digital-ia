@@ -4,6 +4,19 @@ const CODE_KEY='clara_code';
 function getCode(){try{return localStorage.getItem(CODE_KEY)||''}catch(e){return ''}}
 function askCode(){const c=(prompt('Código de acceso de Clara (te lo da Julián):')||'').trim();try{localStorage.setItem(CODE_KEY,c)}catch(e){}return c}
 
+/* registro de eventos para diagnosticar (sin lo que la persona dice): llega a los registros de Netlify */
+const SID=Math.random().toString(36).slice(2,8),T0=Date.now(),EV=[];
+function T(e,x){EV.push([Math.round((Date.now()-T0)/100)/10,e,x===undefined?'':String(x).slice(0,60)]);if(EV.length>80)EV.splice(0,EV.length-80)}
+function flush(){if(!EV.length)return;const ev=EV.splice(0);fetch('/api/voz',{method:'POST',keepalive:true,headers:{'content-type':'application/json','x-clara-code':getCode()},body:JSON.stringify({op:'log',sid:SID,ua:(navigator.userAgent.match(/(iPhone|Android|Mac|Windows)[^;)]*/)||[''])[0],ev})}).catch(()=>{})}
+setInterval(flush,8000);document.addEventListener('visibilitychange',()=>{if(document.hidden)flush()});
+window.__claraT=T;
+/* modo prueba (?prueba=1): micrófono falso que "habla" cuando Clara escucha, y oído con frases fijas. Sirve para probar muchos turnos seguidos. */
+const PRUEBA=/[?&]prueba=1/.test(location.search);
+const FRASES=['Hola Clara','¿Qué tengo pendiente hoy?','Ábreme mis medicamentos','¿Para qué sirve el losartán?','Llévame a citas y trámites','Ponme un aviso para tomar agua a las 3 de la tarde','¿Dónde reclamo mis medicamentos?','Vuelve al inicio','Muchas gracias Clara'];
+let fraseN=0;window.__claraPrueba={turnos:[]};
+if(PRUEBA&&navigator.mediaDevices){const AC=window.AudioContext||window.webkitAudioContext;let fc,g;
+  navigator.mediaDevices.getUserMedia=async()=>{if(!fc){fc=new AC();const o=fc.createOscillator();o.frequency.value=220;g=fc.createGain();g.gain.value=0;o.connect(g);o.start()}fc.resume();const d=fc.createMediaStreamDestination();g.connect(d);return d.stream};
+  window.__claraHabla=()=>{if(!g||fraseN>=FRASES.length)return;fc.resume();const t=fc.currentTime;g.gain.setValueAtTime(0.25,t+0.05);g.gain.setValueAtTime(0,t+1.3)}}
 async function shrink(file){ // foto ➜ JPEG de máx 1600 px en base64
   const url=URL.createObjectURL(file);const img=new Image();await new Promise((ok,ko)=>{img.onload=ok;img.onerror=ko;img.src=url});
   const k=Math.min(1,1600/Math.max(img.width,img.height));const c=document.createElement('canvas');c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);
@@ -67,32 +80,45 @@ function makeDictation(){const SR=window.SpeechRecognition||window.webkitSpeechR
 }
 /* iPhone (y navegadores sin reconocimiento): graba, detecta cuándo terminas de hablar y transcribe en el servidor.
    Rápido: a los 0,35 s de silencio ya manda lo grabado (sin parar de grabar); si sigues callado, esa respuesta vale; si vuelves a hablar, se descarta. */
-async function stt(blob,again,ms=8000){const t0=performance.now();const ac=new AbortController();const to=setTimeout(()=>ac.abort(),ms);let r;
+async function stt(blob,again,ms=8000){if(PRUEBA){await new Promise(r=>setTimeout(r,700));const f=FRASES[fraseN++]||'';T('oido_prueba',fraseN);window.__claraPrueba.turnos.push({n:fraseN,oido:Date.now()});return f}
+  T('oido_envia',blob.size);const t0=performance.now();const ac=new AbortController();const to=setTimeout(()=>ac.abort(),ms);let r;
   try{r=await fetch('/api/voz?op=stt',{method:'POST',headers:{'content-type':(blob.type||'audio/mp4').split(';')[0],'x-clara-code':getCode()},body:blob,signal:ac.signal})}
-  catch(e){clearTimeout(to);if(!again&&ms>=8000)return stt(blob,true,8000);throw e}clearTimeout(to);
+  catch(e){clearTimeout(to);T('oido_error',e&&e.name);if(!again&&ms>=8000)return stt(blob,true,8000);throw e}clearTimeout(to);
   if(r.status===401&&!again){askCode();return stt(blob,true)}             // sin código o código malo: lo pide y reintenta
-  const j=await r.json().catch(()=>({}));window.__claraSTTms=Math.round(performance.now()-t0);window.__claraSTTlast={status:r.status,j};
+  const j=await r.json().catch(()=>({}));window.__claraSTTms=Math.round(performance.now()-t0);T('oido_ok',r.status+' '+window.__claraSTTms+'ms');window.__claraSTTlast={status:r.status,j};
   const t=String(j.text||'').trim();return r.ok&&/[a-záéíóúñü0-9]/i.test(t)&&!/^\[?silencio\]?\.?$/i.test(t)?t:''}
 function makeRecorderDictation(){
   if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder)return null;
   const FR=40,SPEC=350,END=700,MAX=20000; // ms por cuadro, silencio para adelantar, silencio final, máximo
-  let on=false,paused=false,stream=null,ctx=null,an=null,timer=null,rec=null,chunks=[],talking=false,loud=0,quiet=0,spec=null,seq=0,tStart=0;
+  let on=false,paused=false,stream=null,ctx=null,src=null,an=null,timer=null,rec=null,chunks=[],talking=false,loud=0,quiet=0,spec=null,seq=0,tStart=0;
+  let gen=0,dead=0,revives=0,heard=false; // gen: invalida aperturas viejas del micrófono (antes quedaban micrófonos abiertos y se trababa)
   const H={p:[],f:[],s:[]};const emit=(k,v)=>H[k].forEach(f=>{try{f(v)}catch(e){}});
   const mime=['audio/mp4','audio/webm;codecs=opus','audio/webm'].find(m=>MediaRecorder.isTypeSupported?.(m))||'';
   const blobNow=()=>new Blob(chunks,{type:(rec&&rec.mimeType)||mime||'audio/mp4'});
   function done(text){talking=false;spec=null;loud=quiet=0;const r=rec;rec=null;if(r){r.onstop=null;try{r.state!=='inactive'&&r.stop()}catch(e){}}
-    if(text)emit('f',{text});else emit('p',{text:''})}
+    if(text)emit('f',{text});else{emit('p',{text:''});emit('s',{state:'listening'})}}
   function nada(){done('');emit('p',{text:'(no te entendí, repite por favor)'});setTimeout(()=>emit('p',{text:''}),2500)}
-  function full(){const r=rec;if(!r)return;r.onstop=async()=>{const b=blobNow();if(b.size<3000){done('');return}emit('p',{text:'(entendiendo…)'});try{const t=await stt(b);t?done(t):nada()}catch(e){nada()}};try{r.stop()}catch(e){done('')}}
+  function full(){const r=rec;if(!r)return;const g=gen;r.onstop=async()=>{const b=blobNow();if(b.size<3000){done('');return}emit('p',{text:'(entendiendo…)'});try{const t=await stt(b);if(g!==gen&&paused)return;t?done(t):nada()}catch(e){nada()}};try{r.stop()}catch(e){done('')}}
   function speculate(){const my={id:++seq,live:true,res:undefined};spec=my;try{rec.requestData()}catch(e){}
     setTimeout(()=>{if(!my.live)return;const b=blobNow();if(b.size<3000){my.res='';return}emit('p',{text:'(entendiendo…)'});
       stt(b,true,5000).then(t=>{my.res=t;if(my.live&&spec===my&&talking&&t)done(t)}).catch(()=>{my.res=''})},60)}
-  async function openMic(){stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}});
-    const src=ctx.createMediaStreamSource(stream);an=ctx.createAnalyser();an.fftSize=1024;src.connect(an);loud=quiet=0;talking=false;
+  const race=(p,ms)=>Promise.race([p,new Promise(r=>setTimeout(r,ms))]);
+  async function ensureCtx(){const AC=window.AudioContext||window.webkitAudioContext;if(!ctx)ctx=new AC();
+    if(ctx.state!=='running')await race(ctx.resume?.().catch(()=>{}),500);
+    if(ctx.state!=='running'){T('ctx_'+ctx.state);try{ctx.close()}catch(e){}ctx=new AC();await race(ctx.resume?.().catch(()=>{}),500);T('ctx_nuevo_'+ctx.state)}}
+  function stopStream(){try{src&&src.disconnect()}catch(e){}src=null;an=null;stream&&stream.getTracks().forEach(t=>{t.onended=t.onmute=null;t.stop()});stream=null}
+  async function openMic(){const my=++gen,t0=performance.now();
+    const s=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}});
+    if(my!==gen||!on||paused){s.getTracks().forEach(t=>t.stop());return}   // ya no hace falta: se cierra, no queda colgado
+    stopStream();stream=s;await ensureCtx();if(my!==gen||!on||paused){stopStream();return}
+    const tr=s.getAudioTracks()[0];if(tr){tr.onended=()=>{if(stream===s)revive('pista_terminada')};tr.onmute=()=>T('pista_muda')}
+    src=ctx.createMediaStreamSource(s);an=ctx.createAnalyser();an.fftSize=1024;src.connect(an);loud=quiet=0;talking=false;dead=0;
     const buf=new Float32Array(an.fftSize);clearInterval(timer);
-    timer=setInterval(()=>{if(!an||paused)return;an.getFloatTimeDomainData(buf);let e=0;for(const x of buf)e+=x*x;const rms=Math.sqrt(e/buf.length);
+    timer=setInterval(()=>{if(!an||paused||my!==gen)return;if(ctx.state!=='running')ctx.resume?.().catch(()=>{});
+      an.getFloatTimeDomainData(buf);let e=0;for(const x of buf)e+=x*x;const rms=Math.sqrt(e/buf.length);
+      if(rms<1e-7){if(++dead>=125&&!talking&&revives<3){revive('micro_sin_senal');return}}else{dead=0;if(rms>0.01){heard=true;revives=0}}
       if(rms>0.022){loud++;quiet=0}else{quiet++;if(quiet>2)loud=0}
-      if(!talking&&loud>=2){talking=true;chunks=[];spec=null;tStart=Date.now();rec=new MediaRecorder(stream,{...(mime?{mimeType:mime}:{}),audioBitsPerSecond:32000});rec.ondataavailable=ev=>ev.data.size&&chunks.push(ev.data);rec.start(1000);emit('p',{text:'…'});return}
+      if(!talking&&loud>=2){talking=true;chunks=[];spec=null;tStart=Date.now();rec=new MediaRecorder(stream,{...(mime?{mimeType:mime}:{}),audioBitsPerSecond:32000});rec.ondataavailable=ev=>ev.data.size&&chunks.push(ev.data);rec.start(1000);emit('p',{text:'…'});emit('s',{state:'hearing'});return}
       if(!talking)return;
       if(loud>=2&&spec){spec.live=false;spec=null}                       // volvió a hablar: lo adelantado no vale
       const sil=quiet*FR;
@@ -102,19 +128,22 @@ function makeRecorderDictation(){
         if(spec&&spec.res){done(spec.res);return}
         if(spec)spec.live=false;spec=null;talking=false;full()}         // sin respuesta útil: archivo completo
     },FR);
-    emit('s',{state:'listening'});}
-  function closeMic(){clearInterval(timer);timer=null;if(spec)spec.live=false;spec=null;const r=rec;rec=null;if(r){r.onstop=null;try{r.state!=='inactive'&&r.stop()}catch(e){}}talking=false;stream&&stream.getTracks().forEach(t=>t.stop());stream=null;an=null}
+    emit('s',{state:'listening'});T('micro_abierto',Math.round(performance.now()-t0)+'ms '+ctx.state)}
+  function closeMic(){clearInterval(timer);timer=null;if(spec)spec.live=false;spec=null;const r=rec;rec=null;if(r){r.onstop=null;try{r.state!=='inactive'&&r.stop()}catch(e){}}talking=false;stopStream()}
+  function revive(why){T('reabrir',why);if(!on||paused)return;revives++;closeMic();emit('s',{state:'reconnecting'});
+    setTimeout(()=>{if(on&&!paused)openMic().catch(e=>{T('reabrir_falla',e&&e.name);emit('s',{state:'dead'})})},300)}
   return {
-    start(){on=true;paused=false;ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();ctx.resume?.();emit('s',{state:'starting'});
-      return openMic().catch(e=>{on=false;emit('s',{state:'idle',reason:'not_granted'});throw {code:'not_granted'}})},
-    stop(){on=false;closeMic();emit('s',{state:'idle',reason:'stopped'});return Promise.resolve()},active(){return on},
-    pause(){if(!on||paused)return;paused=true;closeMic()},               // mientras Clara habla: suelta el micrófono (el sonido va al parlante)
-    resume(){if(!on||!paused)return;paused=false;openMic().catch(()=>{})},
+    start(){on=true;paused=false;revives=0;const AC=window.AudioContext||window.webkitAudioContext;if(!ctx||ctx.state==='closed')ctx=new AC();ctx.resume?.();emit('s',{state:'starting'});
+      return openMic().catch(e=>{T('micro_negado',e&&e.name);on=false;emit('s',{state:'idle',reason:'not_granted'});throw {code:'not_granted'}})},
+    stop(){on=false;gen++;closeMic();emit('s',{state:'idle',reason:'stopped'});return Promise.resolve()},active(){return on},
+    pause(){if(!on||paused)return;paused=true;gen++;closeMic()},        // mientras Clara habla: suelta el micrófono (el sonido va al parlante)
+    resume(){if(!on||!paused)return;paused=false;openMic().catch(e=>{T('reabrir_falla',e&&e.name);emit('s',{state:'dead'})})},
+    isPaused(){return on&&paused},
     onPartial(f){H.p.push(f);return()=>{}},onFinal(f){H.f.push(f);return()=>{}},onState(f){H.s.push(f);return()=>{}}};
 }
 window.__claraSTT=stt;
 const IOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
-const DICT=(!IOS&&makeDictation())||makeRecorderDictation();
+const DICT=((!IOS&&!PRUEBA)&&makeDictation())||makeRecorderDictation();
 window.__claraMic=DICT;
 /* voz natural (ElevenLabs vía /api/voz): cola de frases que se piden en paralelo y suenan en orden */
 const SIL='data:audio/mpeg;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjYwLjE2LjEwMAAAAAAAAAAAAAAA//NwwAAAAAAAAAAAAEluZm8AAAAPAAAACAAAA/oAR0dHR0dHR0dHR0dHYmJiYmJiYmJiYmJifHx8fHx8fHx8fHx8fJaWlpaWlpaWlpaWlrGxsbGxsbGxsbGxsbHLy8vLy8vLy8vLy8vl5eXl5eXl5eXl5eXl////////////////AAAAAExhdmM2MC4zMQAAAAAAAAAAAAAAACQC1AAAAAAAAAP6yysejgAAAAAAAAAAAAAAAAD/80DEAAAAA0gAAAAATEFNRTMuMTAwVVVVVVVVVVVVVUxBTUUzLjEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/zQsRbAAADSAAAAABVVVVVVVVVVVVVVVVVVVVVVVVVVUxBTUUzLjEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/zQMSkAAADSAAAAABVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMuMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NCxKMAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMuMTAwVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NAxKQAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy4xMDBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVX/80LEowAAA0gAAAAAVVVVVVVVVVVVVVVVVVVVVVVVVVVMQU1FMy4xMDBVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVX/80DEpAAAA0gAAAAAVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/zQsSjAAADSAAAAABVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVQ==';
