@@ -109,7 +109,7 @@ button:focus-visible,select:focus-visible,label:focus-within{outline:3px solid #
 .phone .sel,.phone .tabs{display:none}.phone.menu .sel,.phone.menu .tabs{display:flex}
 .phone .dock .say,.phone .dock .chips{display:none}.phone.kb .dock .say{display:flex}
 .phone .dock .bubble{display:none}
-.phone.voice .orb:not(.mini){width:180px;height:180px}.phone.voice .orb:not(.mini) svg.cross{width:68px!important;height:68px!important}
+.phone.voice .orb:not(.mini){width:150px;height:150px}.phone.voice .orb:not(.mini) svg.cross{width:54px!important;height:54px!important}
 .phone.voice main{display:flex;flex-direction:column;justify-content:safe center;padding-bottom:150px}
 .phone.voice .orbwrap{position:static;background:none;box-shadow:none}
 .cap{text-align:center;padding:8px 6px 0;min-height:70px}
@@ -411,7 +411,7 @@ function render(){
  $('nb').textContent=S.notifs.filter(n=>!n.done).length;
  if(S.tab==='chat'){
   $('view').innerHTML=`${/negado/.test(S.aiNote||'')?'<button class="fix" id="fixai">Volver a dar permiso a Clara</button>':''}<div class="orbwrap"><button class="orb ${S.orb||''}" id="orb" aria-label="Hablar con la asistente">${ORBSVG}</button><div class="orbtxt" id="orbtxt">${esc(S.orbTxt||'Toca la cruz y háblame')}</div></div><div class="cap"><div class="cu" id="capu">${esc(S.lastU?('Tú: '+S.lastU):'')}</div><div class="ca" id="capa">${esc(S.lastA||'Hola, Rosa. Toca la cruz y cuéntame qué necesitas.')}</div></div>${S.foto?`<label class="snap big">📷 Tomar foto de ${esc(S.foto.t)}<input type="file" accept="image/*" capture="environment" multiple data-up="${S.foto.k||'auto'}"></label>`:''}${S.wa?waBox():''}${pasosHTML()}${S.paso?'':homeGrid()}<button class="vlog" id="vlog">${S.showLog?'Ocultar':'Ver'} conversación escrita</button>${S.showLog?LOGHTML():''}`;
-  const v=$('view');v.scrollTop=v.scrollHeight;return;
+  const v=$('view');v.scrollTop=S.showLog?v.scrollHeight:0;return;
  }
  if(S.tab==='mapa'){$('view').innerHTML=backBtn()+mapaHTML();return}
  if(S.tab==='avi'){
