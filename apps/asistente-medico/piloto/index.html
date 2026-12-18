@@ -552,8 +552,9 @@ function saveDoc(k){
  S.chat.push({role:'user',content:`(Le tomé foto a un papel: ${KIND[k]}. ${g.resumen||''})`},{role:'assistant',content:`Lo leí y lo guardé: ${lista}. Creé ${rs.length} avisos: ${rs.map(r=>r.c+': '+r.x).join(' | ')}.`});S.chat=S.chat.slice(-20);
  S.log.push({r:'act',t:`Leí la foto y guardé en ${tabName(k)}: ${lista} · ${rs.length} avisos`});
  const donde=dondeIr(regs[0].k,lista);
- S.docRes={k:regs[0].k,t:g.titulo||KIND[k],regs:regs.map(r=>r.x[0]+' · '+r.x[1]),n:rs.length,donde};S.paso=5;S.tab='chat';render();setOrb('');
- speak(`${g.resumen||`Es ${KIND[k].toLowerCase()}: ${g.titulo}.`} Lo guardé y te dejé ${rs.length} ${rs.length===1?'aviso':'avisos'}. ${donde}`);
+ S.docRes={k:regs[0].k,t:g.titulo||KIND[k],regs:regs.map(r=>r.x[0]+' · '+r.x[1]),n:rs.length,donde};S.paso=5;S.tab='chat';
+ const dicho=`${g.resumen||`Es ${KIND[k].toLowerCase()}: ${g.titulo}.`} Lo guardé y te dejé ${rs.length} ${rs.length===1?'aviso':'avisos'}. ${donde}`;S.lastU='';S.lastA=dicho;render();setOrb('');
+ speak(dicho);
 }
 function dondeIr(k,txt){const P=(L,f)=>{const p=L[0]||f;return p?`${p.n}${p.d?', '+p.d:''}`:''};
  if(k==='meds'){const a=P(ruta('med_pbs'),pick('far'));return a?`Los reclamas en ${a}.`:'Los reclamas en la farmacia de tu EPS.'}
