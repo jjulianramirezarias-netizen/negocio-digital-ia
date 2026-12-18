@@ -1,5 +1,5 @@
 {
- "verificado": "2026-12-17",
+ "verificado": "2026-12-18",
  "pregunta": "Si tengo X, ¿a dónde voy?",
  "regla_general": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS.",
  "tipos": {
@@ -5098,64 +5098,138 @@
     "med_pbs": {
      "lugares": [
       {
-       "n": "Bienestar IPS Fontibón",
-       "fuente": "La FM / nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
+       "n": "Colsubsidio Kennedy",
+       "d": "Carrera 77 # 26-19 Sur",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "RCN Radio 13-feb-2026 (anuncio de Nueva EPS)",
        "fecha": "2026-02-10",
-       "confianza": "baja"
+       "confianza": "media"
       },
       {
-       "n": "Gran Plaza Bosa",
-       "fuente": "La FM / nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
+       "n": "Colsubsidio Bosa",
+       "d": "Calle 65 Sur # 78F-28",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "RCN Radio 13-feb-2026 (anuncio de Nueva EPS)",
        "fecha": "2026-02-10",
-       "confianza": "baja"
+       "confianza": "media"
       },
       {
-       "n": "Cafam Floresta",
-       "fuente": "La FM / nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
+       "n": "Colsubsidio Teusaquillo",
+       "d": "Avenida Caracas # 39-71",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "RCN Radio 13-feb-2026 (anuncio de Nueva EPS)",
        "fecha": "2026-02-10",
-       "confianza": "baja"
+       "confianza": "media"
       },
       {
-       "n": "Viva 1A IPS Kennedy",
-       "fuente": "La FM / nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
+       "n": "Colsubsidio Barrios Unidos",
+       "d": "Calle 68 # 30-69",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "RCN Radio 13-feb-2026 (anuncio de Nueva EPS)",
        "fecha": "2026-02-10",
-       "confianza": "baja"
+       "confianza": "media"
       },
       {
-       "n": "Viva 1A IPS Marly",
-       "fuente": "La FM / nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
+       "n": "Colsubsidio Fontibón",
+       "d": "Carrera 100 # 24D-20",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "RCN Radio 13-feb-2026 (anuncio de Nueva EPS)",
        "fecha": "2026-02-10",
-       "confianza": "baja"
+       "confianza": "media"
       },
       {
-       "n": "Viva 1A IPS Toberín",
-       "fuente": "La FM / nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
+       "n": "Colsubsidio Minuto de Dios",
+       "d": "Carrera 76 # 73A-03",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "RCN Radio 13-feb-2026 (anuncio de Nueva EPS)",
        "fecha": "2026-02-10",
-       "confianza": "baja"
+       "confianza": "media"
       },
       {
-       "n": "Viva 1A IPS Las Américas",
-       "fuente": "La FM / nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
+       "n": "Colsubsidio Toberín",
+       "d": "Carrera 21 # 161A-19",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "RCN Radio 13-feb-2026 (anuncio de Nueva EPS)",
        "fecha": "2026-02-10",
-       "confianza": "baja"
+       "confianza": "media"
       },
       {
-       "n": "Viva 1A IPS Santa María del Lago",
-       "fuente": "La FM / nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
+       "n": "Colsubsidio Calle 100",
+       "d": "Avenida Carrera 45 # 101-03",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "RCN Radio 13-feb-2026 (anuncio de Nueva EPS)",
        "fecha": "2026-02-10",
-       "confianza": "baja"
-      },
-      {
-       "n": "Biomab",
-       "fuente": "La FM / nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
-       "fecha": "2026-02-10",
-       "confianza": "baja"
+       "confianza": "media"
       }
      ]
     },
     "med_no_pbs": {
-     "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "lugares": [
+      {
+       "n": "Colsubsidio Kennedy",
+       "d": "Carrera 77 # 26-19 Sur",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "RCN Radio 13-feb-2026 (anuncio de Nueva EPS)",
+       "fecha": "2026-02-10",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Bosa",
+       "d": "Calle 65 Sur # 78F-28",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "RCN Radio 13-feb-2026 (anuncio de Nueva EPS)",
+       "fecha": "2026-02-10",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Teusaquillo",
+       "d": "Avenida Caracas # 39-71",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "RCN Radio 13-feb-2026 (anuncio de Nueva EPS)",
+       "fecha": "2026-02-10",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Barrios Unidos",
+       "d": "Calle 68 # 30-69",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "RCN Radio 13-feb-2026 (anuncio de Nueva EPS)",
+       "fecha": "2026-02-10",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Fontibón",
+       "d": "Carrera 100 # 24D-20",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "RCN Radio 13-feb-2026 (anuncio de Nueva EPS)",
+       "fecha": "2026-02-10",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Minuto de Dios",
+       "d": "Carrera 76 # 73A-03",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "RCN Radio 13-feb-2026 (anuncio de Nueva EPS)",
+       "fecha": "2026-02-10",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Toberín",
+       "d": "Carrera 21 # 161A-19",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "RCN Radio 13-feb-2026 (anuncio de Nueva EPS)",
+       "fecha": "2026-02-10",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Calle 100",
+       "d": "Avenida Carrera 45 # 101-03",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "RCN Radio 13-feb-2026 (anuncio de Nueva EPS)",
+       "fecha": "2026-02-10",
+       "confianza": "media"
+      }
+     ]
     },
     "control_especial": {
      "lugares": [],
@@ -5337,30 +5411,12 @@
    },
    "Medellín": {
     "med_pbs": {
-     "lugares": [
-      {
-       "n": "Colsubsidio Poblado",
-       "fuente": "nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
-       "fecha": "2026-02-10",
-       "confianza": "baja"
-      },
-      {
-       "n": "Colsubsidio Estadio",
-       "fuente": "nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
-       "fecha": "2026-02-10",
-       "confianza": "baja"
-      },
-      {
-       "n": "Colsubsidio San Esteban",
-       "fuente": "nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
-       "fecha": "2026-02-10",
-       "confianza": "baja"
-      }
-     ]
+     "lugares": [],
+     "regla": "Tu gestor de medicamentos aquí es Colsubsidio (retomó feb-2026); Tododrogas y Medic desde ene-2026 (según Noticias Caracol feb-2026; Colombia.com ene-2026). Pregunta el punto exacto en la línea de tu EPS o en su app antes de ir."
     },
     "med_no_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "Tu gestor de medicamentos aquí es Colsubsidio (retomó feb-2026); Tododrogas y Medic desde ene-2026 (según Noticias Caracol feb-2026; Colombia.com ene-2026). Pregunta el punto exacto en la línea de tu EPS o en su app antes de ir. Para no PBS lleva el MIPRES."
     },
     "control_especial": {
      "lugares": [],
@@ -5507,6 +5563,7 @@
       {
        "n": "Angiografía de Occidente IPS Capitolio",
        "d": "Calle 5 # 66B-25",
+       "horario": "",
        "fuente": "La FM / El País (feb 2026)",
        "fecha": "2026-02-10",
        "confianza": "media"
@@ -5514,6 +5571,7 @@
       {
        "n": "Medicips Centro de Especialistas",
        "d": "Av. Roosevelt # 43-72",
+       "horario": "",
        "fuente": "La FM / El País (feb 2026)",
        "fecha": "2026-02-10",
        "confianza": "media"
@@ -5521,8 +5579,24 @@
      ]
     },
     "med_no_pbs": {
-     "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "lugares": [
+      {
+       "n": "Angiografía de Occidente IPS Capitolio",
+       "d": "Calle 5 # 66B-25",
+       "horario": "",
+       "fuente": "La FM / El País (feb 2026)",
+       "fecha": "2026-02-10",
+       "confianza": "media"
+      },
+      {
+       "n": "Medicips Centro de Especialistas",
+       "d": "Av. Roosevelt # 43-72",
+       "horario": "",
+       "fuente": "La FM / El País (feb 2026)",
+       "fecha": "2026-02-10",
+       "confianza": "media"
+      }
+     ]
     },
     "control_especial": {
      "lugares": [],
@@ -5665,19 +5739,12 @@
    },
    "Barranquilla": {
     "med_pbs": {
-     "lugares": [
-      {
-       "n": "Propharmacy (subsidiado Atlántico)",
-       "d": "Consultar Nueva EPS",
-       "fuente": "El Heraldo (8-may-2026)",
-       "fecha": "2026-05-08",
-       "confianza": "media"
-      }
-     ]
+     "lugares": [],
+     "regla": "Tu gestor de medicamentos aquí es PRO-H (Productos Hospitalarios S.A.) (según Publimetro 9-may-2026). Pregunta el punto exacto en la línea de tu EPS o en su app antes de ir."
     },
     "med_no_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "Tu gestor de medicamentos aquí es PRO-H (Productos Hospitalarios S.A.) (según Publimetro 9-may-2026). Pregunta el punto exacto en la línea de tu EPS o en su app antes de ir. Para no PBS lleva el MIPRES."
     },
     "control_especial": {
      "lugares": [],
@@ -6493,17 +6560,26 @@
     "med_pbs": {
      "lugares": [
       {
-       "n": "Drogas La Rebaja",
-       "d": "Consultar Nueva EPS",
-       "fuente": "El Espectador / Semana (may 2026)",
+       "n": "Drogas La Rebaja (sede autorizada)",
+       "d": "Calle 38 # 4H-26, barrio Magisterio",
+       "horario": "",
+       "fuente": "RCN Radio 12-may-2026 (anuncio de Nueva EPS)",
        "fecha": "2026-05-12",
-       "confianza": "baja"
+       "confianza": "media"
       }
      ]
     },
     "med_no_pbs": {
-     "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "lugares": [
+      {
+       "n": "Drogas La Rebaja (sede autorizada)",
+       "d": "Calle 38 # 4H-26, barrio Magisterio",
+       "horario": "",
+       "fuente": "RCN Radio 12-may-2026 (anuncio de Nueva EPS)",
+       "fecha": "2026-05-12",
+       "confianza": "media"
+      }
+     ]
     },
     "control_especial": {
      "lugares": [],
@@ -6633,11 +6709,11 @@
    "Neiva": {
     "med_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "Tu gestor de medicamentos aquí es Discolmets (según Colombia.com ene-2026). Pregunta el punto exacto en la línea de tu EPS o en su app antes de ir."
     },
     "med_no_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "Tu gestor de medicamentos aquí es Discolmets (según Colombia.com ene-2026). Pregunta el punto exacto en la línea de tu EPS o en su app antes de ir. Para no PBS lleva el MIPRES."
     },
     "control_especial": {
      "lugares": [],
@@ -6892,11 +6968,11 @@
    "Villavicencio": {
     "med_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "Tu gestor de medicamentos aquí es Discolmets (según Colombia.com ene-2026). Pregunta el punto exacto en la línea de tu EPS o en su app antes de ir."
     },
     "med_no_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "Tu gestor de medicamentos aquí es Discolmets (según Colombia.com ene-2026). Pregunta el punto exacto en la línea de tu EPS o en su app antes de ir. Para no PBS lleva el MIPRES."
     },
     "control_especial": {
      "lugares": [],
@@ -7562,11 +7638,11 @@
    "Armenia": {
     "med_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "Tu gestor de medicamentos aquí es Medic (según Colombia.com ene-2026). Pregunta el punto exacto en la línea de tu EPS o en su app antes de ir."
     },
     "med_no_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "Tu gestor de medicamentos aquí es Medic (según Colombia.com ene-2026). Pregunta el punto exacto en la línea de tu EPS o en su app antes de ir. Para no PBS lleva el MIPRES."
     },
     "control_especial": {
      "lugares": [],
@@ -7696,11 +7772,11 @@
    "Tunja": {
     "med_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "Tu gestor de medicamentos aquí es Discolmets (según Colombia.com ene-2026). Pregunta el punto exacto en la línea de tu EPS o en su app antes de ir."
     },
     "med_no_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "Tu gestor de medicamentos aquí es Discolmets (según Colombia.com ene-2026). Pregunta el punto exacto en la línea de tu EPS o en su app antes de ir. Para no PBS lleva el MIPRES."
     },
     "control_especial": {
      "lugares": [],
@@ -7815,101 +7891,278 @@
     "med_pbs": {
      "lugares": [
       {
-       "n": "Colsubsidio Calle 26",
-       "d": "Calle 27 # 25-45, local 3",
-       "horario": "varias desde 6 a. m.; 3 sedes 24 h",
-       "fuente": "Cambio / Canal 1 / Agencia PI (oct-nov 2026)",
-       "fecha": "2026-11-01",
-       "confianza": "media"
-      },
-      {
        "n": "Colsubsidio Portal Norte",
        "d": "Av. Carrera 45 # 176-31, piso 1",
-       "horario": "varias desde 6 a. m.; 3 sedes 24 h",
-       "fuente": "Cambio / Canal 1 / Agencia PI (oct-nov 2026)",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
        "fecha": "2026-11-01",
        "confianza": "media"
       },
       {
-       "n": "Colsubsidio Unicentro de Occidente",
-       "d": "C.C. Unicentro de Occidente",
-       "horario": "varias desde 6 a. m.; 3 sedes 24 h",
-       "fuente": "Cambio / Canal 1 / Agencia PI (oct-nov 2026)",
+       "n": "Colsubsidio Pontevedra",
+       "d": "Calle 116 # 71B-04",
+       "horario": "L-V 7:00-18:00; S 7:00-13:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
        "fecha": "2026-11-01",
        "confianza": "media"
       },
       {
-       "n": "Colsubsidio Clínica Universitaria Colombia",
-       "d": "Clínica Colombia",
-       "horario": "varias desde 6 a. m.; 3 sedes 24 h",
-       "fuente": "Cambio / Canal 1 / Agencia PI (oct-nov 2026)",
+       "n": "Colsubsidio Subazar",
+       "d": "Calle 145B # 91-35, local 152",
+       "horario": "L-V 7:00-19:30; S 9:00-17:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
        "fecha": "2026-11-01",
        "confianza": "media"
       },
       {
-       "n": "Colsubsidio Clínica Roma",
-       "d": "Clínica Roma",
-       "horario": "varias desde 6 a. m.; 3 sedes 24 h",
-       "fuente": "Cambio / Canal 1 / Agencia PI (oct-nov 2026)",
+       "n": "Colsubsidio Navarra",
+       "d": "Carrera 45 # 100-90",
+       "horario": "L-V 7:00-20:00; S 7:00-17:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio C.E. Paralelo 108",
+       "d": "Av. Carrera 45 # 108-27, Torre 1, local 5",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Mazurén",
+       "d": "Calle 152 # 53A-05, local 3",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Toberín",
+       "d": "Calle 163A # 21-89",
+       "horario": "L-V 7:00-20:00; S 7:00-17:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Santa Bárbara",
+       "d": "Av. 19 # 123-82",
+       "horario": "L-V 7:00-19:00; S 7:00-14:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Usaquén",
+       "d": "Calle 120A # 7-14",
+       "horario": "L-V 7:00-19:00; S 7:00-14:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Cedritos",
+       "d": "Calle 140 # 7C-50",
+       "horario": "L-S 8:00-20:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio C.C. Cedritos 151",
+       "d": "Calle 150 # 16-56, local 2135",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Chapinero Calle 53",
+       "d": "Carrera 13 # 53-31",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio C.C. Centro 93",
+       "d": "Carrera 15 # 93-48, piso 1",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Floresta",
+       "d": "Calle 100 # 67-26",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio C.C. Unicentro de Occidente",
+       "d": "Carrera 111C # 86-74, local 102",
+       "horario": "L-S 8:00-19:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio C.C. Primavera",
+       "d": "Calle 79 # 89A-40, oficina 303",
+       "horario": "L-V 7:00-20:00; S 7:00-19:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio C.C. El Edén",
+       "d": "Av. Carrera 72 # 12B-48, local 2-092",
+       "horario": "L-S 7:00-19:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio C.C. Américas",
+       "d": "Carrera 71D # 6-94, local 1644",
+       "horario": "L-V 7:00-20:00; S 7:00-18:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
        "fecha": "2026-11-01",
        "confianza": "media"
       },
       {
        "n": "Colsubsidio Puente Aranda",
-       "d": "Puente Aranda",
-       "horario": "varias desde 6 a. m.; 3 sedes 24 h",
-       "fuente": "Cambio / Canal 1 / Agencia PI (oct-nov 2026)",
+       "d": "Calle 13 # 62-82",
+       "horario": "24 horas",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
        "fecha": "2026-11-01",
        "confianza": "media"
       },
       {
-       "n": "Otras 23 sedes Colsubsidio (red de 29)",
-       "d": "Consultar Red de atención en epssanitas.com",
-       "fuente": "Consultorsalud / El Espectador",
+       "n": "Colsubsidio C.C. Plaza Central 2",
+       "d": "Carrera 65 # 11-50, local 3-65",
+       "horario": "L-S 7:00-20:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
        "fecha": "2026-11-01",
-       "confianza": "baja"
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Clínica Universitaria Colombia",
+       "d": "Calle 23 # 66-46, piso 2, edificio de consultorios",
+       "horario": "24 horas",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Quinta Paredes",
+       "d": "Carrera 44A # 24-11",
+       "horario": "L-S 8:00-19:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Fontibón",
+       "d": "Carrera 99 # 18A-18",
+       "horario": "L-V 7:00-20:00; S 7:00-18:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Calle 26",
+       "d": "Calle 27 # 25-45, local 3",
+       "horario": "L-V 7:00-19:00; S 7:00-18:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Teusaquillo",
+       "d": "Carrera 17 # 36-74, piso 1",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Clínica Roma",
+       "d": "Carrera 80 # 53-20 Sur, local 3",
+       "horario": "24 horas",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Kennedy Central",
+       "d": "Calle 40 Sur # 73D-41",
+       "horario": "L-S 7:00-19:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio C.C. Ciudad Tunal",
+       "d": "Carrera 24C # 48-94 Sur, local 2",
+       "horario": "L-V 7:00-19:00; S 7:00-18:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Restrepo",
+       "d": "Carrera 24 # 18-61 Sur, piso 2",
+       "horario": "L-V 7:00-20:00; S 8:00-18:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
       }
      ]
     },
     "med_no_pbs": {
      "lugares": [
       {
-       "n": "Colsubsidio Calle 26",
-       "d": "Calle 27 # 25-45, local 3",
-       "horario": "varias desde 6 a. m.; 3 sedes 24 h",
-       "fuente": "Cambio / Canal 1 / Agencia PI (oct-nov 2026)",
-       "fecha": "2026-11-01",
-       "confianza": "media"
-      },
-      {
        "n": "Colsubsidio Portal Norte",
        "d": "Av. Carrera 45 # 176-31, piso 1",
-       "horario": "varias desde 6 a. m.; 3 sedes 24 h",
-       "fuente": "Cambio / Canal 1 / Agencia PI (oct-nov 2026)",
+       "horario": "L-V 7:00-19:00; S 7:00-17:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
        "fecha": "2026-11-01",
        "confianza": "media"
       },
       {
-       "n": "Colsubsidio Unicentro de Occidente",
-       "d": "C.C. Unicentro de Occidente",
-       "horario": "varias desde 6 a. m.; 3 sedes 24 h",
-       "fuente": "Cambio / Canal 1 / Agencia PI (oct-nov 2026)",
+       "n": "Colsubsidio C.C. Unicentro de Occidente",
+       "d": "Carrera 111C # 86-74, local 102",
+       "horario": "L-S 8:00-19:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
        "fecha": "2026-11-01",
        "confianza": "media"
       },
       {
        "n": "Colsubsidio Clínica Universitaria Colombia",
-       "d": "Clínica Colombia",
-       "horario": "varias desde 6 a. m.; 3 sedes 24 h",
-       "fuente": "Cambio / Canal 1 / Agencia PI (oct-nov 2026)",
+       "d": "Calle 23 # 66-46, piso 2, edificio de consultorios",
+       "horario": "24 horas",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
+       "fecha": "2026-11-01",
+       "confianza": "media"
+      },
+      {
+       "n": "Colsubsidio Calle 26",
+       "d": "Calle 27 # 25-45, local 3",
+       "horario": "L-V 7:00-19:00; S 7:00-18:00",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
        "fecha": "2026-11-01",
        "confianza": "media"
       },
       {
        "n": "Colsubsidio Clínica Roma",
-       "d": "Clínica Roma",
-       "horario": "varias desde 6 a. m.; 3 sedes 24 h",
-       "fuente": "Cambio / Canal 1 / Agencia PI (oct-nov 2026)",
+       "d": "Carrera 80 # 53-20 Sur, local 3",
+       "horario": "24 horas",
+       "fuente": "La República 30-oct-2026 (lista publicada por EPS Sanitas)",
        "fecha": "2026-11-01",
        "confianza": "media"
       }
@@ -8152,6 +8405,7 @@
       {
        "n": "Ramédicas Cra 80",
        "d": "Carrera 80 # 49A-68",
+       "horario": "",
        "fuente": "Consultorsalud / Alerta (sep-oct 2026)",
        "fecha": "2026-10-01",
        "confianza": "media"
@@ -8159,6 +8413,7 @@
       {
        "n": "Ramédicas Cra 46",
        "d": "Carrera 46 # 54-34",
+       "horario": "",
        "fuente": "Consultorsalud / Alerta (sep-oct 2026)",
        "fecha": "2026-10-01",
        "confianza": "media"
@@ -8166,6 +8421,7 @@
       {
        "n": "Ramédicas Cra 43A",
        "d": "Carrera 43A # 30-25",
+       "horario": "",
        "fuente": "Consultorsalud / Alerta (sep-oct 2026)",
        "fecha": "2026-10-01",
        "confianza": "media"
@@ -8173,6 +8429,7 @@
       {
        "n": "Ramédicas Mall La Gran Vía",
        "d": "Mall La Gran Vía",
+       "horario": "",
        "fuente": "Consultorsalud / Alerta (sep-oct 2026)",
        "fecha": "2026-10-01",
        "confianza": "media"
@@ -8184,6 +8441,7 @@
       {
        "n": "Ramédicas Cra 80",
        "d": "Carrera 80 # 49A-68",
+       "horario": "",
        "fuente": "Consultorsalud / Alerta (sep-oct 2026)",
        "fecha": "2026-10-01",
        "confianza": "media"
@@ -8191,6 +8449,7 @@
       {
        "n": "Ramédicas Cra 46",
        "d": "Carrera 46 # 54-34",
+       "horario": "",
        "fuente": "Consultorsalud / Alerta (sep-oct 2026)",
        "fecha": "2026-10-01",
        "confianza": "media"
@@ -8198,6 +8457,7 @@
       {
        "n": "Ramédicas Cra 43A",
        "d": "Carrera 43A # 30-25",
+       "horario": "",
        "fuente": "Consultorsalud / Alerta (sep-oct 2026)",
        "fecha": "2026-10-01",
        "confianza": "media"
@@ -8205,6 +8465,7 @@
       {
        "n": "Ramédicas Mall La Gran Vía",
        "d": "Mall La Gran Vía",
+       "horario": "",
        "fuente": "Consultorsalud / Alerta (sep-oct 2026)",
        "fecha": "2026-10-01",
        "confianza": "media"
@@ -8356,39 +8617,10 @@
       {
        "n": "Cafam Versalles",
        "d": "Av. 4 Norte # 23-31",
+       "horario": "",
        "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
        "fecha": "2026-10-01",
        "confianza": "media"
-      },
-      {
-       "n": "Cafam Tequendama",
-       "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
-       "fecha": "2026-10-01",
-       "confianza": "baja"
-      },
-      {
-       "n": "Cafam Calle 6",
-       "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
-       "fecha": "2026-10-01",
-       "confianza": "baja"
-      },
-      {
-       "n": "Cafam Calle 5 (Limonar)",
-       "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
-       "fecha": "2026-10-01",
-       "confianza": "baja"
-      },
-      {
-       "n": "Cafam Carrera 1 (La Flora)",
-       "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
-       "fecha": "2026-10-01",
-       "confianza": "baja"
-      },
-      {
-       "n": "Cafam Sebastián de Belalcázar",
-       "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
-       "fecha": "2026-10-01",
-       "confianza": "baja"
       }
      ]
     },
@@ -8397,39 +8629,10 @@
       {
        "n": "Cafam Versalles",
        "d": "Av. 4 Norte # 23-31",
+       "horario": "",
        "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
        "fecha": "2026-10-01",
        "confianza": "media"
-      },
-      {
-       "n": "Cafam Tequendama",
-       "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
-       "fecha": "2026-10-01",
-       "confianza": "baja"
-      },
-      {
-       "n": "Cafam Calle 6",
-       "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
-       "fecha": "2026-10-01",
-       "confianza": "baja"
-      },
-      {
-       "n": "Cafam Calle 5 (Limonar)",
-       "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
-       "fecha": "2026-10-01",
-       "confianza": "baja"
-      },
-      {
-       "n": "Cafam Carrera 1 (La Flora)",
-       "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
-       "fecha": "2026-10-01",
-       "confianza": "baja"
-      },
-      {
-       "n": "Cafam Sebastián de Belalcázar",
-       "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
-       "fecha": "2026-10-01",
-       "confianza": "baja"
       }
      ]
     },
@@ -8618,21 +8821,24 @@
       {
        "n": "ETICOS Alto Prado",
        "d": "Carrera 46 # 80-125",
-       "fuente": "Alerta / El Heraldo (ago-sep 2026)",
+       "horario": "L-V 6:00-18:00; S 7:00-14:00",
+       "fuente": "ConsultorSalud 30-sep-2026 (cambios de EPS Sanitas en el Caribe)",
        "fecha": "2026-08-01",
        "confianza": "media"
       },
       {
        "n": "ETICOS Torcoroma",
        "d": "Calle 84 # 51-48",
-       "fuente": "Alerta / El Heraldo (ago-sep 2026)",
+       "horario": "L-V 6:00-18:00; S 7:00-14:00",
+       "fuente": "ConsultorSalud 30-sep-2026 (cambios de EPS Sanitas en el Caribe)",
        "fecha": "2026-08-01",
        "confianza": "media"
       },
       {
        "n": "ETICOS Av. Cordialidad",
        "d": "Calle 47 # 20-101",
-       "fuente": "Alerta / El Heraldo (ago-sep 2026)",
+       "horario": "L-V 6:00-18:00; S 7:00-14:00",
+       "fuente": "ConsultorSalud 30-sep-2026 (cambios de EPS Sanitas en el Caribe)",
        "fecha": "2026-08-01",
        "confianza": "media"
       }
@@ -8643,21 +8849,24 @@
       {
        "n": "ETICOS Alto Prado",
        "d": "Carrera 46 # 80-125",
-       "fuente": "Alerta / El Heraldo (ago-sep 2026)",
+       "horario": "L-V 6:00-18:00; S 7:00-14:00",
+       "fuente": "ConsultorSalud 30-sep-2026 (cambios de EPS Sanitas en el Caribe)",
        "fecha": "2026-08-01",
        "confianza": "media"
       },
       {
        "n": "ETICOS Torcoroma",
        "d": "Calle 84 # 51-48",
-       "fuente": "Alerta / El Heraldo (ago-sep 2026)",
+       "horario": "L-V 6:00-18:00; S 7:00-14:00",
+       "fuente": "ConsultorSalud 30-sep-2026 (cambios de EPS Sanitas en el Caribe)",
        "fecha": "2026-08-01",
        "confianza": "media"
       },
       {
        "n": "ETICOS Av. Cordialidad",
        "d": "Calle 47 # 20-101",
-       "fuente": "Alerta / El Heraldo (ago-sep 2026)",
+       "horario": "L-V 6:00-18:00; S 7:00-14:00",
+       "fuente": "ConsultorSalud 30-sep-2026 (cambios de EPS Sanitas en el Caribe)",
        "fecha": "2026-08-01",
        "confianza": "media"
       }
@@ -8847,11 +9056,11 @@
    "Cartagena": {
     "med_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "Tu gestor de medicamentos aquí es Disfarma (según Portafolio dic-2024 (Bolívar, fase 3)). Pregunta el punto exacto en la línea de tu EPS o en su app antes de ir."
     },
     "med_no_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "Tu gestor de medicamentos aquí es Disfarma (según Portafolio dic-2024 (Bolívar, fase 3)). Pregunta el punto exacto en la línea de tu EPS o en su app antes de ir. Para no PBS lleva el MIPRES."
     },
     "control_especial": {
      "lugares": [],
@@ -8982,36 +9191,40 @@
     "med_pbs": {
      "lugares": [
       {
-       "n": "Disfarma Mejoras Públicas (subsidiado)",
-       "d": "Calle 34 # 32-50",
-       "fuente": "Consultorsalud (sep 2026)",
-       "fecha": "2026-10-01",
-       "confianza": "alta"
-      },
-      {
        "n": "Disfarma Gold Green (contributivo)",
        "d": "Centro Empresarial Gold Green, Carrera 27",
+       "horario": "",
        "fuente": "Consultorsalud (sep 2026)",
        "fecha": "2026-10-01",
        "confianza": "media"
+      },
+      {
+       "n": "Disfarma Mejoras Públicas (subsidiado)",
+       "d": "Calle 34 # 32-50",
+       "horario": "",
+       "fuente": "Consultorsalud (sep 2026)",
+       "fecha": "2026-10-01",
+       "confianza": "alta"
       }
      ]
     },
     "med_no_pbs": {
      "lugares": [
       {
-       "n": "Disfarma Mejoras Públicas (subsidiado)",
-       "d": "Calle 34 # 32-50",
-       "fuente": "Consultorsalud (sep 2026)",
-       "fecha": "2026-10-01",
-       "confianza": "alta"
-      },
-      {
        "n": "Disfarma Gold Green (contributivo)",
        "d": "Centro Empresarial Gold Green, Carrera 27",
+       "horario": "",
        "fuente": "Consultorsalud (sep 2026)",
        "fecha": "2026-10-01",
        "confianza": "media"
+      },
+      {
+       "n": "Disfarma Mejoras Públicas (subsidiado)",
+       "d": "Calle 34 # 32-50",
+       "horario": "",
+       "fuente": "Consultorsalud (sep 2026)",
+       "fecha": "2026-10-01",
+       "confianza": "alta"
       }
      ]
     },
@@ -9336,6 +9549,7 @@
       {
        "n": "Disfarma Maraya",
        "d": "Av. 30 de Agosto # 48-63",
+       "horario": "",
        "fuente": "Comunicado EPS Sanitas sismo (19-ago-2026)",
        "fecha": "2026-08-19",
        "confianza": "media"
@@ -9343,8 +9557,16 @@
      ]
     },
     "med_no_pbs": {
-     "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "lugares": [
+      {
+       "n": "Disfarma Maraya",
+       "d": "Av. 30 de Agosto # 48-63",
+       "horario": "",
+       "fuente": "Comunicado EPS Sanitas sismo (19-ago-2026)",
+       "fecha": "2026-08-19",
+       "confianza": "media"
+      }
+     ]
     },
     "control_especial": {
      "lugares": [],
@@ -9477,6 +9699,7 @@
       {
        "n": "Disfarma Edificio Tacuara",
        "d": "Cra 14 # 4-15, Av. Bolívar",
+       "horario": "",
        "fuente": "Comunicado EPS Sanitas sismo (ago-2026)",
        "fecha": "2026-08-19",
        "confianza": "baja"
@@ -9484,8 +9707,16 @@
      ]
     },
     "med_no_pbs": {
-     "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "lugares": [
+      {
+       "n": "Disfarma Edificio Tacuara",
+       "d": "Cra 14 # 4-15, Av. Bolívar",
+       "horario": "",
+       "fuente": "Comunicado EPS Sanitas sismo (ago-2026)",
+       "fecha": "2026-08-19",
+       "confianza": "baja"
+      }
+     ]
     },
     "control_especial": {
      "lugares": [],
@@ -9591,9 +9822,11 @@
       {
        "n": "Disfarma Arkacentro",
        "d": "Paseo Comercial Arkacentro",
+       "horario": "",
        "fuente": "Consultorsalud (sep 2026)",
        "fecha": "2026-10-01",
-       "confianza": "media"
+       "confianza": "media",
+       "tel": "318 016 7219"
       }
      ]
     },
@@ -9602,9 +9835,11 @@
       {
        "n": "Disfarma Arkacentro",
        "d": "Paseo Comercial Arkacentro",
+       "horario": "",
        "fuente": "Consultorsalud (sep 2026)",
        "fecha": "2026-10-01",
-       "confianza": "media"
+       "confianza": "media",
+       "tel": "318 016 7219"
       }
      ]
     },
@@ -9739,6 +9974,7 @@
       {
        "n": "PAF Centro",
        "d": "Carrera 3 # 14-39, Centro",
+       "horario": "24 horas (egresos hospitalarios y urgencias)",
        "fuente": "Consultorsalud (sep 2026)",
        "fecha": "2026-10-01",
        "confianza": "alta"
@@ -9746,6 +9982,7 @@
       {
        "n": "PAF Altico",
        "d": "Carrera 10 # 7-55",
+       "horario": "L-V 7:00-18:00; S 8:00-12:00",
        "fuente": "Consultorsalud (sep 2026)",
        "fecha": "2026-10-01",
        "confianza": "alta"
@@ -9757,6 +9994,7 @@
       {
        "n": "PAF Centro",
        "d": "Carrera 3 # 14-39, Centro",
+       "horario": "24 horas (egresos hospitalarios y urgencias)",
        "fuente": "Consultorsalud (sep 2026)",
        "fecha": "2026-10-01",
        "confianza": "alta"
@@ -9764,6 +10002,7 @@
       {
        "n": "PAF Altico",
        "d": "Carrera 10 # 7-55",
+       "horario": "L-V 7:00-18:00; S 8:00-12:00",
        "fuente": "Consultorsalud (sep 2026)",
        "fecha": "2026-10-01",
        "confianza": "alta"
@@ -9892,7 +10131,7 @@
       {
        "n": "ETICOS Quinta Avenida",
        "d": "Carrera 5 # 26-35, C.C. Quinta Avenida",
-       "horario": "L-V 6 a. m.-6 p. m.; sáb 6 a. m.-2 p. m.",
+       "horario": "L-V 6:00-18:00; S 6:00-14:00",
        "fuente": "Seguimiento / Radio Magdalena (oct 2026)",
        "fecha": "2026-10-01",
        "confianza": "alta"
@@ -9900,7 +10139,7 @@
       {
        "n": "ETICOS Santa Catalina",
        "d": "Carrera 19 # 28A-52",
-       "horario": "L-V 6 a. m.-6 p. m.; sáb 6 a. m.-2 p. m.",
+       "horario": "L-V 6:00-18:00; S 6:00-14:00",
        "fuente": "Seguimiento / Radio Magdalena (oct 2026)",
        "fecha": "2026-10-01",
        "confianza": "alta"
@@ -9912,7 +10151,7 @@
       {
        "n": "ETICOS Quinta Avenida",
        "d": "Carrera 5 # 26-35, C.C. Quinta Avenida",
-       "horario": "L-V 6 a. m.-6 p. m.; sáb 6 a. m.-2 p. m.",
+       "horario": "L-V 6:00-18:00; S 6:00-14:00",
        "fuente": "Seguimiento / Radio Magdalena (oct 2026)",
        "fecha": "2026-10-01",
        "confianza": "alta"
@@ -9920,7 +10159,7 @@
       {
        "n": "ETICOS Santa Catalina",
        "d": "Carrera 19 # 28A-52",
-       "horario": "L-V 6 a. m.-6 p. m.; sáb 6 a. m.-2 p. m.",
+       "horario": "L-V 6:00-18:00; S 6:00-14:00",
        "fuente": "Seguimiento / Radio Magdalena (oct 2026)",
        "fecha": "2026-10-01",
        "confianza": "alta"
@@ -10054,19 +10293,12 @@
    },
    "Villavicencio": {
     "med_pbs": {
-     "lugares": [
-      {
-       "n": "Droguerías Cafam",
-       "d": "Consultar Red de atención",
-       "fuente": "Red Farmacias PBS EPS Sanitas (PDF oficial, fecha anterior)",
-       "fecha": "2024-01-18",
-       "confianza": "baja"
-      }
-     ]
+     "lugares": [],
+     "regla": "Tu gestor de medicamentos aquí es Cafam Meta (según ConsultorSalud oct-2026 (Pacífico, sur y Llanos)). Pregunta el punto exacto en la línea de tu EPS o en su app antes de ir."
     },
     "med_no_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "Tu gestor de medicamentos aquí es Cafam Meta (según ConsultorSalud oct-2026 (Pacífico, sur y Llanos)). Pregunta el punto exacto en la línea de tu EPS o en su app antes de ir. Para no PBS lleva el MIPRES."
     },
     "control_especial": {
      "lugares": [],
@@ -10196,11 +10428,11 @@
    "Popayán": {
     "med_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "Tu gestor de medicamentos aquí es Medisfarma (según ConsultorSalud oct-2026 (Pacífico, sur y Llanos)). Pregunta el punto exacto en la línea de tu EPS o en su app antes de ir."
     },
     "med_no_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "Tu gestor de medicamentos aquí es Medisfarma (según ConsultorSalud oct-2026 (Pacífico, sur y Llanos)). Pregunta el punto exacto en la línea de tu EPS o en su app antes de ir. Para no PBS lleva el MIPRES."
     },
     "control_especial": {
      "lugares": [],
@@ -10463,12 +10695,28 @@
    },
    "Montería": {
     "med_pbs": {
-     "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "lugares": [
+      {
+       "n": "Éticos Dispensario 3234",
+       "d": "Calle 28 # 6-77",
+       "horario": "L-V 7:00-18:00; S 7:00-12:00",
+       "fuente": "ConsultorSalud 30-sep-2026 (cambios de EPS Sanitas en el Caribe)",
+       "fecha": "2026-04-01",
+       "confianza": "media"
+      }
+     ]
     },
     "med_no_pbs": {
-     "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "lugares": [
+      {
+       "n": "Éticos Dispensario 3234",
+       "d": "Calle 28 # 6-77",
+       "horario": "L-V 7:00-18:00; S 7:00-12:00",
+       "fuente": "ConsultorSalud 30-sep-2026 (cambios de EPS Sanitas en el Caribe)",
+       "fecha": "2026-04-01",
+       "confianza": "media"
+      }
+     ]
     },
     "control_especial": {
      "lugares": [],
@@ -10732,11 +10980,11 @@
    "Armenia": {
     "med_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "Tu gestor de medicamentos aquí es Disfarma (según Portafolio dic-2024 (Eje Cafetero, fase 3)). Pregunta el punto exacto en la línea de tu EPS o en su app antes de ir."
     },
     "med_no_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "Tu gestor de medicamentos aquí es Disfarma (según Portafolio dic-2024 (Eje Cafetero, fase 3)). Pregunta el punto exacto en la línea de tu EPS o en su app antes de ir. Para no PBS lleva el MIPRES."
     },
     "control_especial": {
      "lugares": [],
