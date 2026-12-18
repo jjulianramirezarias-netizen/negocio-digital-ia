@@ -496,11 +496,13 @@ function spkIdle(){clearTimeout(SPK.idleT);if(SPK.n>0)return;
 function spkEnd(id){if(SPK.done.has(id))return;SPK.done.add(id);SPK.n=Math.max(0,SPK.n-1);if(!SPK.n){clearTimeout(SPK.idleT);SPK.idleT=setTimeout(spkIdle,250)}}
 function stopTalking(){SPK.n=0;SPK.until=0;try{speechSynthesis.cancel()}catch(e){}try{window.__claraTTS?.cancel()}catch(e){}try{TTS?.stop?.()}catch(e){}spkIdle()}
 function utter(t){t=(t||'').trim();if(!t)return;const id=++SPK.id;SPK.n++;clearTimeout(SPK.idleT);if(!S.speaking){S.speaking=1;trace('habla')}micPause();setOrb('speak');
- const est=1400+t.length*75/(S.rate||1);SPK.until=Math.max(SPK.until,Date.now())+est;
- const wd=setTimeout(()=>{trace('habla_vigilante');spkEnd(id)},SPK.until-Date.now()+est*0.6+1500);const fin=()=>{clearTimeout(wd);spkEnd(id)};
+ const est=1500+t.length*85/(S.rate||1);const due=Math.max(SPK.until,Date.now());SPK.until=due+est;let started=false;
+ const wd=setTimeout(()=>{trace('habla_vigilante');spkEnd(id)},SPK.until-Date.now()+est*0.7+2000);
+ const st=setTimeout(()=>{let busy=false;try{busy=speechSynthesis.speaking}catch(e){}if(!started&&!busy&&!window.__claraTTS?.ok){trace('voz_no_arranca');try{speechSynthesis.cancel();speechSynthesis.resume()}catch(e){}fin()}},due-Date.now()+2500); // si la voz del celular no arranca, no se espera de más
+ const fin=()=>{clearTimeout(wd);clearTimeout(st);spkEnd(id)};
  if(window.__claraTTS?.ok){window.__claraTTS.say(t);SPK.keep.push(fin);return}
  try{const u=new SpeechSynthesisUtterance(t);const v=femaleVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang='es-MX';u.rate=S.rate;u.pitch=1;
-  u.onstart=()=>setOrb('speak');u.onend=fin;u.onerror=fin;SPK.keep=SPK.keep.filter(x=>typeof x!=='function').concat(u).slice(-10);speechSynthesis.speak(u)}catch(e){fin()}}
+  u.onstart=()=>{started=true;setOrb('speak')};u.onend=fin;u.onerror=fin;try{speechSynthesis.resume()}catch(e){}SPK.keep=SPK.keep.filter(x=>typeof x!=='function').concat(u).slice(-10);speechSynthesis.speak(u)}catch(e){fin()}}
 if(window.__claraTTS){window.__claraTTS.onstart=()=>setOrb('speak');window.__claraTTS.onidle=()=>{const f=SPK.keep.filter(x=>typeof x==='function');SPK.keep=[];f.forEach(x=>x())};window.__claraTTS.fallback=t=>{window.__claraTTS.ok=false;const f=SPK.keep.filter(x=>typeof x==='function');SPK.keep=[];utter(t);f.forEach(x=>x())}}
 function speak(t,extra=''){
  show(`<em>Clara:</em> ${esc(t)}${extra}`);
