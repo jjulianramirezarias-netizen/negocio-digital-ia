@@ -71,7 +71,8 @@
    "fecha_dato": "2026-10-01",
    "confianza": "media",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -85,7 +86,8 @@
    "fecha_dato": "2026-10-01",
    "confianza": "media",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -99,7 +101,8 @@
    "fecha_dato": "2026-10-01",
    "confianza": "media",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -113,7 +116,8 @@
    "fecha_dato": "2026-10-01",
    "confianza": "media",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -127,7 +131,8 @@
    "fecha_dato": "2026-10-01",
    "confianza": "media",
    "nota": "Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -140,8 +145,9 @@
    "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "baja",
-   "nota": "Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago",
-   "telefono": ""
+   "nota": "Por confirmar. Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago",
+   "telefono": "",
+   "por_confirmar": true
   },
   {
    "eps": "sanitas",
@@ -154,8 +160,9 @@
    "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "baja",
-   "nota": "Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago",
-   "telefono": ""
+   "nota": "Por confirmar. Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago",
+   "telefono": "",
+   "por_confirmar": true
   },
   {
    "eps": "sanitas",
@@ -168,8 +175,9 @@
    "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "baja",
-   "nota": "Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago",
-   "telefono": ""
+   "nota": "Por confirmar. Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago",
+   "telefono": "",
+   "por_confirmar": true
   },
   {
    "eps": "sanitas",
@@ -182,8 +190,9 @@
    "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "baja",
-   "nota": "Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago",
-   "telefono": ""
+   "nota": "Por confirmar. Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago",
+   "telefono": "",
+   "por_confirmar": true
   },
   {
    "eps": "sanitas",
@@ -196,8 +205,9 @@
    "fuente": "Alerta / El Espectador / La FM (ago-oct 2026)",
    "fecha_dato": "2026-10-01",
    "confianza": "baja",
-   "nota": "Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago",
-   "telefono": ""
+   "nota": "Por confirmar. Cafam permite agendar entrega en Cali, Jamundí, Palmira, Yumbo, Tuluá, Cartago",
+   "telefono": "",
+   "por_confirmar": true
   },
   {
    "eps": "sanitas",
@@ -211,7 +221,8 @@
    "fecha_dato": "2026-08-20",
    "confianza": "media",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -225,7 +236,8 @@
    "fecha_dato": "2026-08-20",
    "confianza": "media",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -239,7 +251,8 @@
    "fecha_dato": "2026-08-20",
    "confianza": "media",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -253,7 +266,8 @@
    "fecha_dato": "2026-08-20",
    "confianza": "media",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -267,7 +281,8 @@
    "fecha_dato": "2026-08-01",
    "confianza": "media",
    "nota": "6 puntos en Barranquilla, Soledad y Puerto Colombia",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -281,7 +296,8 @@
    "fecha_dato": "2026-08-01",
    "confianza": "media",
    "nota": "6 puntos en Barranquilla, Soledad y Puerto Colombia",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -295,7 +311,8 @@
    "fecha_dato": "2026-08-01",
    "confianza": "media",
    "nota": "6 puntos en Barranquilla, Soledad y Puerto Colombia",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -309,7 +326,8 @@
    "fecha_dato": "2026-10-01",
    "confianza": "alta",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -323,7 +341,8 @@
    "fecha_dato": "2026-10-01",
    "confianza": "alta",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -337,7 +356,8 @@
    "fecha_dato": "2026-10-01",
    "confianza": "media",
    "nota": "También Floridablanca, Piedecuesta, Girón",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -351,7 +371,8 @@
    "fecha_dato": "2026-10-01",
    "confianza": "alta",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -365,7 +386,8 @@
    "fecha_dato": "2026-10-01",
    "confianza": "media",
    "nota": " Tolima también tiene entrega a domicilio (Disfarma).",
-   "telefono": "318 016 7219"
+   "telefono": "318 016 7219",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -379,7 +401,8 @@
    "fecha_dato": "2026-10-01",
    "confianza": "alta",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -393,7 +416,8 @@
    "fecha_dato": "2026-10-01",
    "confianza": "alta",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -407,7 +431,8 @@
    "fecha_dato": "2026-08-19",
    "confianza": "media",
    "nota": "Otra fuente: Disfarma Centro Cra 4 # 16-30",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -420,8 +445,9 @@
    "fuente": "Comunicado EPS Sanitas sismo (ago-2026)",
    "fecha_dato": "2026-08-19",
    "confianza": "baja",
-   "nota": "Otra fuente: Av. Santander # 55A-07",
-   "telefono": ""
+   "nota": "Por confirmar. Otra fuente: Av. Santander # 55A-07",
+   "telefono": "",
+   "por_confirmar": true
   },
   {
    "eps": "sanitas",
@@ -434,8 +460,9 @@
    "fuente": "Red Farmacias PBS EPS Sanitas (PDF oficial, fecha anterior)",
    "fecha_dato": "2024-01-18",
    "confianza": "baja",
-   "nota": "",
-   "telefono": ""
+   "nota": "Por confirmar.",
+   "telefono": "",
+   "por_confirmar": true
   },
   {
    "eps": "nueva-eps",
@@ -448,8 +475,9 @@
    "fuente": "nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
    "fecha_dato": "2026-02-10",
    "confianza": "baja",
-   "nota": "Asignación anterior: Tododrogas/Medic para 210.085 usuarios de Medellín",
-   "telefono": ""
+   "nota": "Por confirmar. Asignación anterior: Tododrogas/Medic para 210.085 usuarios de Medellín",
+   "telefono": "",
+   "por_confirmar": true
   },
   {
    "eps": "nueva-eps",
@@ -462,8 +490,9 @@
    "fuente": "nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
    "fecha_dato": "2026-02-10",
    "confianza": "baja",
-   "nota": "Asignación anterior: Tododrogas/Medic para 210.085 usuarios de Medellín",
-   "telefono": ""
+   "nota": "Por confirmar. Asignación anterior: Tododrogas/Medic para 210.085 usuarios de Medellín",
+   "telefono": "",
+   "por_confirmar": true
   },
   {
    "eps": "nueva-eps",
@@ -476,8 +505,9 @@
    "fuente": "nuevaeps.com.co paso_a_paso_colsubsidio (feb 2026)",
    "fecha_dato": "2026-02-10",
    "confianza": "baja",
-   "nota": "Asignación anterior: Tododrogas/Medic para 210.085 usuarios de Medellín",
-   "telefono": ""
+   "nota": "Por confirmar. Asignación anterior: Tododrogas/Medic para 210.085 usuarios de Medellín",
+   "telefono": "",
+   "por_confirmar": true
   },
   {
    "eps": "nueva-eps",
@@ -491,7 +521,8 @@
    "fecha_dato": "2026-02-10",
    "confianza": "media",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "nueva-eps",
@@ -505,7 +536,8 @@
    "fecha_dato": "2026-02-10",
    "confianza": "media",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "nueva-eps",
@@ -518,8 +550,9 @@
    "fuente": "Publimetro 9-may-2026; El Heraldo 8-may-2026 lo llamó Prophamarcy",
    "fecha_dato": "2026-05-09",
    "confianza": "media",
-   "nota": "Fase 1: Barranquilla, Baranoa, Malambo, Polonuevo y Sabanalarga. Luego Soledad y el resto del Atlántico.",
-   "telefono": ""
+   "nota": "Por confirmar. Fase 1: Barranquilla, Baranoa, Malambo, Polonuevo y Sabanalarga. Luego Soledad y el resto del Atlántico.",
+   "telefono": "",
+   "por_confirmar": true
   },
   {
    "eps": "nueva-eps",
@@ -533,7 +566,8 @@
    "fecha_dato": "2026-05-12",
    "confianza": "media",
    "nota": "Desde el 13-may-2026. Solo sedes autorizadas de la cadena, no todas.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "nueva-eps",
@@ -546,8 +580,9 @@
    "fuente": "El Espectador / Semana (may 2026)",
    "fecha_dato": "2026-05-12",
    "confianza": "baja",
-   "nota": "~70.000 afiliados; RCN reportó puntos no habilitados al inicio",
-   "telefono": ""
+   "nota": "Por confirmar. ~70.000 afiliados; RCN reportó puntos no habilitados al inicio",
+   "telefono": "",
+   "por_confirmar": true
   },
   {
    "eps": "nueva-eps",
@@ -560,8 +595,9 @@
    "fuente": "El Espectador / Semana (may 2026)",
    "fecha_dato": "2026-05-12",
    "confianza": "baja",
-   "nota": "~70.000 afiliados; RCN reportó puntos no habilitados al inicio",
-   "telefono": ""
+   "nota": "Por confirmar. ~70.000 afiliados; RCN reportó puntos no habilitados al inicio",
+   "telefono": "",
+   "por_confirmar": true
   },
   {
    "eps": "sura",
@@ -575,21 +611,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
-  },
-  {
-   "eps": "sura",
-   "ciudad": "Cali",
-   "gestor": "Cruz Verde",
-   "punto": "Cruz Verde La Flora",
-   "direccion": "Cra 6 # 37BN-100",
-   "horario": "Turno en cruzverde.com.co",
-   "entrega": "PBS y no PBS",
-   "fuente": "Cruz Verde: plan de continuidad por ciudad (2026)",
-   "fecha_dato": "2026-08-20",
-   "confianza": "media",
-   "nota": "Control especial en farmacias habituales (Cali y Pereira)",
-   "telefono": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -603,7 +626,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -617,7 +641,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -631,7 +656,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -645,7 +671,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -659,7 +686,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -673,7 +701,8 @@
    "fecha_dato": "2026-08-20",
    "confianza": "media",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -687,7 +716,8 @@
    "fecha_dato": "2026-08-20",
    "confianza": "media",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -701,7 +731,8 @@
    "fecha_dato": "2026-08-20",
    "confianza": "media",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -715,7 +746,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -728,8 +760,9 @@
    "fuente": "Directorio de terceros (sin fecha)",
    "fecha_dato": "",
    "confianza": "baja",
-   "nota": "Confirmar en línea Medellín 604 448 61 15",
-   "telefono": ""
+   "nota": "Por confirmar. Confirmar en línea Medellín 604 448 61 15",
+   "telefono": "",
+   "por_confirmar": true
   },
   {
    "eps": "sura",
@@ -743,7 +776,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -757,21 +791,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
-  },
-  {
-   "eps": "sura",
-   "ciudad": "Medellín",
-   "gestor": "Colsubsidio / Coopsana",
-   "punto": "Coopsana Calasanz",
-   "direccion": "Carrera 80 # 49A-68",
-   "horario": "",
-   "entrega": "PBS",
-   "fuente": "Directorio de terceros (sin fecha)",
-   "fecha_dato": "",
-   "confianza": "baja",
-   "nota": "Confirmar en línea Medellín 604 448 61 15",
-   "telefono": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -785,21 +806,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
-  },
-  {
-   "eps": "sura",
-   "ciudad": "Bogotá",
-   "gestor": "Servicio farmacéutico Sura",
-   "punto": "SF Fontibón Sura",
-   "direccion": "Carrera 100 # 20-46",
-   "horario": "",
-   "entrega": "PBS",
-   "fuente": "Cartilla PBS EPS Sura ene-2026 / directorio",
-   "fecha_dato": "2026-01-30",
-   "confianza": "media",
    "nota": "",
-   "telefono": ""
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -813,7 +821,8 @@
    "fecha_dato": "2026-01-30",
    "confianza": "media",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -827,7 +836,8 @@
    "fecha_dato": "2026-01-30",
    "confianza": "alta",
    "nota": "",
-   "telefono": "605 366 9710"
+   "telefono": "605 366 9710",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -841,13 +851,14 @@
    "fecha_dato": "2026-01-30",
    "confianza": "alta",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
    "ciudad": "Bucaramanga",
    "gestor": "Colsubsidio",
-   "punto": "Caja Colombiana de Subsidio Familiar",
+   "punto": "Colsubsidio (Carrera 33 # 51-67)",
    "direccion": "Carrera 33 # 51-67",
    "horario": "",
    "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
@@ -855,7 +866,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -870,13 +882,14 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "",
-   "corregido": "2026-12-17"
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
    "ciudad": "Medellín",
    "gestor": "Colsubsidio",
-   "punto": "Caja Colombiana de Subsidio Familiar",
+   "punto": "Colsubsidio (Carrera 48 # 10-45)",
    "direccion": "Carrera 48 # 10-45, Local 1095, Centro Comercial Monterrey",
    "horario": "",
    "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
@@ -884,27 +897,14 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
-  },
-  {
-   "eps": "sura",
-   "ciudad": "Cartagena",
-   "gestor": "Colsubsidio",
-   "punto": "Caja Colombiana de Subsidio Familiar",
-   "direccion": "Avenida Pedro de Heredia # 31-45, Locales 106, 107 y 108",
-   "horario": "",
-   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
-   "telefono": "312 403 6848",
-   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
-   "fecha_dato": "2026-01-01",
-   "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
    "ciudad": "Tunja",
    "gestor": "Colsubsidio",
-   "punto": "Caja Colombiana de Subsidio Familiar",
+   "punto": "Colsubsidio (Diagonal 38 # 12-192)",
    "direccion": "Diagonal 38 # 12-192",
    "horario": "",
    "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
@@ -912,13 +912,14 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
    "ciudad": "Manizales",
    "gestor": "Colsubsidio",
-   "punto": "Caja Colombiana de Subsidio Familiar",
+   "punto": "Colsubsidio (Carrera 23 # 67 A-53)",
    "direccion": "Carrera 23 # 67 A-53, Locales 7 y 10, Edificio Atalaya",
    "horario": "",
    "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
@@ -926,13 +927,14 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
    "ciudad": "Popayán",
    "gestor": "Colsubsidio",
-   "punto": "Caja Colombiana de Subsidio Familiar",
+   "punto": "Colsubsidio (Carrera 10 # 15 Norte-91)",
    "direccion": "Carrera 10 # 15 Norte-91, Local 10, Centro Empresarial",
    "horario": "",
    "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
@@ -941,13 +943,14 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "",
-   "corregido": "2026-12-17"
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
    "ciudad": "Santa Marta",
    "gestor": "Colsubsidio",
-   "punto": "Caja Colombiana de Subsidio Familiar",
+   "punto": "Colsubsidio (Calle 23 # 4-69)",
    "direccion": "Calle 23 # 4-69, las Olas",
    "horario": "",
    "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
@@ -955,13 +958,14 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
    "ciudad": "Villavicencio",
    "gestor": "Colsubsidio",
-   "punto": "Caja Colombiana de Subsidio Familiar",
+   "punto": "Colsubsidio (Calle 26 # 37-50)",
    "direccion": "Calle 26 # 37-50",
    "horario": "",
    "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
@@ -969,13 +973,14 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
    "ciudad": "Armenia",
    "gestor": "Colsubsidio",
-   "punto": "Caja Colombiana de Subsidio Familiar",
+   "punto": "Colsubsidio (Avenida Bolívar # 1-30 Norte)",
    "direccion": "Avenida Bolívar # 1-30 Norte",
    "horario": "",
    "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
@@ -983,13 +988,14 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
    "ciudad": "Pereira",
    "gestor": "Colsubsidio",
-   "punto": "Caja Colombiana de Subsidio Familiar",
+   "punto": "Colsubsidio (Carrera 13 # 11-26)",
    "direccion": "Carrera 13 # 11-26",
    "horario": "",
    "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
@@ -998,21 +1004,8 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "",
-   "corregido": "2026-12-17"
-  },
-  {
-   "eps": "sura",
-   "ciudad": "Cali",
-   "gestor": "Colsubsidio",
-   "punto": "Caja Colombiana de Subsidio Familiar",
-   "direccion": "Avenida Sexta Norte # 37A-68, Barrio la Flora",
-   "horario": "",
-   "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
-   "telefono": "310 281 9173",
-   "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
-   "fecha_dato": "2026-01-01",
-   "confianza": "alta",
-   "nota": ""
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1026,7 +1019,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1041,7 +1035,8 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "",
-   "corregido": "2026-12-17"
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1055,7 +1050,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1070,7 +1066,8 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "",
-   "corregido": "2026-12-17"
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1085,7 +1082,8 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "Dirección vial tomada del REPS (corte mar-2026).",
-   "corregido": "2026-12-17"
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1100,7 +1098,8 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "",
-   "corregido": "2026-12-17"
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1114,7 +1113,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1128,7 +1128,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1143,7 +1144,8 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "",
-   "corregido": "2026-12-17"
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1158,7 +1160,8 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "",
-   "corregido": "2026-12-17"
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1172,7 +1175,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1186,7 +1190,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1200,7 +1205,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1214,7 +1220,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1228,7 +1235,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1242,7 +1250,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1257,7 +1266,8 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "",
-   "corregido": "2026-12-17"
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1271,7 +1281,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1285,7 +1296,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1299,7 +1311,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1313,7 +1326,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1327,7 +1341,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1341,7 +1356,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1355,7 +1371,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1369,7 +1386,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1383,7 +1401,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1397,7 +1416,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1411,7 +1431,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1425,7 +1446,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1440,7 +1462,8 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "",
-   "corregido": "2026-12-17"
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1454,7 +1477,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1468,7 +1492,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1483,7 +1508,8 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "",
-   "corregido": "2026-12-17"
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1497,7 +1523,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1511,7 +1538,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1525,7 +1553,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1539,7 +1568,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1553,7 +1583,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1567,7 +1598,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1581,7 +1613,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1595,7 +1628,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1609,7 +1643,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1623,7 +1658,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1637,7 +1673,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1651,7 +1688,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1665,7 +1703,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1679,7 +1718,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1693,7 +1733,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1707,14 +1748,15 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "baja",
-   "nota": "verificar",
-   "corregido": "2026-12-17"
+   "nota": "Por confirmar. verificar",
+   "corregido": "2026-12-17",
+   "por_confirmar": true
   },
   {
    "eps": "sura",
    "ciudad": "Cartagena",
-   "gestor": "Droguería",
-   "punto": "Droguería Centro Comercial Mall Cartagena",
+   "gestor": "Colsubsidio",
+   "punto": "Colsubsidio Mall Cartagena",
    "direccion": "Avenida Pedro de Heredia # 31-45, Locales 106, 107 y 108",
    "horario": "",
    "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
@@ -1723,7 +1765,8 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "",
-   "corregido": "2026-12-17"
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1737,7 +1780,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1752,7 +1796,8 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "",
-   "corregido": "2026-12-17"
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1766,7 +1811,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1780,7 +1826,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1794,8 +1841,9 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "baja",
-   "nota": "verificar",
-   "corregido": "2026-12-17"
+   "nota": "Por confirmar. verificar",
+   "corregido": "2026-12-17",
+   "por_confirmar": true
   },
   {
    "eps": "sura",
@@ -1809,7 +1857,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1823,7 +1872,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1838,7 +1888,8 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "",
-   "corregido": "2026-12-17"
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1852,7 +1903,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1867,7 +1919,8 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "",
-   "corregido": "2026-12-17"
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1882,7 +1935,8 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "",
-   "corregido": "2026-12-17"
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1896,7 +1950,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1910,7 +1965,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1924,7 +1980,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1938,7 +1995,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1952,7 +2010,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1966,7 +2025,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1980,7 +2040,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -1994,7 +2055,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2008,7 +2070,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2022,7 +2085,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2036,7 +2100,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2051,7 +2116,8 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "",
-   "corregido": "2026-12-17"
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2065,7 +2131,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2079,7 +2146,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2093,7 +2161,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2107,7 +2176,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2121,7 +2191,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2135,7 +2206,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2150,7 +2222,8 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "",
-   "corregido": "2026-12-17"
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2165,7 +2238,8 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "",
-   "corregido": "2026-12-17"
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2180,7 +2254,8 @@
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
    "nota": "",
-   "corregido": "2026-12-17"
+   "corregido": "2026-12-17",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2194,7 +2269,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2208,7 +2284,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2222,7 +2299,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2236,7 +2314,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2250,7 +2329,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2264,13 +2344,14 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
    "ciudad": "Cali",
-   "gestor": "Droguería",
-   "punto": "Droguería Mixta la Flora",
+   "gestor": "Colsubsidio",
+   "punto": "Colsubsidio Droguería Mixta La Flora",
    "direccion": "Avenida Sexta Norte # 37A-68, Barrio la Flora",
    "horario": "",
    "entrega": "Medicamentos del plan (PBS) de la red SURA. Control especial: en la farmacia donde lo reclamas siempre (ABC SURA).",
@@ -2278,7 +2359,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2292,7 +2374,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2306,7 +2389,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2320,7 +2404,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2334,7 +2419,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sura",
@@ -2348,7 +2434,8 @@
    "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
    "fecha_dato": "2026-01-01",
    "confianza": "alta",
-   "nota": ""
+   "nota": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2362,7 +2449,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Entrega no PBS con MIPRES. Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2376,7 +2464,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2390,7 +2479,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2404,7 +2494,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2418,7 +2509,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2432,7 +2524,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2446,7 +2539,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2460,7 +2554,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2474,7 +2569,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2488,7 +2584,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2502,7 +2599,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2516,7 +2614,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2530,7 +2629,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2544,7 +2644,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2558,7 +2659,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Entrega no PBS con MIPRES. Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2572,7 +2674,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2586,7 +2689,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2600,7 +2704,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2614,7 +2719,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2628,7 +2734,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2642,7 +2749,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Entrega no PBS con MIPRES. Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2656,7 +2764,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2670,7 +2779,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2684,7 +2794,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Entrega no PBS con MIPRES. Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2698,7 +2809,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2712,7 +2824,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Entrega no PBS con MIPRES. Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2726,7 +2839,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2740,7 +2854,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2754,7 +2869,8 @@
    "fecha_dato": "2026-11-01",
    "confianza": "media",
    "nota": "Cita virtual en medicamentoscolsubsidio.com.co en algunas sedes. APME (nutrición): MTD.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "nueva-eps",
@@ -2768,7 +2884,8 @@
    "fecha_dato": "2026-02-10",
    "confianza": "media",
    "nota": "Colsubsidio retomó el 10-feb-2026 con 40-42 puntos en Bogotá, Antioquia, Tolima, Cundinamarca y Valle.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "nueva-eps",
@@ -2782,7 +2899,8 @@
    "fecha_dato": "2026-02-10",
    "confianza": "media",
    "nota": "Colsubsidio retomó el 10-feb-2026 con 40-42 puntos en Bogotá, Antioquia, Tolima, Cundinamarca y Valle.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "nueva-eps",
@@ -2796,7 +2914,8 @@
    "fecha_dato": "2026-02-10",
    "confianza": "media",
    "nota": "Colsubsidio retomó el 10-feb-2026 con 40-42 puntos en Bogotá, Antioquia, Tolima, Cundinamarca y Valle.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "nueva-eps",
@@ -2810,7 +2929,8 @@
    "fecha_dato": "2026-02-10",
    "confianza": "media",
    "nota": "Colsubsidio retomó el 10-feb-2026 con 40-42 puntos en Bogotá, Antioquia, Tolima, Cundinamarca y Valle.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "nueva-eps",
@@ -2824,7 +2944,8 @@
    "fecha_dato": "2026-02-10",
    "confianza": "media",
    "nota": "Colsubsidio retomó el 10-feb-2026 con 40-42 puntos en Bogotá, Antioquia, Tolima, Cundinamarca y Valle.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "nueva-eps",
@@ -2838,7 +2959,8 @@
    "fecha_dato": "2026-02-10",
    "confianza": "media",
    "nota": "Colsubsidio retomó el 10-feb-2026 con 40-42 puntos en Bogotá, Antioquia, Tolima, Cundinamarca y Valle.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "nueva-eps",
@@ -2852,7 +2974,8 @@
    "fecha_dato": "2026-02-10",
    "confianza": "media",
    "nota": "Colsubsidio retomó el 10-feb-2026 con 40-42 puntos en Bogotá, Antioquia, Tolima, Cundinamarca y Valle.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "nueva-eps",
@@ -2866,7 +2989,8 @@
    "fecha_dato": "2026-02-10",
    "confianza": "media",
    "nota": "Colsubsidio retomó el 10-feb-2026 con 40-42 puntos en Bogotá, Antioquia, Tolima, Cundinamarca y Valle.",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2880,7 +3004,8 @@
    "fecha_dato": "2026-08-01",
    "confianza": "media",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2894,7 +3019,8 @@
    "fecha_dato": "2026-08-01",
    "confianza": "media",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2908,7 +3034,8 @@
    "fecha_dato": "2026-08-01",
    "confianza": "media",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2922,7 +3049,8 @@
    "fecha_dato": "2026-04-01",
    "confianza": "media",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2936,7 +3064,8 @@
    "fecha_dato": "2026-10-01",
    "confianza": "media",
    "nota": "",
-   "telefono": "318 278 2988"
+   "telefono": "318 278 2988",
+   "por_confirmar": false
   },
   {
    "eps": "sanitas",
@@ -2950,7 +3079,8 @@
    "fecha_dato": "2026-10-01",
    "confianza": "media",
    "nota": "",
-   "telefono": ""
+   "telefono": "",
+   "por_confirmar": false
   },
   {
    "eps": "nueva-eps",
@@ -2963,8 +3093,9 @@
    "fuente": "La Patria 28-ene-2026; ConsultorSalud 6-oct-2026 (Cafam es el gestor)",
    "fecha_dato": "2026-10-06",
    "confianza": "baja",
-   "nota": "La nota la cita como sede de Cafam, no como punto confirmado. Hubo muchos pendientes en 2026: confirmar antes de ir.",
-   "telefono": ""
+   "nota": "Por confirmar. La nota la cita como sede de Cafam, no como punto confirmado. Hubo muchos pendientes en 2026: confirmar antes de ir.",
+   "telefono": "",
+   "por_confirmar": true
   }
  ],
  "fuentes_bloqueadas_2026_12_17": {
@@ -3043,9 +3174,9 @@
    },
    "Pereira": {
     "gestor": "Disfarma",
-    "desde": "2024-12-02",
-    "fuente": "Portafolio dic-2024 (Eje Cafetero, fase 3)",
-    "confianza": "baja"
+    "desde": "2026-08-19",
+    "fuente": "Punto Disfarma Maraya (prensa ago-2026); Portafolio dic-2024",
+    "confianza": "media"
    },
    "Manizales": {
     "gestor": "Disfarma",

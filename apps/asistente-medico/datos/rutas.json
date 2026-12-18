@@ -629,7 +629,7 @@
        "confianza": "alta"
       },
       {
-       "n": "Caja Colombiana de Subsidio Familiar",
+       "n": "Colsubsidio (Carrera 48 # 10-45)",
        "d": "Carrera 48 # 10-45, Local 1095, Centro Comercial Monterrey",
        "tel": "310 227 0429",
        "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
@@ -849,14 +849,6 @@
        "confianza": "alta"
       },
       {
-       "n": "Unidad Estomatológica Las Vegas",
-       "d": "Calle 2 Sur # 46-55, Consultorio 120",
-       "tel": "604 460 8222",
-       "fuente": "Cartilla PBS EPS SURA ene-2026",
-       "fecha": "2026-01-01",
-       "confianza": "alta"
-      },
-      {
        "n": "Grupo Oralhome",
        "d": "Carrera 43A # 16 Sur-47, Local 101, Edificio Panalpina",
        "tel": "315 333 0505",
@@ -877,15 +869,6 @@
        "n": "Promotora Médica y Odontológica de Antioquia, Promedan",
        "d": "Calle 53 # 46-38",
        "tel": "604 322 1125 - 604 444 1117",
-       "horario": "24 horas",
-       "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (red de urgencias)",
-       "fecha": "2026-01-01",
-       "confianza": "alta"
-      },
-      {
-       "n": "Unidad Estomatológica Las Vegas",
-       "d": "Calle 2 Sur # 46-55, Consultorio 120",
-       "tel": "311 8027 - 604 444 0840",
        "horario": "24 horas",
        "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (red de urgencias)",
        "fecha": "2026-01-01",
@@ -1000,14 +983,6 @@
        "confianza": "alta"
       },
       {
-       "n": "IPS SURA Erc",
-       "d": "Carrera 82C # 30A-150, Piso 9, Centro Comercial Los Molinos",
-       "tel": "604 511 1166",
-       "fuente": "Cartilla PBS EPS SURA ene-2026",
-       "fecha": "2026-01-01",
-       "confianza": "alta"
-      },
-      {
        "n": "IPS SURA Los Molinos",
        "d": "Carrera 82C # 30A-150",
        "tel": "604 340 9090",
@@ -1065,14 +1040,6 @@
        "n": "IPS SURA Programa Cuidado y Vida",
        "d": "Carrera 43 # 30-28",
        "tel": "411 3737, OPCIÓN 2",
-       "fuente": "Cartilla PBS EPS SURA ene-2026",
-       "fecha": "2026-01-01",
-       "confianza": "alta"
-      },
-      {
-       "n": "IPS SURA Erc",
-       "d": "Carrera 82C # 30A-150, Piso 9, Centro Comercial Los Molinos",
-       "tel": "604 511 1166",
        "fuente": "Cartilla PBS EPS SURA ene-2026",
        "fecha": "2026-01-01",
        "confianza": "alta"
@@ -1271,7 +1238,7 @@
        "confianza": "alta"
       },
       {
-       "n": "Caja Colombiana de Subsidio Familiar",
+       "n": "Colsubsidio Droguería Mixta La Flora",
        "d": "Avenida Sexta Norte # 37A-68, Barrio la Flora",
        "tel": "310 281 9173",
        "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
@@ -1305,16 +1272,7 @@
      ]
     },
     "med_no_pbs": {
-     "lugares": [
-      {
-       "n": "Cruz Verde La Flora",
-       "d": "Cra 6 # 37BN-100",
-       "horario": "Turno en cruzverde.com.co",
-       "fuente": "Cruz Verde: plan de continuidad por ciudad (2026)",
-       "fecha": "2026-08-20",
-       "confianza": "media"
-      }
-     ],
+     "lugares": [],
      "regla": "Lo entrega el gestor que indique la autorización MIPRES. Renovación mensual por WhatsApp 317 518 0237 (Cartilla SURA)."
     },
     "control_especial": {
@@ -1372,14 +1330,6 @@
        "fuente": "Cartilla PBS EPS SURA ene-2026",
        "fecha": "2026-01-01",
        "confianza": "alta"
-      },
-      {
-       "n": "Instituto de Diagnóstico Médico Idime",
-       "d": "Llamar a la central de citas para que asignen lugar y hora",
-       "tel": "602 369 1540",
-       "fuente": "Cartilla PBS EPS SURA ene-2026",
-       "fecha": "2026-01-01",
-       "confianza": "alta"
       }
      ],
      "nota": "SURA te indica en la orden el prestador, o el prestador te llama a programar (Cartilla SURA 4.4). Pago de cuota por PSE."
@@ -1414,14 +1364,6 @@
        "n": "Diagnóstico y Rehabilitación Vascular",
        "d": "Calle 9C # 50-25, Casa 806",
        "tel": "3721 - 602 487 8085 - 602 487 8086",
-       "fuente": "Cartilla PBS EPS SURA ene-2026",
-       "fecha": "2026-01-01",
-       "confianza": "alta"
-      },
-      {
-       "n": "Instituto de Diagnóstico Médico Idime",
-       "d": "Llamar a la central de citas para que asignen lugar y hora",
-       "tel": "602 369 1540",
        "fuente": "Cartilla PBS EPS SURA ene-2026",
        "fecha": "2026-01-01",
        "confianza": "alta"
@@ -1999,15 +1941,6 @@
        "confianza": "alta"
       },
       {
-       "n": "Servicios Odontomédicos del Caribe - Someca",
-       "d": "Carrera 42G # 80-115",
-       "tel": "605 359 0210",
-       "horario": "24 horas",
-       "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (red de urgencias)",
-       "fecha": "2026-01-01",
-       "confianza": "alta"
-      },
-      {
        "n": "Promotora Médica y Odontológica de Antioquia",
        "fuente": "Cartilla PBS EPS SURA ene-2026",
        "fecha": "2026-01-01",
@@ -2248,7 +2181,7 @@
        "confianza": "alta"
       },
       {
-       "n": "Caja Colombiana de Subsidio Familiar",
+       "n": "Colsubsidio Mall Cartagena",
        "d": "Avenida Pedro de Heredia # 31-45, Locales 106, 107 y 108",
        "tel": "312 403 6848",
        "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
@@ -2259,14 +2192,6 @@
        "n": "Cruz Verde la Popa",
        "d": "Calle 32 # 20-62, Local 106, Centro Comercial Omni Plaza",
        "tel": "605 656 4125",
-       "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
-       "fecha": "2026-01-01",
-       "confianza": "alta"
-      },
-      {
-       "n": "Droguería Centro Comercial Mall Cartagena",
-       "d": "Avenida Pedro de Heredia # 31-45, Locales 106, 107 y 108",
-       "tel": "312 403 6848",
        "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
        "fecha": "2026-01-01",
        "confianza": "alta"
@@ -2505,14 +2430,6 @@
        "confianza": "alta"
       },
       {
-       "n": "Clínica Oftalmológica",
-       "d": "Calle 30 # 20-71, Pie de la Popa",
-       "tel": "694 0193, EXTENSIÓN 3",
-       "fuente": "Cartilla PBS EPS SURA ene-2026",
-       "fecha": "2026-01-01",
-       "confianza": "alta"
-      },
-      {
        "n": "Franciscanas, Clínica Madre Bernarda",
        "d": "Carrera 71 # 31-395, Barrio la Providencia",
        "tel": "605 647 5578",
@@ -2631,7 +2548,7 @@
        "confianza": "alta"
       },
       {
-       "n": "Caja Colombiana de Subsidio Familiar",
+       "n": "Colsubsidio (Carrera 33 # 51-67)",
        "d": "Carrera 33 # 51-67",
        "tel": "322 277 8174",
        "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
@@ -3019,7 +2936,7 @@
     "med_pbs": {
      "lugares": [
       {
-       "n": "Caja Colombiana de Subsidio Familiar",
+       "n": "Colsubsidio (Carrera 13 # 11-26)",
        "d": "Carrera 13 # 11-26",
        "tel": "312 403 6296",
        "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
@@ -3328,24 +3245,6 @@
        "fuente": "Cartilla PBS EPS SURA ene-2026",
        "fecha": "2026-01-01",
        "confianza": "alta"
-      },
-      {
-       "n": "Clínica Comfamiliar",
-       "d": "Avenida Circunvalar # 3-01",
-       "tel": "606 313 8700",
-       "horario": "24 horas",
-       "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (red de urgencias)",
-       "fecha": "2026-01-01",
-       "confianza": "alta"
-      },
-      {
-       "n": "Clínica Los Rosales",
-       "d": "Carrera 9 # 25-25",
-       "tel": "606 335 7454",
-       "horario": "24 horas",
-       "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (red de urgencias)",
-       "fecha": "2026-01-01",
-       "confianza": "alta"
       }
      ]
     },
@@ -3434,7 +3333,7 @@
     "med_pbs": {
      "lugares": [
       {
-       "n": "Caja Colombiana de Subsidio Familiar",
+       "n": "Colsubsidio (Carrera 23 # 67 A-53)",
        "d": "Carrera 23 # 67 A-53, Locales 7 y 10, Edificio Atalaya",
        "tel": "310 451 7889",
        "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
@@ -3808,7 +3707,7 @@
     "med_pbs": {
      "lugares": [
       {
-       "n": "Caja Colombiana de Subsidio Familiar",
+       "n": "Colsubsidio (Calle 23 # 4-69)",
        "d": "Calle 23 # 4-69, las Olas",
        "tel": "312 403 6448",
        "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
@@ -3950,15 +3849,6 @@
        "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (red de urgencias)",
        "fecha": "2026-01-01",
        "confianza": "alta"
-      },
-      {
-       "n": "Clínica de la Mujer",
-       "d": "Calle 22 # 21-16",
-       "tel": "4088 - 300 139 2734 - 317 636 4384",
-       "horario": "24 horas",
-       "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (red de urgencias)",
-       "fecha": "2026-01-01",
-       "confianza": "alta"
       }
      ]
     },
@@ -4037,7 +3927,7 @@
     "med_pbs": {
      "lugares": [
       {
-       "n": "Caja Colombiana de Subsidio Familiar",
+       "n": "Colsubsidio (Calle 26 # 37-50)",
        "d": "Calle 26 # 37-50",
        "tel": "608 678 4301",
        "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
@@ -4106,7 +3996,7 @@
     "med_pbs": {
      "lugares": [
       {
-       "n": "Caja Colombiana de Subsidio Familiar",
+       "n": "Colsubsidio (Carrera 10 # 15 Norte-91)",
        "d": "Carrera 10 # 15 Norte-91, Local 10, Centro Empresarial",
        "tel": "315 219 7734",
        "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
@@ -4547,24 +4437,6 @@
        "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (red de urgencias)",
        "fecha": "2026-01-01",
        "confianza": "alta"
-      },
-      {
-       "n": "Uroclínica de Córdoba",
-       "d": "Calle 26 # 11-19",
-       "tel": "313 527 3001 - 604 789 8996",
-       "horario": "24 horas",
-       "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (red de urgencias)",
-       "fecha": "2026-01-01",
-       "confianza": "alta"
-      },
-      {
-       "n": "Clínica Universitaria Medicina Integral",
-       "d": "Calle 42 # 14A-73",
-       "tel": "322 619 3983 - 604 797 6760",
-       "horario": "24 horas",
-       "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (red de urgencias)",
-       "fecha": "2026-01-01",
-       "confianza": "alta"
       }
      ]
     },
@@ -4686,7 +4558,7 @@
     "med_pbs": {
      "lugares": [
       {
-       "n": "Caja Colombiana de Subsidio Familiar",
+       "n": "Colsubsidio (Avenida Bolívar # 1-30 Norte)",
        "d": "Avenida Bolívar # 1-30 Norte",
        "tel": "310 241 5673",
        "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
@@ -4986,7 +4858,7 @@
     "med_pbs": {
      "lugares": [
       {
-       "n": "Caja Colombiana de Subsidio Familiar",
+       "n": "Colsubsidio (Diagonal 38 # 12-192)",
        "d": "Diagonal 38 # 12-192",
        "tel": "608 745 6632",
        "fuente": "Cartilla Plan de Beneficios EPS SURA, edición enero 2026 (epssura.com/files/cartilla_pos_epssura.pdf)",
@@ -6458,7 +6330,8 @@
        "horario": "",
        "fuente": "La Patria 28-ene-2026; ConsultorSalud 6-oct-2026 (Cafam es el gestor)",
        "fecha": "2026-10-06",
-       "confianza": "baja"
+       "confianza": "baja",
+       "por_confirmar": true
       }
      ]
     },
@@ -6470,7 +6343,8 @@
        "horario": "",
        "fuente": "La Patria 28-ene-2026; ConsultorSalud 6-oct-2026 (Cafam es el gestor)",
        "fecha": "2026-10-06",
-       "confianza": "baja"
+       "confianza": "baja",
+       "por_confirmar": true
       }
      ]
     },
@@ -9718,7 +9592,8 @@
        "horario": "",
        "fuente": "Comunicado EPS Sanitas sismo (ago-2026)",
        "fecha": "2026-08-19",
-       "confianza": "baja"
+       "confianza": "baja",
+       "por_confirmar": true
       }
      ]
     },
@@ -9730,7 +9605,8 @@
        "horario": "",
        "fuente": "Comunicado EPS Sanitas sismo (ago-2026)",
        "fecha": "2026-08-19",
-       "confianza": "baja"
+       "confianza": "baja",
+       "por_confirmar": true
       }
      ]
     },
