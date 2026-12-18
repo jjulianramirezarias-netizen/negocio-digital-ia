@@ -2951,6 +2951,20 @@
    "confianza": "media",
    "nota": "",
    "telefono": ""
+  },
+  {
+   "eps": "nueva-eps",
+   "ciudad": "Manizales",
+   "gestor": "Cafam",
+   "punto": "Cafam Manizales (por confirmar)",
+   "direccion": "Carrera 23C # 63-51",
+   "horario": "",
+   "entrega": "Fórmula vigente + autorización si aplica",
+   "fuente": "La Patria 28-ene-2026; ConsultorSalud 6-oct-2026 (Cafam es el gestor)",
+   "fecha_dato": "2026-10-06",
+   "confianza": "baja",
+   "nota": "La nota la cita como sede de Cafam, no como punto confirmado. Hubo muchos pendientes en 2026: confirmar antes de ir.",
+   "telefono": ""
   }
  ],
  "fuentes_bloqueadas_2026_12_17": {
@@ -3106,6 +3120,128 @@
     "desde": "2026-05-09",
     "fuente": "Publimetro 9-may-2026",
     "confianza": "media"
+   },
+   "Manizales": {
+    "gestor": "Cafam",
+    "desde": "2026-01-01",
+    "fuente": "ConsultorSalud 6-oct-2026",
+    "confianza": "media"
+   }
+  },
+  "sura": {
+   "Bogotá": {
+    "gestor": "Servicio farmacéutico SURA, Colsubsidio, Medicarte",
+    "desde": "2026-01-01",
+    "fuente": "Cartilla Plan de Beneficios EPS SURA ene-2026 (oficial)",
+    "confianza": "alta"
+   },
+   "Medellín": {
+    "gestor": "Colsubsidio, Servicio farmacéutico SURA, Colsubsidio / Coopsana, Medicarte",
+    "desde": "2026-01-01",
+    "fuente": "Cartilla Plan de Beneficios EPS SURA ene-2026 (oficial)",
+    "confianza": "alta"
+   },
+   "Cali": {
+    "gestor": "Cruz Verde, Colsubsidio, Neuromédica, Medicarte",
+    "desde": "2026-01-01",
+    "fuente": "Cartilla Plan de Beneficios EPS SURA ene-2026 (oficial)",
+    "confianza": "alta"
+   },
+   "Barranquilla": {
+    "gestor": "Cruz Verde, Colsubsidio, Servicio farmacéutico SURA, Medicarte",
+    "desde": "2026-01-01",
+    "fuente": "Cartilla Plan de Beneficios EPS SURA ene-2026 (oficial)",
+    "confianza": "alta"
+   },
+   "Cartagena": {
+    "gestor": "Cruz Verde, Medicarte, Colsubsidio, Neuromédica",
+    "desde": "2026-01-01",
+    "fuente": "Cartilla Plan de Beneficios EPS SURA ene-2026 (oficial)",
+    "confianza": "alta"
+   },
+   "Bucaramanga": {
+    "gestor": "Servicio farmacéutico SURA, Colsubsidio, Medicarte",
+    "desde": "2026-01-01",
+    "fuente": "Cartilla Plan de Beneficios EPS SURA ene-2026 (oficial)",
+    "confianza": "alta"
+   },
+   "Cúcuta": {
+    "gestor": "La cartilla oficial no lista farmacia SURA en esta ciudad: pide domicilio por Farmadomicilios (el domicilio lo asume EPS SURA) o llama a la línea nacional",
+    "desde": "2026-01-01",
+    "fuente": "Cartilla y ABC de entrega de medicamentos EPS SURA (oficial)",
+    "confianza": "media"
+   },
+   "Pereira": {
+    "gestor": "Colsubsidio, Cruz Verde, Helpharma, Medicarte",
+    "desde": "2026-01-01",
+    "fuente": "Cartilla Plan de Beneficios EPS SURA ene-2026 (oficial)",
+    "confianza": "alta"
+   },
+   "Manizales": {
+    "gestor": "Cruz Verde, Colsubsidio, Helpharma, Medicarte",
+    "desde": "2026-01-01",
+    "fuente": "Cartilla Plan de Beneficios EPS SURA ene-2026 (oficial)",
+    "confianza": "alta"
+   },
+   "Ibagué": {
+    "gestor": "La cartilla oficial no lista farmacia SURA en esta ciudad: pide domicilio por Farmadomicilios (el domicilio lo asume EPS SURA) o llama a la línea nacional",
+    "desde": "2026-01-01",
+    "fuente": "Cartilla y ABC de entrega de medicamentos EPS SURA (oficial)",
+    "confianza": "media"
+   },
+   "Neiva": {
+    "gestor": "La cartilla oficial no lista farmacia SURA en esta ciudad: pide domicilio por Farmadomicilios (el domicilio lo asume EPS SURA) o llama a la línea nacional",
+    "desde": "2026-01-01",
+    "fuente": "Cartilla y ABC de entrega de medicamentos EPS SURA (oficial)",
+    "confianza": "media"
+   },
+   "Santa Marta": {
+    "gestor": "Colsubsidio, Cruz Verde",
+    "desde": "2026-01-01",
+    "fuente": "Cartilla Plan de Beneficios EPS SURA ene-2026 (oficial)",
+    "confianza": "alta"
+   },
+   "Villavicencio": {
+    "gestor": "Colsubsidio",
+    "desde": "2026-01-01",
+    "fuente": "Cartilla Plan de Beneficios EPS SURA ene-2026 (oficial)",
+    "confianza": "alta"
+   },
+   "Popayán": {
+    "gestor": "Cruz Verde, Farmapopayán, Colsubsidio, Helpharma",
+    "desde": "2026-01-01",
+    "fuente": "Cartilla Plan de Beneficios EPS SURA ene-2026 (oficial)",
+    "confianza": "alta"
+   },
+   "Pasto": {
+    "gestor": "La cartilla oficial no lista farmacia SURA en esta ciudad: pide domicilio por Farmadomicilios (el domicilio lo asume EPS SURA) o llama a la línea nacional",
+    "desde": "2026-01-01",
+    "fuente": "Cartilla y ABC de entrega de medicamentos EPS SURA (oficial)",
+    "confianza": "media"
+   },
+   "Montería": {
+    "gestor": "Cruz Verde, Neuromédica",
+    "desde": "2026-01-01",
+    "fuente": "Cartilla Plan de Beneficios EPS SURA ene-2026 (oficial)",
+    "confianza": "alta"
+   },
+   "Valledupar": {
+    "gestor": "La cartilla oficial no lista farmacia SURA en esta ciudad: pide domicilio por Farmadomicilios (el domicilio lo asume EPS SURA) o llama a la línea nacional",
+    "desde": "2026-01-01",
+    "fuente": "Cartilla y ABC de entrega de medicamentos EPS SURA (oficial)",
+    "confianza": "media"
+   },
+   "Armenia": {
+    "gestor": "Cruz Verde, Colsubsidio, Helpharma, Medicarte",
+    "desde": "2026-01-01",
+    "fuente": "Cartilla Plan de Beneficios EPS SURA ene-2026 (oficial)",
+    "confianza": "alta"
+   },
+   "Tunja": {
+    "gestor": "Colsubsidio, Servicio farmacéutico SURA, Medicarte",
+    "desde": "2026-01-01",
+    "fuente": "Cartilla Plan de Beneficios EPS SURA ene-2026 (oficial)",
+    "confianza": "alta"
    }
   }
  },

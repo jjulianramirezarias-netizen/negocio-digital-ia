@@ -2925,7 +2925,7 @@
    "Cúcuta": {
     "med_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "La cartilla oficial no lista farmacia SURA en esta ciudad: pide domicilio por Farmadomicilios (el domicilio lo asume EPS SURA) o llama a la línea nacional."
     },
     "med_no_pbs": {
      "lugares": [],
@@ -3677,7 +3677,7 @@
    "Ibagué": {
     "med_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "La cartilla oficial no lista farmacia SURA en esta ciudad: pide domicilio por Farmadomicilios (el domicilio lo asume EPS SURA) o llama a la línea nacional."
     },
     "med_no_pbs": {
      "lugares": [],
@@ -3746,7 +3746,7 @@
    "Neiva": {
     "med_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "La cartilla oficial no lista farmacia SURA en esta ciudad: pide domicilio por Farmadomicilios (el domicilio lo asume EPS SURA) o llama a la línea nacional."
     },
     "med_no_pbs": {
      "lugares": [],
@@ -4295,7 +4295,7 @@
    "Pasto": {
     "med_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "La cartilla oficial no lista farmacia SURA en esta ciudad: pide domicilio por Farmadomicilios (el domicilio lo asume EPS SURA) o llama a la línea nacional."
     },
     "med_no_pbs": {
      "lugares": [],
@@ -4624,7 +4624,7 @@
    "Valledupar": {
     "med_pbs": {
      "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "regla": "La cartilla oficial no lista farmacia SURA en esta ciudad: pide domicilio por Farmadomicilios (el domicilio lo asume EPS SURA) o llama a la línea nacional."
     },
     "med_no_pbs": {
      "lugares": [],
@@ -6451,12 +6451,28 @@
    },
    "Manizales": {
     "med_pbs": {
-     "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "lugares": [
+      {
+       "n": "Cafam Manizales (por confirmar)",
+       "d": "Carrera 23C # 63-51",
+       "horario": "",
+       "fuente": "La Patria 28-ene-2026; ConsultorSalud 6-oct-2026 (Cafam es el gestor)",
+       "fecha": "2026-10-06",
+       "confianza": "baja"
+      }
+     ]
     },
     "med_no_pbs": {
-     "lugares": [],
-     "regla": "La orden dice a qué IPS ir; si no lo dice, ve a tu IPS primaria (básica) o pregunta por los canales de tu EPS."
+     "lugares": [
+      {
+       "n": "Cafam Manizales (por confirmar)",
+       "d": "Carrera 23C # 63-51",
+       "horario": "",
+       "fuente": "La Patria 28-ene-2026; ConsultorSalud 6-oct-2026 (Cafam es el gestor)",
+       "fecha": "2026-10-06",
+       "confianza": "baja"
+      }
+     ]
     },
     "control_especial": {
      "lugares": [],
