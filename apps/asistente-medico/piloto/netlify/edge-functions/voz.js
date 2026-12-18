@@ -4,6 +4,7 @@ const env = (k) => Netlify.env.get(k);
 const bytesToB64 = (u) => { let s = ""; for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode(...u.subarray(i, i + 0x8000)); return btoa(s); };
 
 export default async (req) => {
+  const tIni = Date.now();
   if (req.method !== "POST") return new Response("Solo POST", { status: 405 });
   const code = env("CLARA_CODE");
   if (code && req.headers.get("x-clara-code") !== code) return Response.json({ error: "codigo_invalido" }, { status: 401 });
@@ -59,15 +60,17 @@ export default async (req) => {
     // sin "pensar" (transcribir no lo necesita). Si la primera no contesta en 0,9 s, se lanza una segunda igual y gana la primera que llegue.
     const cfg = { generationConfig: { temperature: 0, maxOutputTokens: 300, thinkingConfig: { thinkingLevel: "minimal" } } };
     const ctl = new AbortController();
+    const corte = setTimeout(() => ctl.abort(), 7000); // nunca esperar más de 7 s al oído
     const una = async () => { let r = await pedir(cfg, ctl.signal); if (r.status === 400) r = await pedir({}, ctl.signal); if (!r.ok) throw new Error("gemini_" + r.status + " " + (await r.text()).slice(0, 200)); return leer(r); };
     try {
       const a = una();
       const b = new Promise((ok, ko) => setTimeout(() => una().then(ok, ko), 900));
       let t = await Promise.any([a, b]);
-      ctl.abort();
+      ctl.abort(); clearTimeout(corte);
       if (/^\[?silencio\]?\.?$/i.test(t)) t = "";
-      return Response.json({ text: t, via: "gemini", ms: Date.now() - t0 });
+      return Response.json({ text: t, via: "gemini", ms: Date.now() - t0, subida: t0 - tIni });
     } catch (e) {
+      clearTimeout(corte);
       return Response.json({ error: "stt_fallo", detalle: String(e?.errors?.[0]?.message || e?.message || e).slice(0, 300) }, { status: 502 });
     }
   }

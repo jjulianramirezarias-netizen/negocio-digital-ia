@@ -40,11 +40,13 @@ async function sample(input,opts={}){
     messages.push({role:'assistant',content:m.content});
     if(m.stop_reason==='pause_turn')continue;
     if(m.stop_reason!=='tool_use')break;
+    const calls=(m.content||[]).filter(b=>b.type==='tool_use'),quick=opts.quick&&calls.length&&calls.every(b=>opts.quick.includes(b.name));
     const results=[];
     for(const b of m.content)if(b.type==='tool_use'){const t=(opts.tools||[]).find(x=>x.name===b.name);let out,err=false;
       try{out=t?await t.execute(b.input||{},{signal:opts.signal}):'herramienta no existe';}catch(e){out=String(e?.message||e);err=true}
       results.push({type:'tool_result',tool_use_id:b.id,content:typeof out==='string'?out:JSON.stringify(out??'ok'),...(err?{is_error:true}:{})})}
     messages.push({role:'user',content:results});
+    if(quick){if(!roundText.trim()){const s=calls.map(b=>opts.quickSay?.(b.name,b.input||{})).filter(Boolean).join(' ');if(s){text+=(text?' ':'')+s;opts.onText&&opts.onText({text,delta:s})}}break}
   }
   return {text,sources:sources.slice(0,5)};
 }
@@ -65,8 +67,9 @@ function makeDictation(){const SR=window.SpeechRecognition||window.webkitSpeechR
 }
 /* iPhone (y navegadores sin reconocimiento): graba, detecta cuándo terminas de hablar y transcribe en el servidor.
    Rápido: a los 0,35 s de silencio ya manda lo grabado (sin parar de grabar); si sigues callado, esa respuesta vale; si vuelves a hablar, se descarta. */
-async function stt(blob,again){const t0=performance.now();
-  const r=await fetch('/api/voz?op=stt',{method:'POST',headers:{'content-type':(blob.type||'audio/mp4').split(';')[0],'x-clara-code':getCode()},body:blob});
+async function stt(blob,again,ms=8000){const t0=performance.now();const ac=new AbortController();const to=setTimeout(()=>ac.abort(),ms);let r;
+  try{r=await fetch('/api/voz?op=stt',{method:'POST',headers:{'content-type':(blob.type||'audio/mp4').split(';')[0],'x-clara-code':getCode()},body:blob,signal:ac.signal})}
+  catch(e){clearTimeout(to);if(!again&&ms>=8000)return stt(blob,true,8000);throw e}clearTimeout(to);
   if(r.status===401&&!again){askCode();return stt(blob,true)}             // sin código o código malo: lo pide y reintenta
   const j=await r.json().catch(()=>({}));window.__claraSTTms=Math.round(performance.now()-t0);window.__claraSTTlast={status:r.status,j};
   const t=String(j.text||'').trim();return r.ok&&/[a-záéíóúñü0-9]/i.test(t)&&!/^\[?silencio\]?\.?$/i.test(t)?t:''}
@@ -83,13 +86,13 @@ function makeRecorderDictation(){
   function full(){const r=rec;if(!r)return;r.onstop=async()=>{const b=blobNow();if(b.size<3000){done('');return}emit('p',{text:'(entendiendo…)'});try{const t=await stt(b);t?done(t):nada()}catch(e){nada()}};try{r.stop()}catch(e){done('')}}
   function speculate(){const my={id:++seq,live:true,res:undefined};spec=my;try{rec.requestData()}catch(e){}
     setTimeout(()=>{if(!my.live)return;const b=blobNow();if(b.size<3000){my.res='';return}emit('p',{text:'(entendiendo…)'});
-      stt(b).then(t=>{my.res=t;if(my.live&&spec===my&&talking&&t)done(t)}).catch(()=>{my.res=''})},60)}
+      stt(b,true,5000).then(t=>{my.res=t;if(my.live&&spec===my&&talking&&t)done(t)}).catch(()=>{my.res=''})},60)}
   async function openMic(){stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}});
     const src=ctx.createMediaStreamSource(stream);an=ctx.createAnalyser();an.fftSize=1024;src.connect(an);loud=quiet=0;talking=false;
     const buf=new Float32Array(an.fftSize);clearInterval(timer);
     timer=setInterval(()=>{if(!an||paused)return;an.getFloatTimeDomainData(buf);let e=0;for(const x of buf)e+=x*x;const rms=Math.sqrt(e/buf.length);
       if(rms>0.022){loud++;quiet=0}else{quiet++;if(quiet>2)loud=0}
-      if(!talking&&loud>=2){talking=true;chunks=[];spec=null;tStart=Date.now();rec=new MediaRecorder(stream,mime?{mimeType:mime}:{});rec.ondataavailable=ev=>ev.data.size&&chunks.push(ev.data);rec.start(1000);emit('p',{text:'…'});return}
+      if(!talking&&loud>=2){talking=true;chunks=[];spec=null;tStart=Date.now();rec=new MediaRecorder(stream,{...(mime?{mimeType:mime}:{}),audioBitsPerSecond:32000});rec.ondataavailable=ev=>ev.data.size&&chunks.push(ev.data);rec.start(1000);emit('p',{text:'…'});return}
       if(!talking)return;
       if(loud>=2&&spec){spec.live=false;spec=null}                       // volvió a hablar: lo adelantado no vale
       const sil=quiet*FR;
