@@ -110,7 +110,7 @@ button:focus-visible,select:focus-visible,label:focus-within{outline:3px solid #
 .cap{text-align:center;padding:8px 6px 0;min-height:70px}
 .cap .cu{color:var(--mut);font-size:16px;margin-bottom:8px;min-height:22px}
 .cap .ca{font-size:21px;line-height:1.35;font-weight:600;color:var(--ink)}
-.acc{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 4px}
+.acc{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 4px}
 .ac{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:18px;padding:14px;min-height:104px;cursor:pointer;font:inherit}
 .ac span{font-size:28px;line-height:1}.ac b{font-size:17px;margin-top:6px}.ac small{color:var(--mut);font-size:13px}.ac.foto{background:var(--teal);color:#fff;border-color:var(--teal)}.ac.foto small{color:#d8f0ee}.ac input{display:none}
 .pasos{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:10px 0}.pasos span{border-radius:999px;padding:6px 10px;font-size:13px;background:var(--soft);color:var(--mut)}.pasos .on{background:var(--teal);color:#fff;animation:pulso 1.4s ease-in-out infinite}.pasos .ok{color:var(--teal);font-weight:700}
@@ -249,6 +249,7 @@ function mapaHTML(){
  ruta('Ruta de un examen o especialista',['Orden del médico (foto).','Autorización: Clara te ayuda en el portal o por WhatsApp.','Cita: queda guardada y te aviso un día antes.','Resultado (foto): lo guardo y lo llevas a tu cita.'])+
  `<div class="home"><b>Urgencias</b><p>Dolor en el pecho, falta de aire o desmayo: llama al 123 o ve a urgencias.</p></div>`}
 function render(){
+ const nueva=S._t!==S.tab;S._t=S.tab;if(nueva&&S.tab!=='chat')setTimeout(()=>{$('view').scrollTop=0},0);
  $('tabs').innerHTML=GROUPS.map(([g,l,ks])=>`<button aria-pressed="${ks.includes(S.tab)}" data-t="${ks[0]}">${l}</button>`).join('');
  const e=EPS[S.eps];let h='';
  document.querySelector('.dock').classList.toggle('chat',S.tab==='chat');
