@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clara: inicio y registro (borrador)</title>
+<meta name="claude:search" content="Borrador de las pantallas de inicio de una app de asistente de salud por voz: bienvenida, crear cuenta, ingresar, entrar con Google y configuración del perfil en tres pasos. Se ve como un celular verde azulado con una cruz roja, con formularios para datos personales, EPS, IPS e historial médico opcional. Es un prototipo de registro y onboarding de una app móvil.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#0d6b66,#06302e);--app:light-dark(#ffffff,#101a1a);--ink:light-dark(#0f1f1e,#eaf4f3);--mut:light-dark(#5a6b6a,#9fb4b2);--line:light-dark(#d7e3e1,#2a3b39);--soft:light-dark(#eef6f5,#172524);--teal:#0d6b66;--teal2:light-dark(#0d6b66,#4fb3ab);--red:#e5383b;--err:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:40px;max-width:1100px;margin:auto;align-items:center;min-height:100%;padding:32px max(5vw,16px)}
+.intro{color:#fff}.intro h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 14px;font-weight:800}
+.intro p{max-width:46ch;opacity:.92;margin:0 0 12px}
+.map{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 10px}
+.map button{border:1px solid #ffffff55;background:#ffffff14;color:#fff;border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;font-weight:600}
+.map button[aria-current=true]{background:#fff;color:#0d6b66}
+.intro small{opacity:.8;display:block;max-width:46ch}
+@media(max-width:820px){.wrap{grid-template-columns:minmax(0,1fr);gap:20px}.intro h1{font-size:30px}}
+.phone{background:var(--app);border-radius:36px;box-shadow:0 30px 60px #0005;height:min(820px,90vh);min-height:640px;display:flex;flex-direction:column;overflow:hidden;position:relative;border:8px solid #0a1413}
+.scr{flex:1;overflow-y:auto;padding:22px 22px 28px;display:flex;flex-direction:column}
+button,input,select{font:inherit}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;border-radius:16px;border:0;font-weight:700;font-size:17px;cursor:pointer;margin-top:10px}
+.pri{background:var(--teal);color:#fff}.sec{background:var(--soft);color:var(--ink)}
+.ggl{background:light-dark(#fff,#1d2a29);color:var(--ink);border:1px solid var(--line)}
+.lnk{background:none;border:0;color:var(--teal2);font-weight:700;cursor:pointer;padding:10px 0;min-height:44px}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #4fb3ab;outline-offset:2px}
+.top{display:flex;align-items:center;gap:8px;margin:-6px 0 8px}
+.back{border:0;background:var(--soft);color:var(--ink);width:44px;height:44px;border-radius:50%;cursor:pointer;font-size:20px}
+.tag{font-size:12px;font-weight:700;color:var(--mut);background:var(--soft);border-radius:999px;padding:3px 10px;margin-left:auto}
+h2{font-size:26px;line-height:1.1;margin:8px 0 6px}
+.sub{color:var(--mut);margin:0 0 14px}
+label{display:block;font-weight:600;font-size:15px;margin:12px 0 4px}
+label em{font-style:normal;color:var(--mut);font-weight:500}
+input,select{width:100%;font-size:16px;min-height:48px;border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:12px;padding:10px 12px}
+input[aria-invalid=true],select[aria-invalid=true]{border-color:var(--err)}
+.err{color:var(--err);font-size:13px;min-height:0;margin-top:3px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.row.a{grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr)}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:14px;margin:14px 0 0}
+.chk input{width:22px;height:22px;min-height:0;flex:none;margin-top:2px;accent-color:var(--teal)}
+.or{display:flex;align-items:center;gap:10px;color:var(--mut);font-size:14px;margin:16px 0 4px}.or:before,.or:after{content:"";flex:1;height:1px;background:var(--line)}
+.hero{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;padding-top:10px}
+.hero h1{font-size:44px;margin:6px 0 0;line-height:1}
+.hero p{color:var(--mut);margin:0 0 6px;max-width:28ch}
+.orb{width:min(58vw,210px);aspect-ratio:1;position:relative}
+.orb svg{width:100%;height:100%}
+@media(prefers-reduced-motion:no-preference){.ring{transform-origin:50% 50%;animation:g 14s linear infinite}.ring.r2{animation-duration:22s;animation-direction:reverse}@keyframes g{to{transform:rotate(360deg)}}}
+.steps{display:flex;gap:6px;margin:4px 0 10px}.steps i{flex:1;height:6px;border-radius:9px;background:var(--line)}.steps i.on{background:var(--teal2)}
+.stepname{font-size:13px;font-weight:700;color:var(--teal2);margin:0}
+.drop{border:2px dashed var(--line);border-radius:16px;padding:18px;text-align:center;color:var(--mut);margin-top:12px}
+.drop b{display:block;color:var(--ink);font-size:17px;margin-bottom:4px}
+.files{list-style:none;padding:0;margin:10px 0 0}.files li{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:8px 10px;margin-top:6px;font-size:14px}
+.files li span{flex:1;overflow-wrap:anywhere}.files li button{border:0;background:none;color:var(--err);font-weight:700;cursor:pointer;min-height:36px}
+.kinds{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.kinds span{font-size:13px;background:var(--soft);border-radius:999px;padding:4px 10px}
+.sum{border:1px solid var(--line);border-radius:16px;padding:4px 14px;margin-top:6px}
+.sum div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}.sum div:last-child{border:0}
+.sum span{color:var(--mut)}.sum b{text-align:right;overflow-wrap:anywhere}
+.code{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:8px}.code input{text-align:center;font-size:22px;font-weight:700;padding:8px 0}
+.sheet{position:absolute;inset:0;background:#0007;display:flex;align-items:flex-end}
+.sheet>div{background:var(--app);width:100%;border-radius:24px 24px 0 0;padding:20px 22px 26px}
+.acc{display:flex;gap:12px;align-items:center;width:100%;border:1px solid var(--line);background:none;color:var(--ink);border-radius:14px;padding:10px 12px;margin-top:8px;cursor:pointer;text-align:left;min-height:56px}
+.av{width:38px;height:38px;border-radius:50%;background:#7b5ea7;color:#fff;display:grid;place-items:center;font-weight:700;flex:none}
+.acc small{display:block;color:var(--mut)}
+.note{font-size:13px;color:var(--mut);margin:12px 0 0}
+.grow{flex:1}
+</style></head><body>
+<div class="wrap">
+<section class="intro">
+<h1>Inicio y registro de Clara</h1>
+<p>Así entra una persona a Clara por primera vez: crea su cuenta o entra con Google, y luego llena su perfil en tres pasos. El historial médico es opcional.</p>
+<nav class="map" id="map" aria-label="Pantallas del borrador"></nav>
+<small>Borrador para revisar. No se guarda nada en ningún servidor; los nombres y números que ves son de ejemplo. El correo, el SMS y Google están simulados.</small>
+</section>
+<div class="phone"><div class="scr" id="scr"></div><div id="sheet"></div></div>
+</div>
+<script>
+{
+const IPS={"nueva-eps":{"Bogotá":["Viva 1A IPS Santa María del Lago","Bienestar IPS Chapinero","Viva 1A IPS Alquería","Andar IPS 20 de Julio","Andar IPS Kennedy","Viva 1A IPS Kennedy","Viva 1A IPS Las Américas","Viva 1A IPS Marly","Viva 1A IPS Toberín","Bienestar IPS Fontibón"],"Medellín":[],"Cali":[],"Barranquilla":[],"Cartagena":[],"Bucaramanga":[],"Cúcuta":[],"Ibagué":[],"Pereira":[],"Manizales":[],"Neiva":[],"Santa Marta":[],"Villavicencio":[],"Popayán":[],"Pasto":[],"Montería":[],"Valledupar":[],"Armenia":[],"Tunja":[]},"sanitas":{"Bogotá":["Centro Médico Kennedy","Centro Médico Teusaquillo","Centro Médico Restrepo","Centro Médico Calle 80","Centro Médico Calle 106","Centro Médico Cedritos","Unidad de Urgencias Norte","Sede 24 horas Calle 163A"],"Medellín":["Centro Médico Medellín (C.C. Punto Clave)"],"Cali":["Centro Médico Calle 5E","Centro Médico Calle 20 Norte","Centro Médico Flora Industrial","Unidad de Urgencias Tequendama"],"Barranquilla":["Centro Médico Alto Prado","Centro Médico Nuevo Horizonte","Centro Médico Calle 82","Centro Médico Av. Murillo"],"Bucaramanga":["Centro Médico Bucaramanga","Centro Médico Bolarquí","Centro Médico Calle 54","CUB Conucos"],"Pereira":[],"Manizales":[],"Ibagué":[],"Neiva":[],"Santa Marta":[],"Villavicencio":[],"Cartagena":[],"Cúcuta":[],"Popayán":[],"Pasto":[],"Montería":[],"Valledupar":[],"Armenia":[],"Tunja":[]},"sura":{"Bogotá":["IPS SURA Country","Salud SURA","IPS SURA Erc","IPS SURA Santa Bárbara","Hospital Clínica San Rafael (urgencias 24 h)","Clínica Palermo (urgencias 24 h)","Clínica Nueva (urgencias 24 h)","Hospital Infantil Universitario San José (urgencias 24 h)","Corporación Hospitalaria Juan Ciudad Méderi (urgencias 24 h)","Clínica Juan N Corpas (urgencias 24 h)","Norte Samu (urgencias 24 h)"],"Medellín":["IPS SURA Centro","IPS SURA Los Molinos","Salud SURA Sao Paulo","IPS SURA Programa Cuidado y Vida","IPS SURA Industriales (Salud SURA)","IPS SURA Molinos","Salud SURA El Tesoro / Poblado","IPS SURA Los Molinos (urgencias 24 h)","Nueva Clínica Sagrado Corazón (urgencias 24 h)","Clínica Medellín Occidente (urgencias 24 h)","Clínica el Rosario (urgencias 24 h)"],"Cali":["Salud SURA Chipichape","IPS SURA Tequendama","IPS SURA Erc","IPS SURA Paso Ancho (urgencias 24 h)","Clínica Nuestra (urgencias 24 h)","Clínica de Occidente (urgencias 24 h)","Clínica Remedios (urgencias 24 h)","Cfa SURA la Flora (urgencias 24 h)","Caf la 80 (urgencias 24 h)","Grupo Servicio Integral Médico","Red de Salud del Centro","Grupo Ems"],"Barranquilla":["IPS SURA Altos del Prado","IPS SURA Erc","IPS SURA Altos del Prado (urgencias 24 h)","IPS SURA Sur Atención (urgencias 24 h)","Clínica la Asunción (urgencias 24 h)","Clínica Murillo (urgencias 24 h)","Clínica la Merced (urgencias 24 h)","Servicios Odontomédicos del Caribe - Someca (urgencias 24 h)","Fundación Oftalmológica del Caribe (urgencias 24 h)","Urgencias SURA Barranquilla","Sede SURA Portal de Genovés","Fundación Hogar la Roca"],"Cartagena":["Sede SURA Serena del Mar","Clínica Madre Bernarda (urgencias 24 h)","Clínica Blas de Lezo (urgencias 24 h)","Gestión Salud (urgencias 24 h)","Clínica Cartagena del Mar (urgencias 24 h)","Clínica la Ermita (urgencias 24 h)","Clínica General del Caribe (urgencias 24 h)","Dentistetic (urgencias 24 h)","Promotora Bocagrande (urgencias 24 h)","Fundación Hospital Infantil Napoleón Franco Pareja (urgencias 24 h)","Escanografía Bocagrande","Gastro Pack"],"Bucaramanga":["Ayudas Diagnósticas SURA","IPS SURA","Salud SURA","Clínica Chicamocha (urgencias 24 h)","Clínica Materno Infantil San Luis Foscal (urgencias 24 h)","Audiomic","Cdi","Gamanuclear","Imágenes Diagnósticas","Instituto de Diagnóstico Médico Idime"],"Cúcuta":["Asociación Profamilia","Rts de Santander","Médico"],"Pereira":["Salud SURA","Clínica Comfamiliar (urgencias 24 h)","Clínica Los Rosales (urgencias 24 h)","Clínica Los Nevados (urgencias 24 h)","Hospital Universitario San Jorge (urgencias 24 h)","Salud Pereira - Centro (urgencias 24 h)","Salud Pereira - Kennedy (urgencias 24 h)","Salud Pereira - San Joaquín (urgencias 24 h)","Ayudas Diagnósticas Colsubsidio","Ángeles Al Llamado Atención Prehospitalaria","Calculaser","Cedicaf"],"Manizales":["Confamiliares Sede Clínica San Marcel (urgencias 24 h)","Avidanti (urgencias 24 h)","Clínica de la Presentación (urgencias 24 h)","Servicios Especiales de Salud de Caldas (urgencias 24 h)","Alergología Alexandra Gómez García","Centro Visual Moderno","Clínica Oftalmológica del Café","Corporación Alberto","Corporación Hogares Crea de Colombia","Fundación Pequeño Corazón","Hola Doctor","Instituto Caldense de Medicina del Dolor"],"Ibagué":["Cedicaf","Idime","Asociación Profamilia","Avidanti","De Subsidio Familiar","Meintegral","Sociedad N.S.D.R.","Passus Rehabilitación Integral"],"Neiva":["Instituto de Diagnóstico Médico","Health & Life","Asociación Profamilia"],"Santa Marta":["IPS Avidanti (urgencias 24 h)","Clínica la Milagrosa (urgencias 24 h)","Clínica de la Mujer (urgencias 24 h)","Gestión Salud (urgencias 24 h)","Instituto Neuropsiquiátrico Nuestra Señora del Carmen, Insecar (urgencias 24 h)","Codes Caribbean (urgencias 24 h)","Ambulancias Proyectar","Health Cars","Cardiología Pediátrica Integral y Pediatría, Cardioped","Clínica de Enfermedades Digestivas","Gestión Integral del Cuidado","Instituto Neuropsiquiátrico Nuestra Señora del Carmen"],"Villavicencio":["Instituto de Diagnóstico Médico Idime","Rts"],"Popayán":["Clínica la Estancia (urgencias 24 h)","Hospital San José de Popayán (urgencias 24 h)","Ambulancia María Paula, Amp","Alergólogos de Occidente","Asociación del Cauca Para la Prevención de la Ceguera y Rehabilitación del Limitado Visual","Bios Medical Center","Cuidarte En Casa","Home Health Salud En Casa","Rehabilitar","Wound Clinic","Asociación Profamilia","Clínica la Estancia"],"Pasto":["Instituto de Diagnóstico Médico","Home Health Salud En Casa","Asociación Profamilia","Rts"],"Montería":["Clínica Zayma (urgencias 24 h)","Uroclínica de Córdoba (urgencias 24 h)","Clínica Universitaria Medicina Integral (urgencias 24 h)","Imat / Oncomédica (urgencias 24 h)","Health And Service Medical Sinai","Clínica Laureles Psiquiatras Asociados","Centro Oftalmológico del Sinú","Gestión Integral del Cuidado","Kids Center Unidad Pediátrica","M&H Salud","Maternal And Fetal Care","Novumed Salud"],"Valledupar":["Sies Salud","Go Transport"],"Armenia":["Ayudas Diagnósticas SURA","Clínica Central del Quindío (urgencias 24 h)","Hospital del Quindío San Juan de Dios (urgencias 24 h)","Dumian Medical-Clínica del Café (urgencias 24 h)","Red Salud (urgencias 24 h)","Ambulancias Armenia","Medical Services","Cardiólogos del Café","Cedicaf","Calculaser","Cardiogroup del Quindío","Cemde Programa Obesidad"],"Tunja":["IPS Inversiones Médicas de Los Andes (urgencias 24 h)","Carvajal Laboratorios","Centro de Cancerología de Boyacá","Centro Médico Colsubsidio","Sies Salud","Optisalud","Rts","Davita Colombia"]}};
+const CITIES=["Bogotá","Medellín","Cali","Barranquilla","Cartagena","Bucaramanga","Cúcuta","Pereira","Manizales","Ibagué","Neiva","Santa Marta","Villavicencio","Popayán","Pasto","Montería","Valledupar","Armenia","Tunja"];
+const EPS=[['nueva-eps','Nueva EPS'],['sanitas','EPS Sanitas'],['sura','EPS Sura'],['otra','Otra EPS']];
+const DOCS=['Cédula de ciudadanía','Cédula de extranjería','Tarjeta de identidad','Permiso por protección temporal (PPT)','Pasaporte'];
+const VIEWS=[['bienvenida','Bienvenida'],['crear','Crear cuenta'],['codigo','Código SMS'],['ingresar','Ya soy usuario'],['p1','Paso 1: tus datos'],['p2','Paso 2: tu salud'],['p3','Paso 3: historial'],['listo','Listo']];
+let S={v:'bienvenida',f:{},files:[],google:false,errs:{}};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const val=k=>esc(S.f[k]??'');
+const sel=(k,opts,ph)=>`<select id="${k}" data-f="${k}" aria-invalid="${!!S.errs[k]}"><option value="">${ph}</option>${opts.map(o=>{const[v,t]=Array.isArray(o)?o:[o,o];return `<option value="${esc(v)}" ${S.f[k]===v?'selected':''}>${esc(t)}</option>`}).join('')}</select>`;
+const inp=(k,lab,type='text',extra='')=>`<label for="${k}">${lab}</label><input id="${k}" data-f="${k}" type="${type}" value="${val(k)}" ${extra} aria-invalid="${!!S.errs[k]}"><div class="err" id="e-${k}">${esc(S.errs[k]||'')}</div>`;
+const top=(back,tag='Borrador')=>`<div class="top">${back?`<button class="back" data-go="${back}" aria-label="Volver">‹</button>`:''}<span class="tag">${tag}</span></div>`;
+const G=`<svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>`;
+const ORB=`<div class="orb"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" fill="none" stroke="#0d6b66" stroke-opacity=".18" stroke-width="2"/><g class="ring"><circle cx="100" cy="100" r="80" fill="none" stroke="#0d6b66" stroke-width="5" stroke-dasharray="90 36" stroke-linecap="round"/></g><g class="ring r2"><circle cx="100" cy="100" r="66" fill="none" stroke="#4fb3ab" stroke-width="3" stroke-dasharray="40 24"/></g><circle cx="100" cy="100" r="50" fill="#0d6b66"/><path d="M90 72h20v18h18v20h-18v18H90v-18H72V90h18z" fill="#e5383b" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></svg></div>`;
+const googleBtn=`<button class="btn ggl" data-act="google">${G} Continuar con Google</button>`;
+const steps=n=>`<div class="steps">${[1,2,3].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')}</div><p class="stepname">Paso ${n} de 3</p>`;
+const ipsList=()=>(IPS[S.f.eps]?.[S.f.ciudad]||[]);
+const V={
+bienvenida:()=>`${top('')}<div class="hero">${ORB}<h1>Clara</h1><p>Tu asistente de salud por voz. Te ayuda con tus medicamentos, citas, exámenes y trámites de la EPS.</p></div>
+<button class="btn pri" data-go="crear">Crear cuenta</button><button class="btn sec" data-go="ingresar">Ya tengo cuenta</button><div class="or">o</div>${googleBtn}
+<p class="note">Clara es una inteligencia artificial. No reemplaza a tu médico.</p>`,
+crear:()=>`${top('bienvenida')}<h2>Crea tu cuenta</h2><p class="sub">Con tu celular entras siempre a Clara.</p>
+${googleBtn}<div class="or">o con tu celular</div>
+${inp('cel','Celular','tel','inputmode="numeric" autocomplete="tel" placeholder="300 123 4567"')}
+${inp('correo','Correo <em>(opcional)</em>','email','autocomplete="email" placeholder="tu.correo@ejemplo.com"')}
+<label for="clave">Contraseña</label><input id="clave" type="password" autocomplete="new-password" placeholder="Mínimo 8 letras o números" aria-invalid="${!!S.errs.clave}"><div class="err">${esc(S.errs.clave||'')}</div>
+<label class="chk"><input type="checkbox" id="habeas" data-f="habeas" ${S.f.habeas?'checked':''}> <span>Autorizo a Clara a tratar mis datos personales y de salud según la Ley 1581 de 2012 (habeas data), solo para ayudarme con mi salud.</span></label>
+<label class="chk"><input type="checkbox" id="terminos" data-f="terminos" ${S.f.terminos?'checked':''}> <span>Acepto los términos de uso.</span></label>
+<div class="err">${esc(S.errs.acepta||'')}</div>
+<div class="grow"></div><button class="btn pri" data-act="crear">Crear cuenta</button>`,
+codigo:()=>`${top('crear')}<h2>Escribe el código</h2><p class="sub">Te enviamos un código de 6 números por mensaje al ${esc(S.f.cel||'celular')}. En este borrador sirve cualquier código.</p>
+<div class="code">${[0,1,2,3,4,5].map(i=>`<input id="c${i}" inputmode="numeric" maxlength="1" aria-label="Número ${i+1} del código" autocomplete="${i?'off':'one-time-code'}">`).join('')}</div><div class="err">${esc(S.errs.codigo||'')}</div>
+<button class="lnk" data-act="reenviar">Reenviar el código</button><div class="grow"></div><button class="btn pri" data-act="codigo">Verificar</button>`,
+ingresar:()=>`${top('bienvenida')}<h2>Hola de nuevo</h2><p class="sub">Entra con tu celular o tu correo.</p>
+${googleBtn}<div class="or">o</div>
+${inp('usuario','Celular o correo','text','autocomplete="username" placeholder="300 123 4567"')}
+<label for="clave2">Contraseña</label><input id="clave2" type="password" autocomplete="current-password"><div class="err">${esc(S.errs.clave2||'')}</div>
+<button class="lnk" data-act="olvido">¿Olvidaste tu contraseña?</button>
+<div class="grow"></div><button class="btn pri" data-act="ingresar">Entrar</button><button class="lnk" data-go="crear">No tengo cuenta: crear una</button>`,
+p1:()=>`${top('',S.google?'Con Google':'Borrador')}${steps(1)}<h2>Tus datos</h2><p class="sub">Así Clara sabe quién eres y puede llenar tus trámites.</p>
+<div class="row">${inp('nombres','Nombres','text','autocomplete="given-name" placeholder="Rosa María"')}${inp('apellidos','Apellidos','text','autocomplete="family-name" placeholder="Gómez Pérez"')}</div>
+${inp('apodo','¿Cómo quieres que Clara te llame?','text','placeholder="Rosa"')}
+<label for="tipo">Documento</label><div class="row a">${sel('tipo',DOCS.map(d=>[d,d.replace(/ \(.*\)/,'')]),'Tipo')}<input id="doc" data-f="doc" inputmode="numeric" value="${val('doc')}" aria-label="Número de documento" placeholder="Número" aria-invalid="${!!S.errs.doc}"></div><div class="err">${esc(S.errs.tipo||S.errs.doc||'')}</div>
+<div class="row">${inp('nac','Fecha de nacimiento','date')}${inp('cel','Celular','tel','inputmode="numeric" autocomplete="tel" placeholder="300 123 4567"')}</div>
+<label for="ciudad">Ciudad</label>${sel('ciudad',CITIES,'Elige tu ciudad')}<div class="err">${esc(S.errs.ciudad||'')}</div>
+${inp('dir','Dirección','text','autocomplete="street-address" placeholder="Calle 10 # 5-20, barrio Centro"')}
+${inp('correo','Correo <em>(opcional)</em>','email','autocomplete="email"')}
+<div class="grow"></div><button class="btn pri" data-act="p1">Seguir</button>`,
+p2:()=>{const L=ipsList();return `${top('p1')}${steps(2)}<h2>Tu salud</h2><p class="sub">Con tu EPS e IPS, Clara te dice a dónde ir por citas, exámenes y medicamentos.</p>
+<label for="eps">EPS</label>${sel('eps',EPS,'Elige tu EPS')}<div class="err">${esc(S.errs.eps||'')}</div>
+<label for="reg">Régimen</label>${sel('reg',['Contributivo','Subsidiado','No sé'],'Elige')}<div class="err">${esc(S.errs.reg||'')}</div>
+<label for="ips">IPS donde te atienden <em>(centro médico)</em></label><input id="ips" data-f="ips" list="ipsl" value="${val('ips')}" placeholder="${L.length?'Escribe o elige de la lista':'Escribe el nombre'}"><datalist id="ipsl">${L.map(n=>`<option value="${esc(n)}">`).join('')}</datalist>
+<div class="err">${L.length?`${L.length} centros de ${esc(EPS.find(e=>e[0]===S.f.eps)?.[1])} en ${esc(S.f.ciudad)} en la lista.`:''}</div>
+<label for="emn">Contacto de emergencia <em>(opcional)</em></label><div class="row"><input id="emn" data-f="emn" value="${val('emn')}" placeholder="Nombre"><input id="emt" data-f="emt" type="tel" inputmode="numeric" value="${val('emt')}" aria-label="Celular del contacto" placeholder="Celular"></div>
+${inp('alerg','Alergias <em>(opcional)</em>','text','placeholder="Por ejemplo: penicilina"')}
+<div class="grow"></div><button class="btn pri" data-act="p2">Seguir</button>`},
+p3:()=>`${top('p2')}${steps(3)}<h2>Tu historial médico</h2><p class="sub">Opcional. Sube fotos o PDF de fórmulas, órdenes, exámenes o resúmenes de historia. Clara los lee y los ordena por ti.</p>
+<label class="drop" for="hist"><b>Subir fotos o PDF</b>Toca aquí para elegir de tu celular<input id="hist" type="file" accept="image/*,application/pdf" multiple hidden></label>
+<ul class="files">${S.files.map((n,i)=>`<li><span>${esc(n)}</span><button data-rm="${i}" aria-label="Quitar ${esc(n)}">Quitar</button></li>`).join('')}</ul>
+<div class="kinds"><span>Fórmulas</span><span>Órdenes</span><span>Exámenes</span><span>Historia clínica</span><span>Incapacidades</span></div>
+<p class="note">También puedes subirlo después, o tomarle foto a cada papel cuando Clara te lo pida.</p>
+<div class="grow"></div><button class="btn pri" data-act="p3">${S.files.length?`Guardar ${S.files.length} archivo${S.files.length>1?'s':''} y terminar`:'Terminar'}</button>${S.files.length?'':'<button class="lnk" data-act="p3">Saltar por ahora</button>'}`,
+listo:()=>{const f=S.f,e=EPS.find(x=>x[0]===f.eps)?.[1];const rows=[['Nombre',[f.nombres,f.apellidos].filter(Boolean).join(' ')],['Documento',f.doc?`${(f.tipo||'').replace(/ \(.*\)/,'')} ${f.doc}`:''],['Celular',f.cel],['Ciudad',f.ciudad],['Dirección',f.dir],['EPS',e&&`${e}${f.reg?' · '+f.reg:''}`],['IPS',f.ips],['Historial',S.files.length?`${S.files.length} archivo${S.files.length>1?'s':''}`:'Sin subir']].filter(r=>r[1]);
+return `${top('')}<div class="hero" style="flex:0;padding-top:0">${ORB.replace('min(58vw,210px)','')}</div><h2>Listo, ${esc(f.apodo||f.nombres||'bienvenida')}</h2><p class="sub">Este es tu perfil. Puedes cambiarlo cuando quieras desde Mi salud.</p>
+<div class="sum">${rows.map(r=>`<div><span>${r[0]}</span><b>${esc(r[1])}</b></div>`).join('')}</div>
+<div class="grow"></div><button class="btn pri" data-act="hablar">Hablar con Clara</button><button class="lnk" data-go="p1">Editar mis datos</button>`}
+};
+function render(){S.errs=S.errs||{};$('scr').innerHTML=V[S.v]();$('scr').scrollTop=0;$('map').innerHTML=VIEWS.map(([k,t])=>`<button data-go="${k}" aria-current="${S.v===k}">${t}</button>`).join('');$('sheet').innerHTML=S.sheet?SHEET[S.sheet]():'';save()}
+const SHEET={
+google:()=>`<div class="sheet" data-close="1"><div role="dialog" aria-label="Elegir cuenta de Google"><div style="display:flex;align-items:center;gap:8px">${G}<b>Elige una cuenta</b><span class="tag">Simulación</span></div><p class="sub" style="margin-top:6px">para continuar a Clara</p>
+<button class="acc" data-act="gpick"><span class="av">R</span><span><b>Rosa Gómez</b><small>rosa.ejemplo@gmail.com</small></span></button>
+<button class="acc" data-act="gpick2"><span class="av" style="background:#4fb3ab">+</span><span><b>Usar otra cuenta</b></span></button>
+<p class="note">Google compartirá con Clara tu nombre, correo y foto de perfil.</p><button class="lnk" data-close="1">Cancelar</button></div></div>`,
+aviso:()=>`<div class="sheet" data-close="1"><div role="dialog" aria-label="Aviso"><b>${esc(S.msg)}</b><button class="btn pri" data-close="1">Entendido</button></div></div>`};
+const go=v=>{S.v=v;S.errs={};S.sheet=null;render()};
+const aviso=m=>{S.msg=m;S.sheet='aviso';render()};
+const need=(ks,msg='Falta este dato.')=>{ks.forEach(k=>{if(!String(S.f[k]??'').trim())S.errs[k]=msg});};
+const ok=()=>{if(Object.keys(S.errs).length){render();const e=document.querySelector('[aria-invalid=true]');e?.focus();return false}return true};
+const celOk=c=>/^3\d{9}$/.test(String(c||'').replace(/\D/g,''));
+const ACT={
+google:()=>{S.sheet='google';render()},
+gpick:()=>{S.google=true;S.f.nombres??='Rosa';S.f.apellidos??='Gómez';S.f.correo??='rosa.ejemplo@gmail.com';S.f.habeas=true;go('p1')},
+gpick2:()=>aviso('En la app real aquí se abre Google para iniciar sesión con otra cuenta.'),
+crear:()=>{S.errs={};if(!celOk(S.f.cel))S.errs.cel='Escribe un celular de 10 números que empiece por 3.';if(($('clave')?.value||'').length<8)S.errs.clave='La contraseña necesita mínimo 8 letras o números.';if(!S.f.habeas||!S.f.terminos)S.errs.acepta='Para seguir, marca las dos casillas.';if(ok())go('codigo')},
+codigo:()=>{const c=[0,1,2,3,4,5].map(i=>$('c'+i).value).join('');S.errs={};if(!/^\d{6}$/.test(c)){S.errs.codigo='Escribe los 6 números.';render();return}go('p1')},
+reenviar:()=>aviso('Listo, te enviamos un código nuevo (simulado).'),
+ingresar:()=>{S.errs={};if(!String(S.f.usuario||'').trim())S.errs.usuario='Escribe tu celular o correo.';if(!($('clave2')?.value))S.errs.clave2='Escribe tu contraseña.';if(!ok())return;if(!S.f.nombres){S.f.nombres='Rosa';S.f.apellidos='Gómez';S.f.apodo='Rosa';S.f.ciudad='Pereira';S.f.eps='sura';S.f.reg='Contributivo'}go('listo')},
+olvido:()=>aviso('Te enviaremos un código a tu celular para crear una contraseña nueva.'),
+p1:()=>{S.errs={};need(['nombres','apellidos','tipo','doc','ciudad','dir']);if(S.f.doc&&!/^\d{5,11}$/.test(String(S.f.doc).replace(/\D/g,'')))S.errs.doc='El número del documento va sin puntos, entre 5 y 11 números.';if(!celOk(S.f.cel))S.errs.cel='Escribe un celular de 10 números que empiece por 3.';if(ok())go('p2')},
+p2:()=>{S.errs={};need(['eps','reg']);if(ok())go('p3')},
+p3:()=>go('listo'),
+hablar:()=>aviso(`Aquí empieza la conversación con Clara. Ella ya sabe tu nombre${S.f.eps&&S.f.eps!=='otra'?', tu EPS':''} y tu ciudad.`)};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-go],[data-act],[data-rm],[data-close]');if(!t)return;
+if(t.dataset.close&&(e.target===t||t.tagName==='BUTTON')){S.sheet=null;render();return}
+if(t.dataset.go!==undefined&&t.dataset.go){go(t.dataset.go);return}
+if(t.dataset.rm){S.files.splice(+t.dataset.rm,1);render();return}
+if(t.dataset.act)ACT[t.dataset.act]?.()});
+document.addEventListener('input',e=>{const k=e.target.dataset?.f;if(k){S.f[k]=e.target.type==='checkbox'?e.target.checked:e.target.value;if(S.errs[k]){delete S.errs[k];e.target.setAttribute('aria-invalid','false');const er=$('e-'+k);if(er)er.textContent=''}save()}
+if(/^c\d$/.test(e.target.id)&&e.target.value){$('c'+(+e.target.id[1]+1))?.focus()}});
+document.addEventListener('change',e=>{const k=e.target.dataset?.f;if(k){S.f[k]=e.target.type==='checkbox'?e.target.checked:e.target.value;if(k==='eps'||k==='ciudad'){if(S.v==='p2')render();else save()}}
+if(e.target.id==='hist'){S.files.push(...[...e.target.files].map(f=>f.name));render()}});
+document.addEventListener('keydown',e=>{if(e.key==='Backspace'&&/^c\d$/.test(e.target.id)&&!e.target.value)$('c'+(+e.target.id[1]-1))?.focus()});
+function save(){window.claude?.hot?.snapshot?.(()=>({v:S.v,f:S.f,files:S.files,google:S.google}))}
+const start=d=>{if(d&&d.v)Object.assign(S,d,{errs:{}});render()};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script></body></html>
